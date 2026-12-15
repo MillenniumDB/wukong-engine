@@ -1,0 +1,103 @@
+{
+ "uid": "filter_queries_manager#3",
+ "rows": [
+  {
+   "col1": 71,
+   "col2": "James Lawrence Dolan",
+   "col3": "American",
+   "name_manager": "James Lawrence Dolan"
+  },
+  {
+   "col1": 62,
+   "col2": "Tom Gores",
+   "col3": "American",
+   "name_manager": "Tom Gores"
+  },
+  {
+   "col1": 70,
+   "col2": "Steve Ballmer",
+   "col3": "American",
+   "name_manager": "Steve Ballmer"
+  },
+  {
+   "col1": 64,
+   "col2": "Dan Gilbert",
+   "col3": "American",
+   "name_manager": "Dan Gilbert"
+  },
+  {
+   "col1": 79,
+   "col2": "Gayle Marie LaJaunie Bird Benson",
+   "col3": "American",
+   "name_manager": "Gayle Marie LaJaunie Bird Benson"
+  },
+  {
+   "col1": 66,
+   "col2": "Clayton Ike Bennett",
+   "col3": "American",
+   "name_manager": "Clayton Ike Bennett"
+  },
+  {
+   "col1": null,
+   "col2": "Tilman Joseph Fertitta",
+   "col3": "American",
+   "name_manager": "Tilman Joseph Fertitta"
+  },
+  {
+   "col1": 70,
+   "col2": "Joseph Steven Lacob",
+   "col3": "American",
+   "name_manager": "Joseph Steven Lacob"
+  },
+  {
+   "col1": 68,
+   "col2": "Mark Cuban",
+   "col3": "American",
+   "name_manager": "Mark Cuban"
+  },
+  {
+   "col1": 90,
+   "col2": "Jerry Reinsdorf",
+   "col3": "American",
+   "name_manager": "Jerry Reinsdorf"
+  },
+  {
+   "col1": 61,
+   "col2": "Joshua Jordan Harris",
+   "col3": "American",
+   "name_manager": "Joshua Jordan Harris"
+  },
+  {
+   "col1": null,
+   "col2": "Daniel G. DeVos",
+   "col3": "American",
+   "name_manager": "Daniel G. DeVos"
+  },
+  {
+   "col1": 62,
+   "col2": "Joseph Tsai",
+   "col3": "Taiwanese-Canadian",
+   "name_manager": "Joseph Tsai"
+  },
+  {
+   "col1": 91,
+   "col2": "Herbert Simon",
+   "col3": "American",
+   "name_manager": "Herbert Simon"
+  },
+  {
+   "col1": 79,
+   "col2": "Enos Stanley Kroenke",
+   "col3": "American",
+   "name_manager": "Enos Stanley Kroenke"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document)\nWITH o,\n  CAST(DATE_PART('year', CAST('2026-10-14' AS DATE)) - DATE_PART('year', CAST(o.birth_date AS DATE)) - CASE WHEN DATE_PART('month', CAST('2026-10-14' AS DATE)) < DATE_PART('month', CAST(o.birth_date AS DATE)) OR (DATE_PART('month', CAST('2026-10-14' AS DATE)) = DATE_PART('month', CAST(o.birth_date AS DATE)) AND DATE_PART('day', CAST('2026-10-14' AS DATE)) < DATE_PART('day', CAST(o.birth_date AS DATE))) THEN 1 ELSE 0 END AS INT64) AS age\nWHERE age < 65 OR o.nationality <> 'Israeli-American'\nRETURN age AS col1, o.name AS col2, o.nationality AS col3, o.name AS name_manager",
+   "error": null,
+   "rows": 15
+  }
+ ]
+}

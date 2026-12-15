@@ -1,0 +1,69 @@
+{
+ "uid": "mixed_queries_filter_agg_join#7",
+ "rows": [
+  {
+   "col1": "Denver Nuggets",
+   "col2": 0.0
+  },
+  {
+   "col1": "Milwaukee Bucks",
+   "col2": 0.0
+  },
+  {
+   "col1": "Golden State Warriors",
+   "col2": 0.2
+  },
+  {
+   "col1": "Miami Heat",
+   "col2": 0.0
+  },
+  {
+   "col1": "Memphis Grizzlies",
+   "col2": 1.0
+  },
+  {
+   "col1": "Boston Celtics",
+   "col2": 0.0
+  },
+  {
+   "col1": "New York Knicks",
+   "col2": 0.0
+  },
+  {
+   "col1": "Philadelphia 76ers",
+   "col2": 0.2
+  },
+  {
+   "col1": "New Orleans Pelicans",
+   "col2": 0.0
+  },
+  {
+   "col1": "Detroit Pistons",
+   "col2": 0.5
+  },
+  {
+   "col1": "Los Angeles Lakers",
+   "col2": 0.0
+  },
+  {
+   "col1": "Portland Trail Blazers",
+   "col2": 0.0
+  },
+  {
+   "col1": "Indiana Pacers",
+   "col2": 0.3333333333333333
+  },
+  {
+   "col1": "San Antonio Spurs",
+   "col2": 0.25
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:ExtractedFrom]->(pd:Document), (t)-[:ExtractedFrom]->(td:Document) WHERE r.tenure = 'latest' AND p.olympic_gold_medals = '0' AND p.position <> 'Backcourt' AND CAST(t.founded_year AS INT64) <> 1989 RETURN t.team_name AS col1, AVG(CAST(p.fiba_world_cup AS DOUBLE)) AS col2",
+   "error": null,
+   "rows": 14
+  }
+ ]
+}

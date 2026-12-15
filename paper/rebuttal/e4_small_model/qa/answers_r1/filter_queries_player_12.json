@@ -1,0 +1,19 @@
+{
+ "uid": "filter_queries_player#12",
+ "rows": [
+  {
+   "col1": "0",
+   "col2": "Frontcourt",
+   "col3": "1968/10/14",
+   "name_player": "Dwayne Schintzius"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document) WHERE CAST(p.draft_pick AS INT64) = 24 AND CAST(p.olympic_gold_medals AS INT64) < 1 RETURN p.olympic_gold_medals AS col1, p.position AS col2, p.birth_date AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 1
+  }
+ ]
+}

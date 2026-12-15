@@ -1,0 +1,73 @@
+{
+ "uid": "filter_queries_player#36",
+ "rows": [
+  {
+   "col1": "American",
+   "col2": "1925/3/5",
+   "col3": 101,
+   "name_player": "Leroy Chollet"
+  },
+  {
+   "col1": "American",
+   "col2": "1945/9/17",
+   "col3": 81,
+   "name_player": "Phil Jackson"
+  },
+  {
+   "col1": "American",
+   "col2": "1937/7/13",
+   "col3": 89,
+   "name_player": "Cal Ramsey"
+  },
+  {
+   "col1": "American",
+   "col2": "1927/4/26",
+   "col3": 99,
+   "name_player": "Harry Gallatin"
+  },
+  {
+   "col1": "American",
+   "col2": "1925/10/8",
+   "col3": 101,
+   "name_player": "Sid Tanenbaum"
+  },
+  {
+   "col1": "American",
+   "col2": "1930/8/29",
+   "col3": 96,
+   "name_player": "Jim Walsh"
+  },
+  {
+   "col1": "Slovenian",
+   "col2": "1984/2/21",
+   "col3": 42,
+   "name_player": "Erazem Lorbek"
+  },
+  {
+   "col1": "American",
+   "col2": "1935/9/1",
+   "col3": 91,
+   "name_player": "Guy Rodgers"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND date_diff('year', strptime(p.birth_date, '%Y/%m/%d'), DATE '2026-10-14') > 78) RETURN p.nationality AS col1, p.birth_date AS col2, date_diff('year', strptime(p.birth_date, '%Y/%m/%d'), DATE '2026-10-14') AS col3, p.name AS name_player",
+   "error": "Parser exception: Invalid input <MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND date_diff('year', strptime(p.birth_date, '%Y/%m/%d'), DATE '2026-10-14'>: expected rule oC_SingleQuery (line: 1, offset: 221)\n\"MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND date_diff('year'",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND date_diff('year', CAST(replace(p.birth_date, '/', '-') AS DATE), DATE('2026-10-14')) > 78) RETURN p.nationality AS col1, p.birth_date AS col2, date_diff('year', CAST(replace(p.birth_date, '/', '-') AS DATE), DATE('2026-10-14')) AS col3, p.name AS name_player",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND (2026 - CAST(split_part(p.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END) > 78) RETURN p.nationality AS col1, p.birth_date AS col2, (2026 - CAST(split_part(p.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END) AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 8
+  }
+ ]
+}

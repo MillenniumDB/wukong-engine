@@ -1,0 +1,37 @@
+{
+ "uid": "agg_queries#8",
+ "rows": [
+  {
+   "col1": "Israeli-American",
+   "col2": 77
+  },
+  {
+   "col1": "Taiwanese-Canadian",
+   "col2": 62
+  },
+  {
+   "col1": "American",
+   "col2": 61
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(:Team) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, FLOOR(CAST(date_diff('month', CAST(o.birth_date AS DATE), DATE '2026-10-14') AS DOUBLE) / 12) AS age RETURN nationality AS col1, MIN(age) AS col2",
+   "error": "Parser exception: Invalid input <FLOOR(CAST(date_diff('month', CAST(o.birth_date AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 1, offset: 227)\n\"MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(:Team) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, FLOOR(CAST(date_diff('month', CAST(o.birth_date AS DATE), DATE '2026-10-14') AS DOUBLE) / 12) AS age RETURN nationality AS col1, MIN(age) AS col2\"\n                      ",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(:Team) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, CAST(date_diff('day', CAST(o.birth_date AS DATE), DATE '2026-10-14') / 365.2425 AS INT64) AS age RETURN nationality AS col1, MIN(age) AS col2",
+   "error": "Parser exception: Invalid input <CAST(date_diff('day', CAST(o.birth_date AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 1, offset: 219)\n\"MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(:Team) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, CAST(date_diff('day', CAST(o.birth_date AS DATE), DATE '2026-10-14') / 365.2425 AS INT64) AS age RETURN nationality AS col1, MIN(age) AS col2\"\n                                  ",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(:Team) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, 2026 - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END AS age RETURN nationality AS col1, MIN(age) AS col2",
+   "error": null,
+   "rows": 3
+  }
+ ]
+}

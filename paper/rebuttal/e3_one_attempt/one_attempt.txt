@@ -1,0 +1,4 @@
+wukong      4 attempts 0.445  1 attempt 0.306  first attempt had rows on 199/303 (66%)  | Agg:0.80->0.37 Filter:0.42->0.30 Join:0.29->0.27 Mixed:0.41->0.27 Select:0.51->0.43
+ontogpt     4 attempts 0.341  1 attempt 0.249  first attempt had rows on 153/303 (50%)  | Agg:0.37->0.32 Filter:0.33->0.22 Join:0.21->0.21 Mixed:0.32->0.20 Select:0.65->0.54
+neo4j       4 attempts 0.134  1 attempt 0.077  first attempt had rows on 133/303 (44%)  | Agg:0.40->0.19 Filter:0.12->0.09 Join:0.02->0.02 Mixed:0.14->0.05 Select:0.06->0.03
+llamaindex  4 attempts 0.096  1 attempt 0.045  first attempt had rows on 130/303 (43%)  | Agg:0.41->0.16 Filter:0.07->0.04 Join:0.02->0.01 Mixed:0.08->0.02 Select:0.06->0.04

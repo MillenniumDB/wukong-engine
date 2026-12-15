@@ -1,0 +1,30 @@
+{
+ "uid": "mixed_queries_filter_agg_join#6",
+ "rows": [],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\n  AND p.birth_date IS NOT NULL\nWITH DISTINCT p,\n  CASE\n    WHEN p.position IN ['Center', 'Power Forward', 'Small Forward'] THEN 'Frontcourt'\n    WHEN p.position IN ['Point Guard', 'Shooting Guard'] THEN 'Backcourt'\n    ELSE NULL\n  END AS position_category,\n  DATE(REPLACE(p.birth_date, '/', '-')) AS birth_date,\n  CASE\n    WHEN p.death_date IS NOT NULL THEN DATE(REPLACE(p.death_date, '/', '-'))\n    ELSE DATE('2026-10-14')\n  END AS reference_date\nWHERE position_category IS NOT NULL\nRETURN position_category AS col1, AVG(DATE_DIFF('year', birth_date, reference_date)) AS col2",
+   "error": "Catalog exception: function REPLACE does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\n  AND p.birth_date IS NOT NULL\nWITH DISTINCT p,\n  CASE\n    WHEN p.position IN ['Center', 'Power Forward', 'Small Forward'] THEN 'Frontcourt'\n    WHEN p.position IN ['Point Guard', 'Shooting Guard'] THEN 'Backcourt'\n    ELSE NULL\n  END AS position_category,\n  CAST(SPLIT_PART(p.birth_date, '/', 1) AS INT64) AS birth_year,\n  CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) AS birth_month,\n  CAST(SPLIT_PART(p.birth_date, '/', 3) AS INT64) AS birth_day,\n  CASE WHEN p.death_date IS NULL THEN 2026 ELSE CAST(SPLIT_PART(p.death_date, '/', 1) AS INT64) END AS reference_year,\n  CASE WHEN p.death_date IS NULL THEN 10 ELSE CAST(SPLIT_PART(p.death_date, '/', 2) AS INT64) END AS reference_month,\n  CASE WHEN p.death_date IS NULL THEN 14 ELSE CAST(SPLIT_PART(p.death_date, '/', 3) AS INT64) END AS reference_day\nWHERE position_category IS NOT NULL\nWITH position_category,\n  reference_year - birth_year - CASE WHEN reference_month < birth_month OR (reference_month = birth_month AND reference_day < birth_day) THEN 1 ELSE 0 END AS age\nRETURN position_category AS col1, AVG(age) AS col2",
+   "error": null,
+   "rows": 0
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IN ['Frontcourt', 'Backcourt']\n  AND (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\n  AND p.birth_date IS NOT NULL\nWITH DISTINCT p,\n  p.position AS position_category,\n  STRPTIME(p.birth_date, '%Y/%m/%d') AS birth_date,\n  CASE WHEN p.death_date IS NULL THEN STRPTIME('2026/10/14', '%Y/%m/%d') ELSE STRPTIME(p.death_date, '%Y/%m/%d') END AS reference_date\nRETURN position_category AS col1, AVG(DATE_DIFF('year', birth_date, reference_date)) AS col2",
+   "error": "Catalog exception: function STRPTIME does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\n  AND p.birth_date IS NOT NULL\n  AND p.position IN ['Frontcourt', 'Backcourt']\nWITH DISTINCT p,\n  p.position AS position_category,\n  CAST(SUBSTRING(p.birth_date, 1, 4) AS INT64) AS birth_year,\n  CAST(SUBSTRING(p.birth_date, 6, 2) AS INT64) AS birth_month,\n  CAST(SUBSTRING(p.birth_date, 9, 2) AS INT64) AS birth_day,\n  CASE WHEN p.death_date IS NULL THEN 2026 ELSE CAST(SUBSTRING(p.death_date, 1, 4) AS INT64) END AS reference_year,\n  CASE WHEN p.death_date IS NULL THEN 10 ELSE CAST(SUBSTRING(p.death_date, 6, 2) AS INT64) END AS reference_month,\n  CASE WHEN p.death_date IS NULL THEN 14 ELSE CAST(SUBSTRING(p.death_date, 9, 2) AS INT64) END AS reference_day\nWITH position_category,\n  reference_year - birth_year - CASE WHEN reference_month < birth_month OR (reference_month = birth_month AND reference_day < birth_day) THEN 1 ELSE 0 END AS age\nRETURN position_category AS col1, AVG(age) AS col2",
+   "error": "Conversion exception: Cast failed. Could not convert \"6/\" to INT64.",
+   "rows": null
+  }
+ ]
+}

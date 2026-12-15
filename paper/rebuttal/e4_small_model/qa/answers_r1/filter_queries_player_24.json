@@ -1,0 +1,97 @@
+{
+ "uid": "filter_queries_player#24",
+ "rows": [
+  {
+   "col1": "American",
+   "col2": 17,
+   "col3": "Boston Celtics",
+   "name_player": "Jrue Holiday"
+  },
+  {
+   "col1": "American",
+   "col2": 13,
+   "col3": "Chicago Bulls",
+   "name_player": "Zach LaVine"
+  },
+  {
+   "col1": "American",
+   "col2": 5,
+   "col3": "Miami Heat",
+   "name_player": "Kevin Love"
+  },
+  {
+   "col1": "American",
+   "col2": 50,
+   "col3": "Golden State Warriors",
+   "name_player": "Steve Kerr"
+  },
+  {
+   "col1": "American",
+   "col2": 4,
+   "col3": "San Antonio Spurs",
+   "name_player": "Chris Paul"
+  },
+  {
+   "col1": "American",
+   "col2": 7,
+   "col3": "San Antonio Spurs",
+   "name_player": "Harrison Barnes"
+  },
+  {
+   "col1": "American",
+   "col2": 1,
+   "col3": "Minnesota Timberwolves",
+   "name_player": "Anthony Edwards"
+  },
+  {
+   "col1": "American",
+   "col2": 24,
+   "col3": "Philadelphia 76ers",
+   "name_player": "Kyle Lowry"
+  },
+  {
+   "col1": "American",
+   "col2": 3,
+   "col3": "Boston Celtics",
+   "name_player": "Jayson Tatum"
+  },
+  {
+   "col1": "American",
+   "col2": 5,
+   "col3": null,
+   "name_player": "Steve Smith"
+  },
+  {
+   "col1": "American",
+   "col2": 14,
+   "col3": "Miami Heat",
+   "name_player": "Bam Adebayo"
+  },
+  {
+   "col1": "American",
+   "col2": 35,
+   "col3": "Golden State Warriors",
+   "name_player": "Draymond Green"
+  },
+  {
+   "col1": "American",
+   "col2": 30,
+   "col3": "Miami Heat",
+   "name_player": "Jimmy Butler"
+  },
+  {
+   "col1": "American",
+   "col2": null,
+   "col3": "Philadelphia Warriors",
+   "name_player": "Jim Walsh"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE p.nationality <> 'German' AND CAST(p.olympic_gold_medals AS INT64) > 0 AND CAST(p.olympic_gold_medals AS INT64) <> 0 AND CAST(p.mvp_awards AS INT64) = 0 RETURN p.nationality AS col1, CAST(p.draft_pick AS INT64) AS col2, p.current_team AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 14
+  }
+ ]
+}

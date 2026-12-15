@@ -1,0 +1,77 @@
+{
+ "uid": "mixed_queries_filter_agg_join#10",
+ "rows": [
+  {
+   "col1": "Oklahoma City Thunder",
+   "col2": 1606.6732243658341
+  },
+  {
+   "col1": "Denver Nuggets",
+   "col2": 401.1891582910464
+  },
+  {
+   "col1": "Dallas Mavericks",
+   "col2": 999.2174129676288
+  },
+  {
+   "col1": "Chicago Bulls",
+   "col2": 370.0316013237043
+  },
+  {
+   "col1": "Golden State Warriors",
+   "col2": 3706.2988857719192
+  },
+  {
+   "col1": "Cleveland Cavaliers",
+   "col2": 213.5963194594099
+  },
+  {
+   "col1": "Brooklyn Nets",
+   "col2": 778.1878276315545
+  },
+  {
+   "col1": "Miami Heat",
+   "col2": null
+  },
+  {
+   "col1": "New York Knicks",
+   "col2": 778.1878276315545
+  },
+  {
+   "col1": "Philadelphia 76ers",
+   "col2": 369.61720322605055
+  },
+  {
+   "col1": "Los Angeles Clippers",
+   "col2": 1237.4963191185407
+  },
+  {
+   "col1": "New Orleans Pelicans",
+   "col2": 1606.6732243658341
+  },
+  {
+   "col1": "Detroit Pistons",
+   "col2": 370.0316013237043
+  },
+  {
+   "col1": "Orlando Magic",
+   "col2": null
+  },
+  {
+   "col1": "Indiana Pacers",
+   "col2": 1952.0740387602432
+  },
+  {
+   "col1": "Houston Rockets",
+   "col2": 1650.8584215281662
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document), (p:Player)-[:PlaysFor]->(t), (p)-[:ExtractedFrom]->(:Document), (o:Owner)-[:Owns]->(t), (o)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), (c)-[:ExtractedFrom]->(:Document) WHERE CAST(p.draft_year AS INT64) <= 2005 OR p.position = 'Backcourt' OR CAST(p.draft_pick AS INT64) <= 41 WITH DISTINCT t.team_name AS team_name, c.area AS area RETURN team_name AS col1, SUM(CAST(area AS DOUBLE) * 2.589988110336) AS col2",
+   "error": null,
+   "rows": 16
+  }
+ ]
+}

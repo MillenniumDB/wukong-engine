@@ -1,0 +1,27 @@
+job_type                 scope   reason               type_name  field_name  n  
+-----------------------  ------  -------------------  ---------  ----------  ---
+RELATIONSHIP_EXTRACTION  OBJECT  INVALID_ENDPOINT     PlaysFor               417
+ENTITY_EXTRACTION        OBJECT  MISSING_VALUE        Owner      name        13 
+RELATIONSHIP_EXTRACTION  OBJECT  MISSING_VALUE        PlaysFor   tenure      9  
+RELATIONSHIP_EXTRACTION  OBJECT  UNRESOLVED_ENDPOINT  LocatedIn              3  
+RELATIONSHIP_EXTRACTION  OBJECT  UNRESOLVED_ENDPOINT  PlaysFor               3  
+ENTITY_EXTRACTION        OBJECT  INVALID_PRIMARY_KEY  Owner      name        2  
+RELATIONSHIP_EXTRACTION  OBJECT  INVALID_ENDPOINT     LocatedIn              2  
+RELATIONSHIP_EXTRACTION  OBJECT  INVALID_ENDPOINT     Owns                   2  
+ENTITY_EXTRACTION        OBJECT  MISSING_VALUE        City       city_name   1  
+ENTITY_EXTRACTION        VALUE   REGEX_MISMATCH       Owner      birth_date  1  
+ENTITY_EXTRACTION        VALUE   REGEX_MISMATCH       Player     draft_pick  1  
+
+jobs by type and status:
+job_type                 job_status  jobs
+-----------------------  ----------  ----
+ENTITY_EXTRACTION        COMPLETED   2780
+RELATIONSHIP_EXTRACTION  COMPLETED   1603
+
+tables:
+chunks                    entity_provenance         pipeline_checkpoints    
+collections               entity_type_collections   relationship_extractions
+document_collections      entity_types              relationship_provenance 
+documents                 extraction_batches        relationship_types      
+entities                  extraction_jobs           relationships           
+entity_extractions        extraction_rejections   

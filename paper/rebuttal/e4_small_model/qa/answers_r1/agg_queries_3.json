@@ -1,0 +1,27 @@
+{
+ "uid": "agg_queries#3",
+ "rows": [
+  {
+   "col1": "Frontcourt",
+   "col2": 47.36842105263158
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 45.91111111111111
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IN ['Frontcourt', 'Backcourt']\nWITH p.position AS position,\n     AVG(CAST(date_diff('year', CAST(p.birth_date AS DATE), CASE WHEN p.death_date IS NULL THEN DATE '2026-10-14' ELSE CAST(p.death_date AS DATE) END) AS DOUBLE)) AS average_age\nRETURN position AS col1, average_age AS col2",
+   "error": "Parser exception: Invalid input <AVG(CAST(date_diff('year', CAST(p.birth_date AS DATE), CASE WHEN p.death_date IS NULL THEN DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 4, offset: 101)\n\"     AVG(CAST(date_diff('year', CAST(p.birth_date AS DATE), CASE WHEN p.death_date IS NULL THEN DATE '2026-10-14' ELSE CAST(p.death_date AS DATE) END) AS DOUBLE)) AS average_age\"\n                                                                                                      ^^^^^^^^^^^^",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IN ['Frontcourt', 'Backcourt']\nWITH p.position AS position,\n     p.birth_date AS birth_date,\n     p.death_date AS death_date\nWITH position,\n     CASE\n       WHEN death_date IS NULL THEN 2026 - CAST(SUBSTRING(birth_date, 1, 4) AS INT64)\n       ELSE CAST(SUBSTRING(death_date, 1, 4) AS INT64) - CAST(SUBSTRING(birth_date, 1, 4) AS INT64)\n     END AS age\nRETURN position AS col1, AVG(CAST(age AS DOUBLE)) AS col2",
+   "error": null,
+   "rows": 2
+  }
+ ]
+}

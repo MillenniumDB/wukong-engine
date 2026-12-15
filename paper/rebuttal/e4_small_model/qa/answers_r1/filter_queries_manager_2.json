@@ -1,0 +1,145 @@
+{
+ "uid": "filter_queries_manager#2",
+ "rows": [
+  {
+   "col1": 68,
+   "col2": "Miami Heat",
+   "col3": "Mark Cuban",
+   "name_manager": "Mark Cuban"
+  },
+  {
+   "col1": 68,
+   "col2": "Dallas Mavericks",
+   "col3": "Mark Cuban",
+   "name_manager": "Mark Cuban"
+  },
+  {
+   "col1": 77,
+   "col2": "Miami Heat",
+   "col3": "Micky Arison",
+   "name_manager": "Micky Arison"
+  },
+  {
+   "col1": 70,
+   "col2": "Golden State Valkyries",
+   "col3": "Joseph Steven Lacob",
+   "name_manager": "Joseph Steven Lacob"
+  },
+  {
+   "col1": 71,
+   "col2": "New York Knicks",
+   "col3": "James Lawrence Dolan",
+   "name_manager": "James Lawrence Dolan"
+  },
+  {
+   "col1": 71,
+   "col2": "New York Liberty",
+   "col3": "James Lawrence Dolan",
+   "name_manager": "James Lawrence Dolan"
+  },
+  {
+   "col1": 79,
+   "col2": "New Orleans Pelicans",
+   "col3": "Gayle Marie LaJaunie Bird Benson",
+   "name_manager": "Gayle Marie LaJaunie Bird Benson"
+  },
+  {
+   "col1": 79,
+   "col2": "New Orleans Saints",
+   "col3": "Gayle Marie LaJaunie Bird Benson",
+   "name_manager": "Gayle Marie LaJaunie Bird Benson"
+  },
+  {
+   "col1": 70,
+   "col2": "Los Angeles Clippers",
+   "col3": "Steve Ballmer",
+   "name_manager": "Steve Ballmer"
+  },
+  {
+   "col1": 90,
+   "col2": "Chicago Bulls",
+   "col3": "Jerry Reinsdorf",
+   "name_manager": "Jerry Reinsdorf"
+  },
+  {
+   "col1": 90,
+   "col2": "Chicago White Sox",
+   "col3": "Jerry Reinsdorf",
+   "name_manager": "Jerry Reinsdorf"
+  },
+  {
+   "col1": 91,
+   "col2": "Indiana Fever",
+   "col3": "Herbert Simon",
+   "name_manager": "Herbert Simon"
+  },
+  {
+   "col1": 91,
+   "col2": "Indiana Pacers",
+   "col3": "Herbert Simon",
+   "name_manager": "Herbert Simon"
+  },
+  {
+   "col1": 79,
+   "col2": "Los Angeles Gladiators",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 79,
+   "col2": "Colorado Rapids",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 79,
+   "col2": "Los Angeles Guerrillas",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 79,
+   "col2": "Colorado Mammoth",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 79,
+   "col2": "Los Angeles Rams",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 79,
+   "col2": "Colorado Avalanche",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 79,
+   "col2": "Denver Nuggets",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH o, t, date_diff('year', CAST(strptime(o.birth_date, '%Y/%m/%d') AS DATE), DATE('2026-10-14')) AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH o, t, CAST(date_part('year', CAST(strptime(o.birth_date, '%Y/%m/%d') AS DATE)) AS INT64) AS birth_year, CAST(date_part('month', CAST(strptime(o.birth_date, '%Y/%m/%d') AS DATE)) AS INT64) AS birth_month, CAST(date_part('day', CAST(strptime(o.birth_date, '%Y/%m/%d') AS DATE)) AS INT64) AS birth_day WITH o, t, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": "Catalog exception: function STRPTIME does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH o, t, CAST(split_part(o.birth_date, '/', 1) AS INT64) AS birth_year, CAST(split_part(o.birth_date, '/', 2) AS INT64) AS birth_month, CAST(split_part(o.birth_date, '/', 3) AS INT64) AS birth_day WITH o, t, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": null,
+   "rows": 20
+  }
+ ]
+}

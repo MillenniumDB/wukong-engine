@@ -1,0 +1,357 @@
+# Notas al plan de experimentos del rebuttal
+
+Sobre `wukong_rebuttal_experiments.md` y `wukong_experiment_review_audit.md` (15 de diciembre de 2026).
+La ventana de rebuttal es del 15 al 20 de diciembre según la página oficial de fechas.
+
+El plan E1–E11 coincide con lo que teníamos pensado y sus reglas de trabajo son las correctas: una sola variable
+por experimento, artefactos originales intactos, sin agrandar el alcance. Lo que sigue son ajustes menores.
+Numeración de esquemas: la del paper, s0–s4; s4 es el esquema completo, que en el repositorio se llama s5.
+
+## 1. Lo que ya está hecho
+
+**E3, QA con un solo intento.** Recontado desde las trazas guardadas de las tres construcciones por sistema
+(`paper/uda-nba/m1/results/answers/*/`). Una pregunta cuenta solo si la primera consulta Cypher corrió sin error
+y devolvió filas; si no, vale 0, que es lo que haría el evaluador con una respuesta vacía. Ningún sistema se
+volvió a correr.
+
+| Grafo | 4 intentos | 1 intento | primera consulta con filas |
+|---|---|---|---|
+| Wukong | 0.44 | 0.31 | 66% |
+| OntoGPT | 0.34 | 0.25 | 50% |
+| Neo4j GraphRAG | 0.13 | 0.08 | 44% |
+| LlamaIndex | 0.10 | 0.05 | 43% |
+
+Referencias sin cambio: LLM solo 0.25, LightRAG mix 0.18. El orden se mantiene. La retroalimentación al agente
+es solo el error de la base o "sin filas", nunca el gold.
+
+**E8, rechazos por campo requerido faltante.** En todos los esquemas que corrimos el único campo requerido de
+una entidad es la clave primaria. Contado desde los registros de corrida de Text2KGBench
+(`paper/benchmark/results-x2-r*-*/runs/*.json`, bloque `validation`) y desde la base de staging de la
+construcción de NBA que viene en el zip compartido (`extraction_rejections`):
+
+| Corrida | entidades devueltas | rechazadas por valor requerido faltante |
+|---|---|---|
+| Text2KGBench, solo ontología, corrida 1 | 14,198 | 5 |
+| Text2KGBench, esquema completo, corridas 1–3 | 12,498–12,559 | 0–11 |
+| NBA, una construcción completa del zip compartido (esquema anterior) | 2,137 conservadas | 1 |
+
+Valores opcionales anulados por regex u opciones: 0 en Text2KGBench. Falta correr la misma consulta sobre las
+bases de staging de las tres construcciones del paper:
+
+```sql
+SELECT rejection_scope, rejection_reason, type_name, field_name, SUM(rejection_count)
+FROM extraction_rejections GROUP BY 1, 2, 3, 4;
+```
+
+Con estos números el límite superior del efecto sobre la etapa 2 es tan chico que no hace falta la auditoría de
+candidatos elegibles que pide E8.
+
+**E2, políticas por defecto en s0–s3.** Verificado en `paper/uda-nba/workspace-x6-s*/knowledge_model.json` y en
+el código:
+
+- s0–s3: entidades identificadas por clave primaria (la única política de entidades que el motor implementa);
+  relaciones con política `none`, o sea nunca se deduplican.
+- s4 agrega solo las políticas de relaciones: PlaysFor por extremos más `tenure`, LocatedIn y Owns por extremos.
+  Por eso el paso s3 a s4 mueve las aristas (5,149 a 3,212) y casi nada más: lo de entidades no cambia por
+  construcción.
+- Estrategia de fusión: ninguna variante la declara; el valor por defecto del motor es `keep`, conservar el
+  primer valor.
+- El cargador de Kùzu del harness de QA copia los CSV sin deduplicar (`sys_wukong.py`, `sys_typed.py`), así que
+  las aristas repetidas de s3 sí llegan a la consulta, como pide E2.
+
+Lo que ya existe de s0 y s3, media de tres corridas (`paper/uda-nba/runs/x6/summary.csv`, tabla 6 del paper):
+
+| Variante | entidades encontradas /216 | partidas | atributos exactos / cualquier forma /955 | valores erróneos | relaciones /148 | aristas | tokens de salida |
+|---|---|---|---|---|---|---|---|
+| s0, núcleo | 205 | 62 | 449 / 763 | 47 | 133 | 8,919 | 2.44M |
+| s3, con validación | 214 | 8 | 870 / 870 | 19 | 136 | 5,149 | 1.10M |
+| s4, completo | 214 | 8 | 871 / 871 | 21 | 136 | 3,212 | 1.11M |
+
+Lo que falta y necesita las exportaciones de s0 y s3: las columnas de la tabla 3 (P/R/F1 CEAF, conformidad,
+valores sin respaldo) para s0, y el QA de la tabla 5 para s0 y s3.
+
+**Hechos verificados para E11.** Único tipo de dato: `string` (los demás están comentados en `data_type.py`).
+La clave primaria debe ser un campo marcado `required` y con modo `extract` o `load`; no hay claves compuestas ni
+claves por defecto. Políticas de identidad: entidades `primary_key`; relaciones `none`, `endpoints`,
+`primary_key`. Fusión: `keep`, `replace`, `longest`, `shortest`. En el JSON Schema, `identity` es un alias de
+`primary_key` en el cargador. La frase de MinHash de la sección 2 describe algo que no existe en el motor.
+
+## 2. E3: incluir los cuatro grafos tipados
+
+El plan pide solo Wukong. Ya está calculado para los cuatro y conviene reportarlo así: muestra que el orden se
+mantiene con un intento y que la ventaja de reintentar es parecida para todos los sistemas. Responde mejor a la
+queja de a5f6 que el número de Wukong solo.
+
+**Intervalos pareados con un intento, 15 de diciembre** (`paired.py`, mismo bootstrap del paper, Wukong a un
+intento menos cada sistema; los RAG y el LLM solo no cambian porque ya respondían una vez):
+
+| Wukong (1 intento) menos | diferencia media [IC 95%] | gana / empata / pierde | en el paper (4 intentos) |
+|---|---|---|---|
+| OntoGPT (1 intento) | +0.06 [+0.00, +0.11] | 46 / 33 / 22 | +0.10 [+0.04, +0.17] |
+| LLM solo | +0.06 [−0.01, +0.13] | 53 / 13 / 35 | +0.20 [+0.14, +0.26] |
+| LightRAG mix | +0.13 [+0.06, +0.19] | 64 / 12 / 25 | +0.27 [+0.21, +0.32] |
+| GraphRAG local | +0.21 [+0.14, +0.28] | 69 / 12 / 20 | +0.35 [+0.29, +0.41] |
+| Neo4j GraphRAG (1 intento) | +0.23 [+0.18, +0.28] | 69 / 30 / 2 | +0.31 [+0.27, +0.35] |
+| LlamaIndex (1 intento) | +0.26 [+0.21, +0.31] | 70 / 29 / 2 | +0.35 [+0.30, +0.40] |
+
+Ojo con esto: a un solo intento la ventaja sobre el LLM solo deja de ser significativa y la ventaja sobre OntoGPT
+queda al borde. Hay que decirlo tal cual en el rebuttal y argumentar lo que es cierto: el reintento es del agente,
+no del grafo; se dispara solo con un error de la base o una respuesta vacía y nunca ve el gold; todos los grafos
+tipados lo tienen por igual y el orden entre ellos se mantiene; y los modos RAG no tienen un fallo equivalente
+que reintentar. Sobre los RAG y las otras herramientas la ventaja sigue siendo clara con un intento.
+
+## 3. E4: un modelo chico propietario ya corrió; el de pesos abiertos sigue pendiente
+
+El motor llama a la Responses API de OpenAI a través del SDK y tiene una lista cerrada de modelos en
+`src/wukong_engine/app/llm/model/registry.py`: `gpt-5.6-luna` y `gpt-4.1-mini`. Un modelo de pesos abiertos
+necesita una entrada en esa lista y un servidor compatible con esa API.
+
+Lo corrido hasta ahora usa `gpt-4.1-mini`, que **no es de pesos abiertos**: es un modelo chico propietario de
+OpenAI. Responde la pregunta de dqEG ("un modelo de extracción más chico, o el esquema sin corregir; cualquiera
+de los dos ayuda") y muestra cuánto trabaja la validación estricta con un modelo más débil, pero no responde la
+pregunta de a5f6, que es específicamente sobre pesos abiertos. Hay que presentarlo así en la respuesta.
+
+Para la corrida con pesos abiertos, el camino más corto es `gpt-oss-120b` (o `gpt-oss-20b`), que son los de
+pesos abiertos de OpenAI con licencia Apache y están entrenados para la Responses API, servidos por un proveedor
+que hable esa API (Groq, OpenRouter) o por vLLM en una máquina con GPU. El cambio en el motor es agregar el nombre
+al registro, en una rama aparte; el SDK toma la URL base de `OPENAI_BASE_URL`. Hacer primero una prueba con tres
+artículos para confirmar que las salidas estructuradas estrictas funcionan en ese proveedor; recién después la
+construcción completa (uno o dos dólares), la tabla 3 y el QA. Falta decidir proveedor o máquina.
+
+Agregar QA a E4: cuesta centavos por corrida y el modelo de QA no cambia.
+
+Cifras de referencia con `gpt-5.6-luna` para comparar:
+
+- Tabla 3, Wukong: entidades P 96 / R 99 / F1 98; relaciones 92 / 92 / 92; valores de atributo 98 / 91 / 94;
+  relaciones de valor único 79 / 89 / 84; conformidad de aristas 100.0 y de valores 100; nombres sin respaldo 0.1%,
+  valores 0.3%. QA 0.44 (0.43–0.46).
+- Costo por construcción: 4,447 llamadas, 6.4M tokens de entrada, 1.1M de salida, 18 min.
+- Rechazos de validación por construcción, para el denominador: en NBA (construcción del zip, esquema anterior)
+  1 Owner sin nombre, 14 aristas PlaysFor sin `tenure`, 10 aristas con extremos inválidos, 1 valor anulado por
+  regex, de 2,137 entidades y 3,390 relaciones conservadas; en Text2KGBench, solo ontología, 5 entidades de
+  14,198 devueltas y 69 relaciones de 4,945 (extremos inválidos); esquema completo, 0–11 entidades y 3–17
+  relaciones por corrida. Ninguna llamada fallida ni respuesta indecodificable en esas corridas.
+
+**Corrido el 15 de diciembre: una construcción de NBA con `gpt-4.1-mini`, esquema s4 del paper, configuración de
+la ablación con el modelo como único cambio, motor en `2a94012`.** Puntuada con el código de la tabla 3
+(`nba_quality.py`) junto a las tres construcciones de luna del paper:
+
+| | gpt-4.1-mini, 1 construcción | gpt-5.6-luna, 3 construcciones |
+|---|---|---|
+| Entidades encontradas /216, partidas | 213, 22 | 214, 7–9 |
+| Entidades P / R / F1 | 90 / 99 / 94 | 96–97 / 99 / 97.5–98 |
+| Relaciones P / R / F1 | 83 / 96 / 89 | 90.5–92.6 / 91.9–92.6 / 91.2–92.6 |
+| Atributos P / R / F1 | 95 / 92 / 94 | 97.5–97.8 / 90.7–91.4 / 94.0–94.5 |
+| Atributos exactos, recall | 92 | 90.7–91.4 |
+| Relaciones de valor único P / R / F1 | 50 / 79 / 62 | 77.9–79.7 / 89.1–89.9 / 83.1–84.1 |
+| Conformidad aristas / valores | 100 / 100 | 100 / 100 |
+| Sin respaldo, nombres / valores | 0.0% / 1.1% | 0.0–0.3% / 0.2–0.4% |
+| Nodos, aristas | 2,711, 4,164 | 2,118–2,152, 3,725–3,872 |
+| Llamadas, tokens entrada / salida, tiempo | 4,383, 6.5M / 0.43M, 10.7 min | 4,447, 6.4M / 1.1M, 18 min |
+
+Lectura: con el modelo chico el grafo sigue conforme al 100% y los atributos quedan igual de bien, incluso con
+más recall exacto; lo que se pierde es precisión en relaciones y en el equipo actual, y la deduplicación (22
+entidades partidas contra 8), es decir, la parte que depende de que el modelo elija bien los extremos y escriba
+la clave igual en cada mención. Las respuestas del modelo son mucho más cortas (0.43M tokens de salida contra 1.1M).
+
+Rechazos de validación, que es lo que pregunta a5f6 (observaciones rechazadas / propuestas):
+
+| | gpt-4.1-mini | luna, construcción del zip (esquema anterior) |
+|---|---|---|
+| Relaciones rechazadas | 436 de 7,453 (5.8%): 421 con extremos de tipo inválido (417 PlaysFor), 9 PlaysFor sin `tenure`, 6 con un extremo que no estaba entre los candidatos | 24 de 5,227 (0.5%) |
+| Entidades rechazadas | 16 de 14,243 (0.1%): 13 Owner y 1 City sin nombre, 2 claves que no normalizan | 1 de 13,919 |
+| Valores opcionales anulados | 2 (regex de fecha y de número de draft) | 1 |
+| Llamadas fallidas o respuestas indecodificables | 0 | 0 |
+
+Es decir, la validación estricta trabaja más con el modelo chico, casi toda en aristas con extremos del tipo
+equivocado, y es lo que mantiene la conformidad en 100%. Falta la misma cuenta sobre las tres construcciones de
+luna del paper (Juan).
+
+**QA del grafo de `gpt-4.1-mini` con el protocolo original** (el agente Cypher sigue siendo `gpt-5.6-luna` con
+esfuerzo bajo, hasta 4 intentos, las mismas 101 preguntas y el mismo evaluador; solo cambia el modelo que
+construyó el grafo; costo del QA $0.13):
+
+| F1 macro | Select (8) | Filter (49) | Agg (10) | Join (13) | Mixed (21) | Total (101) |
+|---|---|---|---|---|---|---|
+| Wukong con `gpt-4.1-mini`, 1 grafo | 0.67 | 0.49 | 0.80 | 0.21 | 0.46 | **0.49** |
+| Wukong con `gpt-5.6-luna`, media de 3 grafos (paper) | 0.51 | 0.42 | 0.80 | 0.29 | 0.41 | **0.44** (0.43–0.46) |
+
+Pareado por pregunta, grafo de mini menos la media de los tres grafos de luna: +0.05, IC 95% [−0.00, +0.10],
+gana 51 / empata 8 / pierde 42. Contra cada grafo de luna por separado: +0.03 [−0.02, +0.09], +0.06 [+0.00,
++0.11], +0.05 [−0.01, +0.11]. Contra los demás sistemas del paper: OntoGPT +0.15 [+0.09, +0.21], LLM solo +0.24
+[+0.16, +0.32], LightRAG mix +0.32, Neo4j +0.36, GraphRAG local +0.40, LlamaIndex +0.40 (todos significativos).
+2 respuestas no se pudieron interpretar (4 en la corrida de luna que reproduje).
+
+Lectura: para consultar el grafo, el modelo chico no pierde nada; la diferencia con luna no es significativa y el
+grafo sigue muy por encima de todos los demás sistemas. La peor precisión en el equipo actual (tabla de arriba,
+50 contra 79) no se traslada a las preguntas: en las 23 que piden el equipo actual (o el último), el grafo de
+mini da 0.49 contra 0.35 de luna; en las otras 78, 0.49 contra 0.47. No tengo diagnosticado por qué (el
+evaluador acepta "equipo actual o último", lo que puede perdonar un equipo anterior de más). Join baja (0.21
+contra 0.29), que es donde se cruzan relaciones. Es una sola construcción con mini; si queremos el rango, dos más
+cuestan ~$1 cada una.
+
+## 4. E1: una construcción por herramienta primero
+
+Los rangos entre las tres construcciones fueron de 0.02 o menos en QA. Con cinco días, una construcción de cada
+herramienta da la respuesta; las otras dos se corren si sobra tiempo, y se reporta el número real de corridas.
+
+Sobre el alcance de la guía: la propia auditoría dice que traducir contextos e identidad a texto va más allá de
+lo pedido. Dejarlo en instrucciones, ejemplos, valores admitidos, formatos y descripción del dominio, puestos en
+las descripciones de propiedades o en el prompt de cada herramienta. Los constructores actuales
+(`paper/uda-nba/baselines/neo4j_graphrag_build.py`, `llamaindex_build.py`) solo pasan `description`; el cambio es
+anexar el resto del texto a esa descripción.
+
+Cifras actuales de las dos herramientas, para medir lo que E1 recupera:
+
+| | Entidades P/R/F1 | Relaciones | Atributos | Valor único | Conformidad aristas / valores | Sin respaldo nombres / valores | QA |
+|---|---|---|---|---|---|---|---|
+| Neo4j GraphRAG | 80 / 97 / 88 | 83 / 93 / 88 | 97 / 86 / 91 | 57 / 85 / 68 | 100.0 / 42 | 0.7 / 0.7 | 0.13 (0.11–0.15) |
+| LlamaIndex | 91 / 99 / 95 | 93 / 96 / 95 | 96 / 35 / 51 | 61 / 61 / 61 | 98.9 / 36 | 0.9 / 1.5 | 0.10 (0.09–0.11) |
+| OntoGPT, que sí recibe la guía | 79 / 98 / 88 | 80 / 93 / 86 | 93 / 81 / 86 | 75 / 87 / 81 | 99.7 / 90 | 0.4 / 7.7 | 0.34 |
+| Wukong | 96 / 99 / 98 | 92 / 92 / 92 | 98 / 91 / 94 | 79 / 89 / 84 | 100.0 / 100 | 0.1 / 0.3 | 0.44 |
+
+Valores de atributo en la forma del gold / en cualquier forma, de 955 (`runs/x6/summary.csv`): Neo4j 589 / 817,
+LlamaIndex 242 / 340, OntoGPT 618 / 770, Wukong 871 / 871. En Wukong la guía sola sube los exactos de 467 a 861
+(s1 a s2); ese es el techo razonable de lo que E1 puede mover en las herramientas. Lo que la guía no les da:
+sujeto del documento (registran solo el chunk de la mención) ni identidad por tipo, que son lo que rompe el QA
+según el README de M1.
+
+## 5. E5: no correr el borrador sin corregir aunque E4 se bloquee
+
+`paper/uda-nba/make_schema_variants.py` documenta que los ejemplos del esquema original filtraban respuestas del
+gold (fechas de nacimiento de LeBron James y Antonius Cleveland, estados de Denver y Toronto, el dueño de los
+Hawks, nombres de sujetos). Una corrida del borrador crudo estaría contaminada y un revisor lo notaría. La
+comparación entre borrador y esquema final es la respuesta correcta para P7tZ Q3 y basta para dqEG Q1 junto con E4.
+
+Pendiente confirmar si `paper/uda-nba/workspace/knowledge_model.json` es el borrador del LLM tal cual o ya tiene
+correcciones. Diferencias con s4: un campo nuevo (`current_team`), 4 de 12 campos de Player cambiados, 2 de 5 de
+City, 2 de 3 de Owner, 1 de 3 de Team; mismas políticas de identidad.
+
+Cobertura ya calculada bajo el protocolo E1 (`paper/uda-nba/runs/e1/*_facts.csv`, 990 celdas del gold y 185
+relaciones, incluidas las que apuntan fuera de las tablas del gold; no es el protocolo de la tabla 3):
+
+| Esquema | entidades /216 | partidas | atributos /990 | relaciones /185 |
+|---|---|---|---|---|
+| original (`workspace/`) | 213 | 11 | 889 | 139 |
+| v1, ejemplos con fuga reemplazados | 214 | 7 | 888 | 143 |
+| v2, + nombre común del dueño | 214 | 2 | 900 | 140 |
+| v3, + ejemplos en todos los campos | 213 | 3 | 898 | 141 |
+| completo de octubre, tres corridas (`Wukong-r*`, `Wukong-s4-r*`) | 213–214 | 7–10 | 893–901 | 139–142 |
+
+Es decir, el borrador ya cubría casi lo mismo; las correcciones humanas fueron quitar las fugas, el nombre del
+dueño, los ejemplos y el campo `current_team`, cuyo efecto está en la precisión del equipo actual (46% con el
+campo en la arista, 90% con el campo en el jugador, según `runs/x6/summary.csv`).
+
+**Diff campo por campo, 15 de diciembre** (`workspace/` contra `workspace-x6-s5/`, que es el s4 del paper):
+descripciones, instrucciones, regex, campos requeridos, políticas de identidad, contextos y dominio son
+idénticos. Lo único que cambia es (1) los ejemplos de 9 campos, reemplazados porque los originales eran valores
+del gold (LeBron James, 1984/12/30, Denver, Jeanie Buss, Los Angeles Lakers...), con la instrucción de Team.name
+cambiada solo en el ejemplo que cita, y (2) el campo nuevo `Player.current_team`. Si `workspace/` es el borrador
+del LLM, la respuesta a P7tZ Q3 es que la revisión humana no tocó ninguna definición: quitó ejemplos que
+filtraban el gold y agregó un campo que el borrador no tenía. Confirmar con Juan.
+
+## 6. E7: fijar la métrica ahora
+
+Para no bloquear la codificación, reportar tres niveles sobre los mismos 955 valores del gold:
+
+1. valor en un campo tipado: Wukong y las herramientas guiadas; cero por construcción para LightRAG y GraphRAG;
+   contable en KGGen cuando el triple nombra el atributo;
+2. valor en la forma que prescribe el gold, dentro del texto del nodo o del triple: lo que una consulta por
+   cadena podría recuperar;
+3. cualquier forma: lo que está en el paper.
+
+Cifras actuales del nivel 3, de 955 valores (tabla 3 y `runs/e1/summary.csv`): LightRAG 714 (75%), GraphRAG 729
+(76%), KGGen 488 (51%); Wukong en campo tipado 871 (91%). Los niveles 1 y 2 están por calcular.
+
+**Calculado el 15 de diciembre (niveles 2 y 3, LightRAG y GraphRAG, grafos del zip compartido; el nivel 3
+reproduce exactamente los 714 y 729 del paper, lo que valida el recuento).** Nivel 2 = el valor aparece en la
+forma que prescribe el esquema, que es la del gold: fechas `YYYY/M/D`, Frontcourt/Backcourt, números como dígitos
+sin separadores, cuentas en dígitos junto a lo que cuentan; las cadenas igual que en el nivel 3.
+
+| Grafo | cualquier forma | forma del gold | campo tipado |
+|---|---|---|---|
+| LightRAG | 714 (75%) | 469 (49%) | 0 por construcción |
+| GraphRAG | 729 (76%) | 477 (50%) | 0 por construcción |
+| Wukong | 871 | 871 (91%) | 871 |
+
+Dónde se pierde la forma: fechas de nacimiento 0 de 141 en ambos, posición 4 y 9 de 76, número de draft 7 de 107,
+población 0 de 29 (el texto escribe 715,522 y el esquema pide dígitos), medallas olímpicas 2 de 26; nacionalidad,
+universidad, año de draft, estado y año de compra se conservan. KGGen queda pendiente de su grafo.
+
+Sin extensión a relaciones, como dice el plan. Si se quiere, las etiquetas derivadas por arista ya existen en
+`paper/uda-nba/runs/labels/` y permitirían un recuento estricto sin llamadas nuevas.
+
+## 7. E6: el desglose de errores ya existe para la primera corrida
+
+`wukong-engine/paper/benchmark.md`, secciones 7.4 y 7.5, analiza la corrida de solo ontología del 25 de
+septiembre (misma compilación de la ontología, mismo modelo y esfuerzo; F1 0.26, igual que la del paper). Las
+corridas del paper son `results-x2-r1..3-primary`; para recalcular sobre ellas hace falta el corpus del
+benchmark (`text2kg_report.py --benchmark`), que está en el iMac del trabajo y se recupera estos días. Mientras
+tanto, estas son las cifras:
+
+Por qué se pierden los triples del gold cuyos dos argumentos aparecen en la oración (4,482 alcanzables, 1,883
+acertados, 42%):
+
+| Causa | Triples | Parte de las pérdidas |
+|---|---|---|
+| Un argumento no extraído como entidad | 945 | 36% |
+| Ambos extraídos, pero con tipos que la relación no admite | 798 | 31% |
+| Ambos encontrados, ninguna relación emitida | 403 | 16% |
+| Ningún argumento extraído | 246 | 10% |
+| Par correcto, relación distinta | 207 | 8% |
+
+Los 798 bloqueados por tipos son el 11% de todo el gold; ejemplo, `6_computer:platform`: los objetos se
+extrajeron como `ComputerModel` (143) y `OperatingSystem` (11) y la relación solo admite `Computer` (1). Un
+prompt sin tipos no paga este costo, y eso explica buena parte de la diferencia con el prompting sin ejemplo.
+
+Objetos literales (fechas, cantidades) que el benchmark obliga a modelar como nodos: 1,730 triples, 24% del gold,
+con recall 0.13, contra 0.32 cuando el objeto es una entidad tipada. Con las propiedades literales del paper
+este es el salto de 0.27 a 0.38 en F1 corregido.
+
+Otras dos causas menores: 192 triples con sujeto igual a objeto (3.6%), casi todos en `3_sport:occupation` y
+`8_politics:position_held`, y 187 por elegir otra extensión del mismo span (`comedy` contra `Comedy film`).
+
+Para el denominador: 38% de las 4,062 oraciones no produjeron ningún triple en esa corrida; esas puntúan 0 en
+P/R/F1 pero 1.0 en conformidad.
+
+**Recalculado el 15 de diciembre sobre las tres corridas de solo ontología del paper** (`results-x2-r1..3-primary`;
+workspaces verificados por hash contra los registros de corrida; bases de staging del respaldo X2; benchmark clonado
+de GitHub). Las cifras de septiembre se sostienen:
+
+| Corrida | alcanzables acertados | un argumento no extraído | bloqueados por tipos | ambos sin relación | ninguno extraído | relación distinta |
+|---|---|---|---|---|---|---|
+| 1 | 1,860 de 4,482 (41.5%) | 930 (35.5%) | 808 (30.8%) | 418 (15.9%) | 260 (9.9%) | 206 (7.9%) |
+| 2 | 1,900 (42.4%) | 934 (36.2%) | 793 (30.7%) | 402 (15.6%) | 248 (9.6%) | 205 (7.9%) |
+| 3 | 1,872 (41.8%) | 951 (36.4%) | 798 (30.6%) | 411 (15.7%) | 252 (9.7%) | 198 (7.6%) |
+
+Recall según cómo hubo que modelar el objeto: entidad tipada 0.318–0.323 (5,406 triples), literal forzado a nodo
+0.105–0.120 (1,730 triples), relación fuera de la ontología 0 (96). Relaciones más bloqueadas por tipos en la
+corrida 1: `2_music:performer` 102, `6_computer:platform` 102, `3_sport:sport` 67, `member_of_sports_team` 51,
+`league` 49. Ninguna llamada fallida en las tres corridas. Los reportes completos están en
+`~/wukong-rebuttal/e6_report_r{1,2,3}_primary.md` de la máquina de Sebastián.
+
+## 8. E10: no hay razón registrada
+
+En `outline.tex` y `outline-v2.tex` KARMA e iText2KG aparecen solo como candidatos en la lista de sistemas. No
+hay ninguna nota con la razón de dejarlos fuera. Hay que decidirlo entre los autores y no inventar una.
+
+Hechos verificados el 15 de diciembre en sus repositorios, por si ayudan a la respuesta:
+
+- **KARMA** (`YuxingLu613/KARMA`, MIT): código ejecutable, `pip install karma-nlp`, nueve agentes, solo OpenAI.
+  Construye un grafo desde documentos, pero con un conjunto de tipos biomédico fijo (Drug, Disease, Gene...)
+  normalizado a UMLS y MeSH; el README no muestra forma de darle un esquema o una ontología propios.
+- **iText2KG** (`AuvaLab/itext2kg`, Apache-2.0): `pip install itext2kg`, cualquier modelo de LangChain. Extrae
+  entidades, luego relaciones, y fusiona por similitud coseno de embeddings (umbral 0.7 por defecto). Su único
+  esquema es el modelo pydantic del destilador de documentos, que da forma al texto de entrada, no a los tipos de
+  salida; no acepta una ontología objetivo.
+
+Es decir, ninguno de los dos puede recibir el XSchema de NBA ni una ontología de Text2KGBench: no entran en la
+categoría guiada por esquema del paper. Si se quisiera, iText2KG podría correr como sistema libre de esquema
+más, con el mismo modelo.
+
+## 9. Los números borrados en la reseña de a5f6
+
+El texto pegado perdió las cifras. Son las del paper: Wukong solo ontología F1 corregido 0.27, prompting sin
+ejemplo 0.34, EDC 0.30, EDC+R 0.37; en la tabla de ablación, de s3 a s4 las aristas bajan de 5,149 a 3,212,
+atributos exactos 870 a 871, valores erróneos 19 a 21, entidades partidas 8 y 8; el corpus de QA son 216
+artículos; el agente Cypher tiene hasta 4 intentos contra 1 de los modos RAG.
