@@ -23,7 +23,8 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | E8 | Validation rejections by reason | Text2KGBench (9 builds) and the three NBA small-model builds done; the paper's three NBA builds need their staging DBs | `e8_rejections/` |
 | E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
 | E1 | Neo4j GraphRAG and LlamaIndex given the XSchema's text (guidance, plus each chunk's article type), three builds each, with QA | done | `e1_guidance/README.md` (results by reviewer question), `e1_guidance/notes.md` (design, text-vs-execution matrix, incidents), `e1_guidance/results/` (Table 3 rows per build, QA per question and summary, paired-test inputs, costs), `e1_guidance/configs/` (effective prompts, frozen hashes) |
-| E9, s0/s3 QA | Held-out questions; s0/s3 exports | pending | |
+| E2 | QA on the five ablation variants (s0–s3 new, s4 submitted), three builds each; same Cypher replayed on s3 and s4 graphs; reconciliation audit (effective policies, edges, splits, wrong values) | s1–s4 done; s0 QA scored on 1 of 3 builds (r2, r3 scoring) | `e2_ablation/README.md`, `e2_ablation/notes.md`, `e2_ablation/results/` |
+| E9 | Held-out questions | pending | |
 
 ## Scripts
 
@@ -32,7 +33,8 @@ Wukong build, reusing `paper/uda-nba/nba_quality.py`), `e7_strict_recall.py` (E7
 `rejections.py` (E8 from Text2KGBench run records), `rejections_db.sh` (E8 from a staging DB),
 `run_e4_mini_r2r3.sh` (E4 builds and QA), `e1/` (E1: `guidance.py` renders the XSchema text, `neo4j_guided_build.py`
 and `llamaindex_guided_build.py` wrap the unchanged `paper/uda-nba/baselines/*_build.py`, `quality.py` runs
-`nba_quality.py` with the new builds, `run_e1.sh` / `recover_e1.sh` the builds and QA). Environments: the engine venv for builds; the M1 harness environment
+`nba_quality.py` with the new builds, `run_e1.sh` / `recover_e1.sh` the builds and QA), `e2/` (E2: `qa_variant.py` wraps `m1/sys_wukong.py`, `run_e2.sh`,
+`quality.py`, `reconciliation_audit.py`, `replay.py`, `qa_analysis.py`). Environments: the engine venv for builds; the M1 harness environment
 (`paper/uda-nba/m1/README.md`) for QA; pandas < 3 is required by UDA-Bench's evaluator.
 
 ## Not in git

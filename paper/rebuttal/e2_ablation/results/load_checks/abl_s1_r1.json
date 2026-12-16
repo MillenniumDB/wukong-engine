@@ -1,0 +1,35 @@
+{
+ "run": "/Users/juan/Investigacion/WUKONG/wukong-engine/paper/uda-nba/runs/x6-s1-r1",
+ "doc_level_links": 214,
+ "subject_line_dropped": false,
+ "load_check": {
+  "Player": {
+   "csv": 1812,
+   "kuzu": 1812
+  },
+  "Team": {
+   "csv": 113,
+   "kuzu": 113
+  },
+  "City": {
+   "csv": 63,
+   "kuzu": 63
+  },
+  "Owner": {
+   "csv": 248,
+   "kuzu": 248
+  },
+  "PlaysFor": {
+   "csv": 5887,
+   "kuzu": 5887
+  },
+  "LocatedIn": {
+   "csv": 526,
+   "kuzu": 526
+  },
+  "Owns": {
+   "csv": 379,
+   "kuzu": 379
+  }
+ }
+}
