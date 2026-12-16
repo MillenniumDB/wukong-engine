@@ -1,6 +1,6 @@
 # E2 — QA on the five ablation variants; reconciliation audit
 
-Status: **preliminary for s0** (QA scored on 1 of 3 builds; r2, r3 scoring), complete for s1–s4 (3 builds each).
+Status: complete, 3 builds per variant (2026-12-16).
 New QA for s0–s3; s4 is the submitted QA. Design, effective policies, incidents: `notes.md`. Code: `../scripts/e2/`.
 
 ## dqEG / a5f6 — Which schema components improve downstream QA?
@@ -9,7 +9,7 @@ New QA for s0–s3; s4 is the submitted QA. Design, effective policies, incident
 
 | Variant | Builds | Select | Filter | Agg | Join | Mixed | All (range) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| s0 core | 1 of 3 | .05 | .08 | .23 | .01 | .16 | .102 |
+| s0 core | 3 | .03 | .09 | .28 | .01 | .12 | .097 (.088–.102) |
 | s1 +bindings | 3 | .29 | .17 | .36 | .05 | .13 | .174 (.172–.179) |
 | s2 +guidance | 3 | .45 | .36 | .87 | .07 | .38 | .385 (.354–.413) |
 | s3 +validation | 3 | .42 | .34 | .81 | .08 | .34 | .358 (.355–.360) |
@@ -19,7 +19,7 @@ New QA for s0–s3; s4 is the submitted QA. Design, effective policies, incident
 
 | Step | All | Largest class effect |
 |---|---|---|
-| s1−s0 (s0: 1 build) | +0.072 [+0.042, +0.103], 56/34/11 | Select +0.24 |
+| s1−s0 | +0.077 [+0.050, +0.105], 56/32/13 | Select +0.26, Filter +0.08, Join +0.05 |
 | s2−s1 | +0.211 [+0.161, +0.264], 74/15/12 | Agg +0.51, Mixed +0.25, Filter +0.19 |
 | s3−s2 | −0.027 [−0.052, −0.005], 29/21/51 | small losses across Select/Filter |
 | s4−s3 | +0.087 [+0.053, +0.123], 58/28/15 | Join +0.21 [+0.13, +0.29], 12/0/1 |
@@ -67,7 +67,7 @@ precision is low in s0–s3 because the one-to-one scoring counts every repeated
 
 ## Limitations
 
-- s0 QA is 1 build until r2, r3 are scored.
+- s0 answers contain up to 6M rows (join #19: repeated edges multiplied); scored on all rows, as submitted.
 - s3 and s4 are independent extraction runs, not one extraction reconciled two ways; the replay separates graph from
   query generation, not reconciliation from extraction variation. A replay of reconciliation over stored
   observations (plan item, optional) was not attempted.
