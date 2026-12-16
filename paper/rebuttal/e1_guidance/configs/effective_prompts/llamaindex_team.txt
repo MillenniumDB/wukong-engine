@@ -1,0 +1,44 @@
+Give the following text, extract the knowledge graph according to the provided schema. Try to limit to the output 10 extracted paths.s
+Domain: English Wikipedia articles about NBA basketball: players, NBA teams, the cities that host them, and team owners.
+The text below is a passage from an article about a TEAM (a team article). Extraction guidance for this passage:
+
+Node types:
+- PLAYER: A basketball player who has played in the NBA. Extract every NBA player explicitly named in this passage.
+  For PLAYER nodes extracted from this passage, fill only: name.
+  - name: Full name of the player. The name the player is commonly known by, without nicknames in quotes. Examples: "Larry Bird"; "Dirk Nowitzki". Required.
+- TEAM: An NBA franchise, current or defunct. This article IS about an NBA team. Extract the single team the article is about.
+  For the article's subject, fill: name, founded_year, championships. Other TEAM nodes are not extracted from this article.
+  - name: Full name of the team: location and nickname. Always use the full name, even if the text uses only the nickname (write 'Vancouver Grizzlies', not 'Grizzlies'). Examples: "Vancouver Grizzlies"; "Kansas City Kings"; "Buffalo Braves". Required.
+  - founded_year: Year in which the franchise was founded. The value must match the regular expression ^[0-9]{4}$.
+  - championships: Number of NBA championships the franchise has won. A count, as digits. The value must match the regular expression ^[0-9]{1,2}$.
+- CITY: A city that hosts an NBA team. Extract every city explicitly named in this passage as the home of an NBA team.
+  For CITY nodes extracted from this passage, fill only: name.
+  - name: Name of the city, without the state. Examples: "Kansas City"; "Seattle". Required.
+- OWNER: A person or organization that owns an NBA team. Extract every person or organization named in this passage as the owner of an NBA team.
+  For OWNER nodes extracted from this passage, fill only: name.
+  - name: Full name of the owner. Examples: "Mikhail Prokhorov"; "Comcast Spectacor". Required.
+
+Relationship types:
+- PLAYS_FOR: A player playing, or having played, for an NBA team. Only assert it when the text says the player played for, signed with, or was traded to the team. In this article, extract it only from a PLAYER named in the passage to the article's subject TEAM.
+  - tenure: Whether this is the player's latest NBA team. Use 'latest' for the player's current NBA team or, if the player is no longer active in the NBA, the last NBA team the player played for. Use 'earlier' for any other team. Allowed values: "latest", "earlier" (use exactly one of these). Required.
+- LOCATED_IN: An NBA team being based in a city. The city where the team plays its home games now or, for a defunct team, where it last played. In this article, extract it only from the article's subject TEAM to a CITY named in the passage.
+- OWNS: A person or organization owning an NBA team. Only assert it for the current owner, or controlling owner, of the team. In this article, extract it only from an OWNER named in the passage to the article's subject TEAM.
+  - since_year: Year in which the owner acquired the team. The value must match the regular expression ^[0-9]{4}$.
+-------
+Shortly before the trade deadline with a losing record, the Hawks made it widely known they were willing to trade anyone on their team aside from Young and third-year forward Jalen Johnson. Murray currently has plenty of potential suitors with better records than the Hawks.
+
+Season-by-season record
+
+List of the last five seasons completed by the Hawks. For the full season-by-season history, see List of Atlanta Hawks seasons.
+
+Logos and uniforms
+
+Throughout the club's history, the team has undergone several uniform changes. The Hawks logo has shifted between variations of a full-bodied hawk holding a basketball on its claws and a silhouette of a hawk head (more commonly known as the Pac-Man logo). Red and white have been a part of the team's palette for the most part since the 1950s, but the Hawks also used various accent colors as well. Red, blue and white served as the team's color scheme during the St. Louis and early Atlanta years (1955–70), and they wore red and white uniforms for much of their tenure in St. Louis. The team moved to Atlanta in 1968 and sported baby blue and white uniforms until 1970, when they went with a blue, green and white palette. Starting in 1972, the Hawks wore red and white uniforms with yellow accents, and added black as an accent color in 1992. The color switch coincided with the arrival of the NHL's Atlanta Flames, who wore the same colors and shared the same owner as the Hawks; the now-Calgary Flames even added black a few years after the Hawks made the same tweak. From 2007 to 2015, the Hawks returned to a red, blue and white scheme, adding silver as an accent color.
+On May 1, 2014, the club adopted a stylized version of the 'Pac-Man' logo that it used from 1972 to 1995. The 'Pac-Man' logo (placed in a roundel) would become the team's primary logo after the conclusion of the team's 2014–15 season. On June 24, 2015, the team unveiled its new home, road and alternate uniforms, along with its updated logos and colors. The new color scheme consisted of Torch Red, Volt Green and Georgia Granite Gray. The team also unveiled its new socks and shoes, in conjunction with the NBA's new contract for official game socks with Stance. Previously, official game socks were primarily either white or black, depending on a team's preference. The team wore white for home games, Georgia Granite Gray for road games, and Torch Red as an alternate uniform color.
+As part of the NBA's switch to Nike, the home and road designations were replaced by "Icon", "Association", and "Statement". The Hawks carried over their uniforms that they had worn the previous two seasons. The numbers on the white "Icon" uniform were changed to red with volt green trim; the other two uniforms remained the same.
+On July 21, 2020, the Hawks unveiled new uniforms with a look similar to the set they wore in the mid-1970s. They also returned to the red, black and yellow color scheme they wore from 1992 to 2007, while adding gray as an accent color.
+
+City uniform
+
+The Hawks also wore special edition "City" uniforms as part of its uniform deal with Nike. In the 2017–18 season, the Hawks wore black uniforms with volt green accents, featuring asymmetrical striping inspired from the team's early 1970s uniforms and futuristic fonts as a nod to the city's hip-hop music scene. In the 2018–19 season, the Hawks wore white uniforms with black and metallic gold trim as a nod to the team's 50th anniversary in Atlanta. During the 2019–20 season, the Hawks wore black uniforms with peach accents as a tribute to Atlanta's Peachtree Street. For 2020–21, the Hawks' "City" uniform paid tribute to civil rights icon Martin Luther King Jr., featuring a black base and gold accents. The 2021–22 "City" uniform featured various elements from previous uniforms, including a yellow base from the 2004–07 alternates, the full-bodied hawk logo from the 1995–99 uniform, the "Hawks" script of the 1980s uniforms, the retro "Atlanta" script from the 1970–72 uniforms, and the block numbers and striping of the 1960s uniforms. The Hawks then revisited the Peachtree theme in their 2022–23 "City" uniform, once again wearing black uniforms but with white/peach gradients on the striping and numbers, and a script "Atlanta" in white.
+-------

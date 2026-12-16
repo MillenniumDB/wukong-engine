@@ -1,0 +1,47 @@
+Give the following text, extract the knowledge graph according to the provided schema. Try to limit to the output 10 extracted paths.s
+Domain: English Wikipedia articles about NBA basketball: players, NBA teams, the cities that host them, and team owners.
+The text below is a passage from an article about an OWNER (an owner article). Extraction guidance for this passage:
+
+Node types:
+- PLAYER: A basketball player who has played in the NBA. Extract every NBA player explicitly named in this passage.
+  For PLAYER nodes extracted from this passage, fill only: name.
+  - name: Full name of the player. The name the player is commonly known by, without nicknames in quotes. Examples: "Larry Bird"; "Dirk Nowitzki". Required.
+- TEAM: An NBA franchise, current or defunct. Extract every NBA team explicitly named in this passage. Do not extract college, international or minor-league teams.
+  For TEAM nodes extracted from this passage, fill only: name.
+  - name: Full name of the team: location and nickname. Always use the full name, even if the text uses only the nickname (write 'Vancouver Grizzlies', not 'Grizzlies'). Examples: "Vancouver Grizzlies"; "Kansas City Kings"; "Buffalo Braves". Required.
+- CITY: A city that hosts an NBA team. Do not extract CITY nodes from this article.
+- OWNER: A person or organization that owns an NBA team. This article IS about a team owner. Extract the single owner the article is about.
+  For the article's subject, fill: name, birth_date, nationality. Other OWNER nodes are not extracted from this article.
+  - name: Full name of the owner. Examples: "Mikhail Prokhorov"; "Comcast Spectacor". Required.
+  - birth_date: Birth date of the owner, if a person. Use the format YYYY/M/D, without leading zeros. The value must match the regular expression ^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$.
+  - nationality: Nationality of the owner, as a demonym. Examples: "Russian".
+
+Relationship types:
+- PLAYS_FOR: A player playing, or having played, for an NBA team. Only assert it when the text says the player played for, signed with, or was traded to the team. Do not extract PLAYS_FOR relationships from this article.
+- LOCATED_IN: An NBA team being based in a city. The city where the team plays its home games now or, for a defunct team, where it last played. Do not extract LOCATED_IN relationships from this article.
+- OWNS: A person or organization owning an NBA team. Only assert it for the current owner, or controlling owner, of the team. In this article, extract it only from the article's subject OWNER to a TEAM named in the passage.
+  - since_year: Year in which the owner acquired the team. The value must match the regular expression ^[0-9]{4}$.
+-------
+Tom Gores
+
+Tom Gores (born Tewfiq Georgious, Arabic: توفيق جورجيوس; July 31, 1964) is an American billionaire businessman. He is the founder of Platinum Equity, a private equity firm headquartered in Beverly Hills, California. In June 2011, Gores and Platinum Equity became the owners of the National Basketball Association's Detroit Pistons. He became the sole owner in 2015. As of July 2024, his net worth was estimated at $9.1 billion.
+
+Early life and education
+
+Gores was born in Nazareth, Israel on July 31, 1964. He was the fifth of six children in a practicing Catholic family with a father of Greek descent and a mother of Lebanese descent. When he was around five years old, he and his family left Nazareth and settled in Genesee, Michigan located 10 miles northeast of Flint. His first job involved stocking shelves at his uncle's grocery store in Genesee. While a student at Genesee High School, Gores played defensive back in football, middle infielder in baseball, and guard in basketball.
+After high school, he attended Michigan State University, where he worked as a janitor and telemarketer to make ends meet. He graduated in 1986 with a bachelor's degree in construction management.
+
+Career
+
+
+Early career and Platinum Equity
+
+After college, Gores had a short stint at Continental Telephone before helping found a lumber-logistics software firm (Ventech). In 1989, he and his wife drove from Michigan to Los Angeles in a used Cadillac to run the firm's West Coast operations. In 1995, Gores founded Platinum Equity in his home in Sherman Oaks. At the outset, Gores cold-called businesses to see if they had any divisions they were looking to offload. He found his first project with Litigation Services, Inc. (LSI), a then unprofitable firm that created computer-generated re-creations of accidents for courtroom evidence and testimony. He acquired it for $200,000, reorganized some of the corporate structure, and returned it to profitability within six months. Between 1996 and 2001, Gores led 32 acquisitions, including those of Pilot Software, Racal, and Williams Communications. By the following year, Platinum Equity's portfolio included units of Motorola, Fujitsu, and Alcatel.
+Gores was first listed on the Forbes 400 list of the wealthiest Americans in 2002. In 2006, he led a deal to acquire PNA Steel, ultimately selling it to Reliance Steel & Aluminum Co. in 2008 for a net profit of $512 million. In May 2009, Gores purchased The San Diego Union-Tribune for an estimated $30 million (the newspaper was sold in 2011 for $110 million). By 2009, Gores had facilitated in excess of 100 deals through Platinum Equity.
+
+Acquisition of the Detroit Pistons
+
+Gores had shown interest in purchasing and was one of the front runners to become the owner of the NBA's Detroit Pistons after the death of the long-time owner, Bill Davidson, in 2009. In October 2010, it was reported that then-Detroit Red Wings and Detroit Tigers owner, Mike Ilitch, would purchase Detroit's NBA franchise. But, after Ilitch's exclusive 30-day negotiating period with Davidson's widow (Karen) ended, Gores showed renewed interest. He secured an exclusive negotiating period of his own in January 2011 and was presumed to become the next owner of the Pistons.
+On June 1, 2011, Gores and Platinum Equity bought Palace Sports and Entertainment (PS&E) (the parent company of the Pistons and their former arena, The Palace of Auburn Hills) becoming the third owner in the franchise's 70-year history. The purchase price of $325 million was referred to as a "shocking bargain" by Crain's Detroit Business, although, in January 2011, Forbes had valued it at only $35 million more than eventual purchase price. Early in his tenure as owner, Gores approved $10-million worth of renovations to the Palace of Auburn Hills. He also instituted programs like "Seats for Soldiers"—which provides free tickets for PS&E events to U.S. military members and their families— and "Come Together"—a program celebrating community service, leadership, and volunteerism throughout Michigan.
+In September 2015, Gores purchased Platinum Equity's stake in the Pistons to become the franchise's sole owner. He had previously held a 51% stake while Platinum held 49%.
+-------

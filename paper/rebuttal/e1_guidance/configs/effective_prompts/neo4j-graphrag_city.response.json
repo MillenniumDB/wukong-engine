@@ -1,0 +1,15 @@
+{
+ "nodes": [
+  {
+   "id": "0",
+   "label": "City",
+   "properties": {
+    "name": "Denver",
+    "state_name": "Colorado",
+    "population": "715522"
+   },
+   "embedding_properties": {}
+  }
+ ],
+ "relationships": []
+}

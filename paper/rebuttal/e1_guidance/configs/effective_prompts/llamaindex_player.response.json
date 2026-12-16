@@ -1,0 +1,80 @@
+{
+ "triplets": [
+  {
+   "subject": {
+    "type": "PLAYER",
+    "name": "Antonius Cleveland",
+    "properties": {
+     "birth_date": "1994/2/2",
+     "death_date": null,
+     "nationality": "American",
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": "Southeast Missouri State University",
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": "Atlanta Hawks}},",
+     "founded_year": null,
+     "championships": null,
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   },
+   "relation": {
+    "type": "PLAYS_FOR",
+    "properties": {
+     "tenure": "earlier",
+     "since_year": null
+    }
+   },
+   "object": {
+    "type": "TEAM",
+    "name": "Dallas Mavericks",
+    "properties": null
+   }
+  },
+  {
+   "subject": {
+    "type": "PLAYER",
+    "name": "Antonius Cleveland",
+    "properties": {
+     "birth_date": "1994/2/2",
+     "death_date": null,
+     "nationality": "American",
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": "Southeast Missouri State University",
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": "Atlanta Hawks}},",
+     "founded_year": null,
+     "championships": null,
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   },
+   "relation": {
+    "type": "PLAYS_FOR",
+    "properties": {
+     "tenure": "latest",
+     "since_year": null
+    }
+   },
+   "object": {
+    "type": "TEAM",
+    "name": "Atlanta Hawks",
+    "properties": null
+   }
+  }
+ ]
+}

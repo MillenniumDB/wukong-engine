@@ -1,0 +1,1819 @@
+system,build,uid,type,parsed,f1
+Wukong,1,agg_queries#1,Agg,True,0.8
+Wukong,1,agg_queries#10,Agg,True,0.7894660894660894
+Wukong,1,agg_queries#2,Agg,True,0.9698101462807345
+Wukong,1,agg_queries#3,Agg,True,0.7941553830555839
+Wukong,1,agg_queries#4,Agg,True,0.9803835697040408
+Wukong,1,agg_queries#5,Agg,True,0.9698101462807345
+Wukong,1,agg_queries#6,Agg,True,0.9655816460034581
+Wukong,1,agg_queries#7,Agg,True,0.9595398866453435
+Wukong,1,agg_queries#8,Agg,False,0.0
+Wukong,1,agg_queries#9,Agg,True,1.0
+Wukong,1,filter_queries_city#1,Filter,True,0.6666666666666666
+Wukong,1,filter_queries_city#2,Filter,True,0.0
+Wukong,1,filter_queries_city#5,Filter,True,0.7160493827160493
+Wukong,1,filter_queries_city#6,Filter,True,0.8205128205128204
+Wukong,1,filter_queries_manager#1,Filter,True,0.5476190476190477
+Wukong,1,filter_queries_manager#2,Filter,True,0.5416666666666667
+Wukong,1,filter_queries_manager#3,Filter,True,0.5777777777777778
+Wukong,1,filter_queries_manager#5,Filter,True,0.6
+Wukong,1,filter_queries_manager#6,Filter,True,0.4938271604938272
+Wukong,1,filter_queries_player#1,Filter,True,0.23030303030303031
+Wukong,1,filter_queries_player#11,Filter,True,0.4855072463768116
+Wukong,1,filter_queries_player#12,Filter,True,1.0
+Wukong,1,filter_queries_player#13,Filter,True,0.09950248756218906
+Wukong,1,filter_queries_player#14,Filter,True,0.33744855967078186
+Wukong,1,filter_queries_player#15,Filter,True,0.6330935251798561
+Wukong,1,filter_queries_player#16,Filter,True,0.36111111111111116
+Wukong,1,filter_queries_player#17,Filter,True,0.6148867313915858
+Wukong,1,filter_queries_player#18,Filter,True,0.3178294573643411
+Wukong,1,filter_queries_player#19,Filter,True,0.10256410256410257
+Wukong,1,filter_queries_player#2,Filter,True,0.6215139442231076
+Wukong,1,filter_queries_player#20,Filter,True,0.5
+Wukong,1,filter_queries_player#24,Filter,True,0.0
+Wukong,1,filter_queries_player#25,Filter,False,0.0
+Wukong,1,filter_queries_player#26,Filter,True,0.3833333333333333
+Wukong,1,filter_queries_player#27,Filter,True,0.312267657992565
+Wukong,1,filter_queries_player#28,Filter,True,0.6666666666666666
+Wukong,1,filter_queries_player#29,Filter,True,0.2579365079365079
+Wukong,1,filter_queries_player#3,Filter,True,0.5432098765432098
+Wukong,1,filter_queries_player#30,Filter,True,0.5250737463126843
+Wukong,1,filter_queries_player#31,Filter,True,0.5308641975308642
+Wukong,1,filter_queries_player#32,Filter,True,0.29422718808193665
+Wukong,1,filter_queries_player#33,Filter,True,0.15584415584415584
+Wukong,1,filter_queries_player#34,Filter,True,0.7632398753894081
+Wukong,1,filter_queries_player#36,Filter,True,0.07407407407407408
+Wukong,1,filter_queries_player#4,Filter,True,0.0
+Wukong,1,filter_queries_player#5,Filter,True,0.13793103448275862
+Wukong,1,filter_queries_player#6,Filter,True,1.0
+Wukong,1,filter_queries_player#7,Filter,True,0.6666666666666666
+Wukong,1,filter_queries_player#8,Filter,True,0.5833333333333334
+Wukong,1,filter_queries_player#9,Filter,True,0.5897435897435898
+Wukong,1,filter_queries_team#1,Filter,True,0.0
+Wukong,1,filter_queries_team#10,Filter,True,0.270042194092827
+Wukong,1,filter_queries_team#11,Filter,True,0.6416666666666667
+Wukong,1,filter_queries_team#12,Filter,True,1.0
+Wukong,1,filter_queries_team#2,Filter,True,0.23501199040767384
+Wukong,1,filter_queries_team#3,Filter,True,0.34146341463414637
+Wukong,1,filter_queries_team#5,Filter,True,0.65
+Wukong,1,filter_queries_team#6,Filter,True,0.26107226107226106
+Wukong,1,filter_queries_team#9,Filter,True,0.5277777777777778
+Wukong,1,join_queries#10,Join,True,0.16
+Wukong,1,join_queries#11,Join,True,0.24301075268817202
+Wukong,1,join_queries#12,Join,True,0.4095563139931741
+Wukong,1,join_queries#13,Join,True,0.37406143344709897
+Wukong,1,join_queries#15,Join,True,0.13818181818181818
+Wukong,1,join_queries#18,Join,True,0.1781818181818182
+Wukong,1,join_queries#19,Join,True,0.14181818181818182
+Wukong,1,join_queries#2,Join,True,0.6469072164948454
+Wukong,1,join_queries#4,Join,True,0.288265306122449
+Wukong,1,join_queries#5,Join,True,0.8125
+Wukong,1,join_queries#7,Join,True,0.14
+Wukong,1,join_queries#8,Join,True,0.1875
+Wukong,1,join_queries#9,Join,True,0.21875
+Wukong,1,mixed_queries_agg_join#1,Mixed,True,0.7636363636363637
+Wukong,1,mixed_queries_agg_join#2,Mixed,True,0.6000000000000001
+Wukong,1,mixed_queries_filter_agg_join#10,Mixed,True,0.22159092476392517
+Wukong,1,mixed_queries_filter_agg_join#11,Mixed,True,0.807449494949495
+Wukong,1,mixed_queries_filter_agg_join#12,Mixed,True,0.25
+Wukong,1,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Wukong,1,mixed_queries_filter_agg_join#5,Mixed,False,0.0
+Wukong,1,mixed_queries_filter_agg_join#6,Mixed,True,0.6946558998247649
+Wukong,1,mixed_queries_filter_agg_join#7,Mixed,True,0.4242424242424243
+Wukong,1,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+Wukong,1,mixed_queries_filter_agg_player#1,Mixed,True,0.5023041474654377
+Wukong,1,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Wukong,1,mixed_queries_filter_agg_player#3,Mixed,True,0.3882569024765967
+Wukong,1,mixed_queries_filter_agg_player#4,Mixed,True,1.0
+Wukong,1,mixed_queries_filter_agg_player#5,Mixed,True,0.30154905335628224
+Wukong,1,mixed_queries_filter_agg_player#6,Mixed,True,0.4065934065934066
+Wukong,1,mixed_queries_filter_join#10,Mixed,True,0.09183673469387754
+Wukong,1,mixed_queries_filter_join#11,Mixed,True,0.25757575757575757
+Wukong,1,mixed_queries_filter_join#5,Mixed,True,0.2040650406504065
+Wukong,1,mixed_queries_filter_join#6,Mixed,True,0.1733333333333333
+Wukong,1,mixed_queries_filter_join#9,Mixed,True,0.40358744394618834
+Wukong,1,select_queries_city#1,Select,True,0.37931034482758624
+Wukong,1,select_queries_manager#1,Select,True,0.7777777777777777
+Wukong,1,select_queries_player#1,Select,True,0.8785714285714286
+Wukong,1,select_queries_player#2,Select,True,0.5535714285714286
+Wukong,1,select_queries_player#3,Select,True,0.2642857142857143
+Wukong,1,select_queries_player#4,Select,True,0.29285714285714287
+Wukong,1,select_queries_player#5,Select,True,0.6285714285714286
+Wukong,1,select_queries_player#6,Select,True,0.3982142857142857
+Wukong,2,agg_queries#1,Agg,True,0.8
+Wukong,2,agg_queries#10,Agg,False,0.0
+Wukong,2,agg_queries#2,Agg,True,0.9698101462807345
+Wukong,2,agg_queries#3,Agg,False,0.0
+Wukong,2,agg_queries#4,Agg,True,0.9803835697040408
+Wukong,2,agg_queries#5,Agg,True,0.9698101462807345
+Wukong,2,agg_queries#6,Agg,True,0.9871876854264148
+Wukong,2,agg_queries#7,Agg,True,0.9826060057746613
+Wukong,2,agg_queries#8,Agg,True,0.9870828096634547
+Wukong,2,agg_queries#9,Agg,True,1.0
+Wukong,2,filter_queries_city#1,Filter,True,1.0
+Wukong,2,filter_queries_city#2,Filter,True,0.0
+Wukong,2,filter_queries_city#5,Filter,True,0.7037037037037037
+Wukong,2,filter_queries_city#6,Filter,True,0.8205128205128204
+Wukong,2,filter_queries_manager#1,Filter,True,0.528735632183908
+Wukong,2,filter_queries_manager#2,Filter,True,0.5490196078431373
+Wukong,2,filter_queries_manager#3,Filter,True,0.5777777777777778
+Wukong,2,filter_queries_manager#5,Filter,True,0.6
+Wukong,2,filter_queries_manager#6,Filter,True,0.46913580246913583
+Wukong,2,filter_queries_player#1,Filter,True,0.17805383022774326
+Wukong,2,filter_queries_player#11,Filter,True,0.4565217391304348
+Wukong,2,filter_queries_player#12,Filter,True,0.0
+Wukong,2,filter_queries_player#13,Filter,True,0.02099737532808399
+Wukong,2,filter_queries_player#14,Filter,True,0.3731138545953361
+Wukong,2,filter_queries_player#15,Filter,True,0.6187050359712231
+Wukong,2,filter_queries_player#16,Filter,True,0.38095238095238093
+Wukong,2,filter_queries_player#17,Filter,True,0.5889967637540453
+Wukong,2,filter_queries_player#18,Filter,True,0.30952380952380953
+Wukong,2,filter_queries_player#19,Filter,True,0.0
+Wukong,2,filter_queries_player#2,Filter,True,0.6321381142098274
+Wukong,2,filter_queries_player#20,Filter,True,0.3636363636363636
+Wukong,2,filter_queries_player#24,Filter,True,0.0
+Wukong,2,filter_queries_player#25,Filter,False,0.0
+Wukong,2,filter_queries_player#26,Filter,True,0.3666666666666667
+Wukong,2,filter_queries_player#27,Filter,True,0.27715355805243447
+Wukong,2,filter_queries_player#28,Filter,True,0.5129802699896158
+Wukong,2,filter_queries_player#29,Filter,True,0.34074074074074073
+Wukong,2,filter_queries_player#3,Filter,True,0.5432098765432098
+Wukong,2,filter_queries_player#30,Filter,True,0.503030303030303
+Wukong,2,filter_queries_player#31,Filter,True,0.5308641975308642
+Wukong,2,filter_queries_player#32,Filter,True,0.23643410852713176
+Wukong,2,filter_queries_player#33,Filter,False,0.0
+Wukong,2,filter_queries_player#34,Filter,True,0.7757009345794392
+Wukong,2,filter_queries_player#36,Filter,True,0.0784313725490196
+Wukong,2,filter_queries_player#4,Filter,True,0.0
+Wukong,2,filter_queries_player#5,Filter,True,0.04242424242424243
+Wukong,2,filter_queries_player#6,Filter,True,1.0
+Wukong,2,filter_queries_player#7,Filter,True,0.6133333333333334
+Wukong,2,filter_queries_player#8,Filter,True,0.5591397849462366
+Wukong,2,filter_queries_player#9,Filter,True,0.5512820512820512
+Wukong,2,filter_queries_team#1,Filter,True,0.0
+Wukong,2,filter_queries_team#10,Filter,True,0.2616033755274262
+Wukong,2,filter_queries_team#11,Filter,True,0.6413502109704642
+Wukong,2,filter_queries_team#12,Filter,True,0.8571428571428571
+Wukong,2,filter_queries_team#2,Filter,True,0.21728395061728398
+Wukong,2,filter_queries_team#3,Filter,True,0.31223628691983124
+Wukong,2,filter_queries_team#5,Filter,True,0.6166666666666667
+Wukong,2,filter_queries_team#6,Filter,True,0.25821596244131456
+Wukong,2,filter_queries_team#9,Filter,True,0.4976525821596243
+Wukong,2,join_queries#10,Join,True,0.23529411764705882
+Wukong,2,join_queries#11,Join,True,0.2301075268817204
+Wukong,2,join_queries#12,Join,True,0.39317406143344713
+Wukong,2,join_queries#13,Join,True,0.3631399317406144
+Wukong,2,join_queries#15,Join,False,0.0
+Wukong,2,join_queries#18,Join,True,0.17454545454545456
+Wukong,2,join_queries#19,Join,True,0.15636363636363637
+Wukong,2,join_queries#2,Join,True,0.6019900497512438
+Wukong,2,join_queries#4,Join,True,0.25875
+Wukong,2,join_queries#5,Join,True,0.8015873015873016
+Wukong,2,join_queries#7,Join,True,0.20588235294117646
+Wukong,2,join_queries#8,Join,True,0.21875
+Wukong,2,join_queries#9,Join,True,0.21875
+Wukong,2,mixed_queries_agg_join#1,Mixed,True,0.6181818181818182
+Wukong,2,mixed_queries_agg_join#2,Mixed,True,0.6000000000000001
+Wukong,2,mixed_queries_filter_agg_join#10,Mixed,True,0.2188436920929656
+Wukong,2,mixed_queries_filter_agg_join#11,Mixed,True,0.8456439393939394
+Wukong,2,mixed_queries_filter_agg_join#12,Mixed,True,0.25
+Wukong,2,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Wukong,2,mixed_queries_filter_agg_join#5,Mixed,True,0.5
+Wukong,2,mixed_queries_filter_agg_join#6,Mixed,True,0.717640728261717
+Wukong,2,mixed_queries_filter_agg_join#7,Mixed,True,0.14285714285714288
+Wukong,2,mixed_queries_filter_agg_join#9,Mixed,True,0.6588089330024813
+Wukong,2,mixed_queries_filter_agg_player#1,Mixed,True,0.47186147186147187
+Wukong,2,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Wukong,2,mixed_queries_filter_agg_player#3,Mixed,True,0.3875450334534225
+Wukong,2,mixed_queries_filter_agg_player#4,Mixed,True,0.5
+Wukong,2,mixed_queries_filter_agg_player#5,Mixed,True,0.3228328213005633
+Wukong,2,mixed_queries_filter_agg_player#6,Mixed,True,0.3333333333333333
+Wukong,2,mixed_queries_filter_join#10,Mixed,True,0.08
+Wukong,2,mixed_queries_filter_join#11,Mixed,True,0.265625
+Wukong,2,mixed_queries_filter_join#5,Mixed,True,0.14428739693757361
+Wukong,2,mixed_queries_filter_join#6,Mixed,True,0.12371134020618557
+Wukong,2,mixed_queries_filter_join#9,Mixed,True,0.37500000000000006
+Wukong,2,select_queries_city#1,Select,True,0.37931034482758624
+Wukong,2,select_queries_manager#1,Select,True,0.7777777777777777
+Wukong,2,select_queries_player#1,Select,True,0.8785714285714286
+Wukong,2,select_queries_player#2,Select,True,0.5392857142857143
+Wukong,2,select_queries_player#3,Select,True,0.22142857142857145
+Wukong,2,select_queries_player#4,Select,True,0.1839080459770115
+Wukong,2,select_queries_player#5,Select,True,0.6071428571428572
+Wukong,2,select_queries_player#6,Select,True,0.3767857142857143
+Wukong,3,agg_queries#1,Agg,True,0.8
+Wukong,3,agg_queries#10,Agg,True,0.7894660894660894
+Wukong,3,agg_queries#2,Agg,True,0.9698101462807345
+Wukong,3,agg_queries#3,Agg,False,0.0
+Wukong,3,agg_queries#4,Agg,True,0.9594131905216553
+Wukong,3,agg_queries#5,Agg,True,0.9698101462807345
+Wukong,3,agg_queries#6,Agg,True,0.9655816460034581
+Wukong,3,agg_queries#7,Agg,True,0.9585830651194887
+Wukong,3,agg_queries#8,Agg,True,0.7877251780477588
+Wukong,3,agg_queries#9,Agg,True,1.0
+Wukong,3,filter_queries_city#1,Filter,True,1.0
+Wukong,3,filter_queries_city#2,Filter,True,0.0
+Wukong,3,filter_queries_city#5,Filter,True,0.7283950617283951
+Wukong,3,filter_queries_city#6,Filter,True,0.7222222222222223
+Wukong,3,filter_queries_manager#1,Filter,True,0.5777777777777778
+Wukong,3,filter_queries_manager#2,Filter,True,0.5098039215686275
+Wukong,3,filter_queries_manager#3,Filter,True,0.6222222222222222
+Wukong,3,filter_queries_manager#5,Filter,True,0.6236559139784946
+Wukong,3,filter_queries_manager#6,Filter,True,0.5476190476190477
+Wukong,3,filter_queries_player#1,Filter,True,0.18219461697722564
+Wukong,3,filter_queries_player#11,Filter,True,0.463768115942029
+Wukong,3,filter_queries_player#12,Filter,True,0.0
+Wukong,3,filter_queries_player#13,Filter,True,0.06153846153846154
+Wukong,3,filter_queries_player#14,Filter,True,0.32918395573997233
+Wukong,3,filter_queries_player#15,Filter,True,0.6282973621103117
+Wukong,3,filter_queries_player#16,Filter,True,0.25474254742547425
+Wukong,3,filter_queries_player#17,Filter,True,0.5889967637540453
+Wukong,3,filter_queries_player#18,Filter,False,0.0
+Wukong,3,filter_queries_player#19,Filter,True,0.0
+Wukong,3,filter_queries_player#2,Filter,False,0.0
+Wukong,3,filter_queries_player#20,Filter,True,0.3636363636363636
+Wukong,3,filter_queries_player#24,Filter,True,0.0
+Wukong,3,filter_queries_player#25,Filter,True,0.5761006289308176
+Wukong,3,filter_queries_player#26,Filter,True,0.3833333333333333
+Wukong,3,filter_queries_player#27,Filter,True,0.3009950248756219
+Wukong,3,filter_queries_player#28,Filter,True,0.6381322957198444
+Wukong,3,filter_queries_player#29,Filter,True,0.30123456790123454
+Wukong,3,filter_queries_player#3,Filter,True,0.5432098765432098
+Wukong,3,filter_queries_player#30,Filter,True,0.5090909090909091
+Wukong,3,filter_queries_player#31,Filter,True,0.5333333333333333
+Wukong,3,filter_queries_player#32,Filter,True,0.25
+Wukong,3,filter_queries_player#33,Filter,False,0.0
+Wukong,3,filter_queries_player#34,Filter,True,0.7704402515723271
+Wukong,3,filter_queries_player#36,Filter,True,0.08888888888888889
+Wukong,3,filter_queries_player#4,Filter,True,0.0
+Wukong,3,filter_queries_player#5,Filter,True,0.07079646017699115
+Wukong,3,filter_queries_player#6,Filter,True,1.0
+Wukong,3,filter_queries_player#7,Filter,True,0.6133333333333334
+Wukong,3,filter_queries_player#8,Filter,True,0.5111111111111111
+Wukong,3,filter_queries_player#9,Filter,True,0.5490196078431373
+Wukong,3,filter_queries_team#1,Filter,True,0.0
+Wukong,3,filter_queries_team#10,Filter,True,0.29370629370629375
+Wukong,3,filter_queries_team#11,Filter,True,0.6166666666666667
+Wukong,3,filter_queries_team#12,Filter,True,1.0
+Wukong,3,filter_queries_team#2,Filter,True,0.25268817204301075
+Wukong,3,filter_queries_team#3,Filter,True,0.43478260869565216
+Wukong,3,filter_queries_team#5,Filter,True,0.6578947368421052
+Wukong,3,filter_queries_team#6,Filter,True,0.2956989247311828
+Wukong,3,filter_queries_team#9,Filter,True,0.5333333333333333
+Wukong,3,join_queries#10,Join,True,0.15384615384615385
+Wukong,3,join_queries#11,Join,True,0.2306878306878307
+Wukong,3,join_queries#12,Join,True,0.41111111111111115
+Wukong,3,join_queries#13,Join,True,0.28105263157894733
+Wukong,3,join_queries#15,Join,True,0.15575221238938056
+Wukong,3,join_queries#18,Join,True,0.10386740331491713
+Wukong,3,join_queries#19,Join,True,0.15575221238938056
+Wukong,3,join_queries#2,Join,True,0.4680451127819548
+Wukong,3,join_queries#4,Join,True,0.2801047120418848
+Wukong,3,join_queries#5,Join,True,0.8174603174603174
+Wukong,3,join_queries#7,Join,True,0.13461538461538464
+Wukong,3,join_queries#8,Join,True,0.23529411764705882
+Wukong,3,join_queries#9,Join,True,0.23529411764705882
+Wukong,3,mixed_queries_agg_join#1,Mixed,True,0.7545454545454546
+Wukong,3,mixed_queries_agg_join#2,Mixed,True,0.6000000000000001
+Wukong,3,mixed_queries_filter_agg_join#10,Mixed,True,0.20855616448369427
+Wukong,3,mixed_queries_filter_agg_join#11,Mixed,True,0.6828282828282829
+Wukong,3,mixed_queries_filter_agg_join#12,Mixed,True,0.25
+Wukong,3,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Wukong,3,mixed_queries_filter_agg_join#5,Mixed,True,0.5222222222222223
+Wukong,3,mixed_queries_filter_agg_join#6,Mixed,True,0.48710571184995743
+Wukong,3,mixed_queries_filter_agg_join#7,Mixed,True,0.23529411764705882
+Wukong,3,mixed_queries_filter_agg_join#9,Mixed,True,0.6595208070617906
+Wukong,3,mixed_queries_filter_agg_player#1,Mixed,True,0.48660714285714285
+Wukong,3,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Wukong,3,mixed_queries_filter_agg_player#3,Mixed,True,0.4415824915824915
+Wukong,3,mixed_queries_filter_agg_player#4,Mixed,True,0.5
+Wukong,3,mixed_queries_filter_agg_player#5,Mixed,True,0.18482142857142858
+Wukong,3,mixed_queries_filter_agg_player#6,Mixed,True,0.36144578313253006
+Wukong,3,mixed_queries_filter_join#10,Mixed,True,0.05555555555555555
+Wukong,3,mixed_queries_filter_join#11,Mixed,True,0.25806451612903225
+Wukong,3,mixed_queries_filter_join#5,Mixed,True,0.24736842105263157
+Wukong,3,mixed_queries_filter_join#6,Mixed,True,0.24489795918367346
+Wukong,3,mixed_queries_filter_join#9,Mixed,True,0.33333333333333337
+Wukong,3,select_queries_city#1,Select,True,0.37931034482758624
+Wukong,3,select_queries_manager#1,Select,True,0.8602150537634409
+Wukong,3,select_queries_player#1,Select,True,0.8714285714285713
+Wukong,3,select_queries_player#2,Select,True,0.42173913043478267
+Wukong,3,select_queries_player#3,Select,True,0.24285714285714285
+Wukong,3,select_queries_player#4,Select,True,0.2738095238095238
+Wukong,3,select_queries_player#5,Select,True,0.6178571428571429
+Wukong,3,select_queries_player#6,Select,True,0.3839285714285714
+Neo4j-GraphRAG,1,agg_queries#1,Agg,True,0.8
+Neo4j-GraphRAG,1,agg_queries#10,Agg,False,0.0
+Neo4j-GraphRAG,1,agg_queries#2,Agg,True,0.6944910106899902
+Neo4j-GraphRAG,1,agg_queries#3,Agg,True,0.0
+Neo4j-GraphRAG,1,agg_queries#4,Agg,False,0.0
+Neo4j-GraphRAG,1,agg_queries#5,Agg,True,0.6998684850523662
+Neo4j-GraphRAG,1,agg_queries#6,Agg,False,0.0
+Neo4j-GraphRAG,1,agg_queries#7,Agg,False,0.0
+Neo4j-GraphRAG,1,agg_queries#8,Agg,False,0.0
+Neo4j-GraphRAG,1,agg_queries#9,Agg,True,0.5424242424242424
+Neo4j-GraphRAG,1,filter_queries_city#1,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_city#2,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_city#5,Filter,True,0.32098765432098764
+Neo4j-GraphRAG,1,filter_queries_city#6,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_manager#1,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_manager#2,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_manager#3,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_manager#5,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_manager#6,Filter,True,0.03021148036253776
+Neo4j-GraphRAG,1,filter_queries_player#1,Filter,True,0.10683760683760685
+Neo4j-GraphRAG,1,filter_queries_player#11,Filter,True,0.04270833333333333
+Neo4j-GraphRAG,1,filter_queries_player#12,Filter,True,0.0
+Neo4j-GraphRAG,1,filter_queries_player#13,Filter,True,0.005797101449275363
+Neo4j-GraphRAG,1,filter_queries_player#14,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#15,Filter,True,0.5387453874538746
+Neo4j-GraphRAG,1,filter_queries_player#16,Filter,True,0.002701485817199459
+Neo4j-GraphRAG,1,filter_queries_player#17,Filter,True,0.20233463035019453
+Neo4j-GraphRAG,1,filter_queries_player#18,Filter,True,0.1912568306010929
+Neo4j-GraphRAG,1,filter_queries_player#19,Filter,True,0.0
+Neo4j-GraphRAG,1,filter_queries_player#2,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#20,Filter,True,0.026402640264026403
+Neo4j-GraphRAG,1,filter_queries_player#24,Filter,True,0.0
+Neo4j-GraphRAG,1,filter_queries_player#25,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#26,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#27,Filter,True,0.03460603460603461
+Neo4j-GraphRAG,1,filter_queries_player#28,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#29,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#3,Filter,True,0.2923976608187135
+Neo4j-GraphRAG,1,filter_queries_player#30,Filter,True,0.14777777777777776
+Neo4j-GraphRAG,1,filter_queries_player#31,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#32,Filter,True,0.21442495126705655
+Neo4j-GraphRAG,1,filter_queries_player#33,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#34,Filter,True,0.6534914361001317
+Neo4j-GraphRAG,1,filter_queries_player#36,Filter,False,0.0
+Neo4j-GraphRAG,1,filter_queries_player#4,Filter,True,0.0
+Neo4j-GraphRAG,1,filter_queries_player#5,Filter,True,0.005797101449275362
+Neo4j-GraphRAG,1,filter_queries_player#6,Filter,True,0.0
+Neo4j-GraphRAG,1,filter_queries_player#7,Filter,True,0.5
+Neo4j-GraphRAG,1,filter_queries_player#8,Filter,True,0.3440860215053763
+Neo4j-GraphRAG,1,filter_queries_player#9,Filter,True,0.19047619047619047
+Neo4j-GraphRAG,1,filter_queries_team#1,Filter,True,0.0
+Neo4j-GraphRAG,1,filter_queries_team#10,Filter,True,0.10189982728842832
+Neo4j-GraphRAG,1,filter_queries_team#11,Filter,True,0.3359173126614987
+Neo4j-GraphRAG,1,filter_queries_team#12,Filter,True,0.28571428571428575
+Neo4j-GraphRAG,1,filter_queries_team#2,Filter,True,0.08955223880597014
+Neo4j-GraphRAG,1,filter_queries_team#3,Filter,True,0.0023414405713114996
+Neo4j-GraphRAG,1,filter_queries_team#5,Filter,True,0.27811860940695293
+Neo4j-GraphRAG,1,filter_queries_team#6,Filter,True,0.08117443868739206
+Neo4j-GraphRAG,1,filter_queries_team#9,Filter,True,0.09401709401709402
+Neo4j-GraphRAG,1,join_queries#10,Join,True,0.003699788583509513
+Neo4j-GraphRAG,1,join_queries#11,Join,True,0.0010190812345744539
+Neo4j-GraphRAG,1,join_queries#12,Join,True,0.015078148942690776
+Neo4j-GraphRAG,1,join_queries#13,Join,True,0.010542445602206558
+Neo4j-GraphRAG,1,join_queries#15,Join,False,0.0
+Neo4j-GraphRAG,1,join_queries#18,Join,True,0.00015955325089748705
+Neo4j-GraphRAG,1,join_queries#19,Join,True,0.00020210078447015028
+Neo4j-GraphRAG,1,join_queries#2,Join,True,0.00043936731107205627
+Neo4j-GraphRAG,1,join_queries#4,Join,True,0.012557427258805513
+Neo4j-GraphRAG,1,join_queries#5,Join,True,0.2248520710059172
+Neo4j-GraphRAG,1,join_queries#7,Join,True,0.003699788583509513
+Neo4j-GraphRAG,1,join_queries#8,Join,True,0.00013301409949454643
+Neo4j-GraphRAG,1,join_queries#9,Join,True,0.0111731843575419
+Neo4j-GraphRAG,1,mixed_queries_agg_join#1,Mixed,True,0.40845070422535207
+Neo4j-GraphRAG,1,mixed_queries_agg_join#2,Mixed,False,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#11,Mixed,True,0.04430769230769231
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#12,Mixed,True,0.14285714285714285
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#5,Mixed,False,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#6,Mixed,True,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#7,Mixed,True,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_player#1,Mixed,True,0.326530612244898
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_player#3,Mixed,True,0.4299945265462507
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_player#4,Mixed,True,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_player#5,Mixed,True,0.2658496732026144
+Neo4j-GraphRAG,1,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_join#10,Mixed,True,5.506001541680431e-05
+Neo4j-GraphRAG,1,mixed_queries_filter_join#11,Mixed,True,0.00881057268722467
+Neo4j-GraphRAG,1,mixed_queries_filter_join#5,Mixed,True,0.009507424846070265
+Neo4j-GraphRAG,1,mixed_queries_filter_join#6,Mixed,False,0.0
+Neo4j-GraphRAG,1,mixed_queries_filter_join#9,Mixed,True,0.03571428571428571
+Neo4j-GraphRAG,1,select_queries_city#1,Select,True,0.1887905604719764
+Neo4j-GraphRAG,1,select_queries_manager#1,Select,True,0.05913978494623656
+Neo4j-GraphRAG,1,select_queries_player#1,Select,True,0.08923208923208925
+Neo4j-GraphRAG,1,select_queries_player#2,Select,True,0.03303303303303303
+Neo4j-GraphRAG,1,select_queries_player#3,Select,True,0.02059202059202059
+Neo4j-GraphRAG,1,select_queries_player#4,Select,True,0.03003003003003003
+Neo4j-GraphRAG,1,select_queries_player#5,Select,True,0.010296010296010296
+Neo4j-GraphRAG,1,select_queries_player#6,Select,True,0.0429000429000429
+Neo4j-GraphRAG,2,agg_queries#1,Agg,True,0.4
+Neo4j-GraphRAG,2,agg_queries#10,Agg,True,0.7927009699161598
+Neo4j-GraphRAG,2,agg_queries#2,Agg,True,0.6150985872884178
+Neo4j-GraphRAG,2,agg_queries#3,Agg,True,0.0
+Neo4j-GraphRAG,2,agg_queries#4,Agg,True,0.9803835697040408
+Neo4j-GraphRAG,2,agg_queries#5,Agg,True,0.6090684523809524
+Neo4j-GraphRAG,2,agg_queries#6,Agg,False,0.0
+Neo4j-GraphRAG,2,agg_queries#7,Agg,True,0.0
+Neo4j-GraphRAG,2,agg_queries#8,Agg,False,0.0
+Neo4j-GraphRAG,2,agg_queries#9,Agg,True,0.6898148148148149
+Neo4j-GraphRAG,2,filter_queries_city#1,Filter,True,0.028985507246376815
+Neo4j-GraphRAG,2,filter_queries_city#2,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_city#5,Filter,True,0.3333333333333333
+Neo4j-GraphRAG,2,filter_queries_city#6,Filter,True,0.6666666666666666
+Neo4j-GraphRAG,2,filter_queries_manager#1,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_manager#2,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_manager#3,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_manager#5,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_manager#6,Filter,True,0.03597883597883598
+Neo4j-GraphRAG,2,filter_queries_player#1,Filter,True,0.10683760683760685
+Neo4j-GraphRAG,2,filter_queries_player#11,Filter,True,0.10462287104622871
+Neo4j-GraphRAG,2,filter_queries_player#12,Filter,True,0.1212121212121212
+Neo4j-GraphRAG,2,filter_queries_player#13,Filter,True,0.02347417840375587
+Neo4j-GraphRAG,2,filter_queries_player#14,Filter,True,0.12172923777019341
+Neo4j-GraphRAG,2,filter_queries_player#15,Filter,True,0.5748792270531401
+Neo4j-GraphRAG,2,filter_queries_player#16,Filter,True,0.002764976958525346
+Neo4j-GraphRAG,2,filter_queries_player#17,Filter,True,0.22053231939163498
+Neo4j-GraphRAG,2,filter_queries_player#18,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#19,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#2,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#20,Filter,True,0.38888888888888884
+Neo4j-GraphRAG,2,filter_queries_player#24,Filter,True,0.0
+Neo4j-GraphRAG,2,filter_queries_player#25,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#26,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#27,Filter,True,0.03327596098680436
+Neo4j-GraphRAG,2,filter_queries_player#28,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#29,Filter,True,0.06023391812865497
+Neo4j-GraphRAG,2,filter_queries_player#3,Filter,True,0.28735632183908044
+Neo4j-GraphRAG,2,filter_queries_player#30,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#31,Filter,True,0.15040650406504066
+Neo4j-GraphRAG,2,filter_queries_player#32,Filter,True,0.2209302325581395
+Neo4j-GraphRAG,2,filter_queries_player#33,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#34,Filter,True,0.6936572199730094
+Neo4j-GraphRAG,2,filter_queries_player#36,Filter,False,0.0
+Neo4j-GraphRAG,2,filter_queries_player#4,Filter,True,0.0
+Neo4j-GraphRAG,2,filter_queries_player#5,Filter,True,0.011494252873563218
+Neo4j-GraphRAG,2,filter_queries_player#6,Filter,True,0.0
+Neo4j-GraphRAG,2,filter_queries_player#7,Filter,True,0.0695970695970696
+Neo4j-GraphRAG,2,filter_queries_player#8,Filter,True,0.38095238095238093
+Neo4j-GraphRAG,2,filter_queries_player#9,Filter,True,0.22535211267605634
+Neo4j-GraphRAG,2,filter_queries_team#1,Filter,True,0.0
+Neo4j-GraphRAG,2,filter_queries_team#10,Filter,True,0.06694560669456066
+Neo4j-GraphRAG,2,filter_queries_team#11,Filter,True,0.2598870056497175
+Neo4j-GraphRAG,2,filter_queries_team#12,Filter,True,0.2051282051282051
+Neo4j-GraphRAG,2,filter_queries_team#2,Filter,True,0.0016608160646208433
+Neo4j-GraphRAG,2,filter_queries_team#3,Filter,True,0.12750455373406192
+Neo4j-GraphRAG,2,filter_queries_team#5,Filter,True,0.26285714285714284
+Neo4j-GraphRAG,2,filter_queries_team#6,Filter,True,0.09195402298850575
+Neo4j-GraphRAG,2,filter_queries_team#9,Filter,True,0.006208911614317019
+Neo4j-GraphRAG,2,join_queries#10,Join,True,0.0036572622779519337
+Neo4j-GraphRAG,2,join_queries#11,Join,True,0.0009924339196226786
+Neo4j-GraphRAG,2,join_queries#12,Join,True,0.015305873750913968
+Neo4j-GraphRAG,2,join_queries#13,Join,True,0.0105288813063612
+Neo4j-GraphRAG,2,join_queries#15,Join,False,0.0
+Neo4j-GraphRAG,2,join_queries#18,Join,True,0.00015751132112620594
+Neo4j-GraphRAG,2,join_queries#19,Join,True,0.00019688915140775743
+Neo4j-GraphRAG,2,join_queries#2,Join,True,0.09242424242424241
+Neo4j-GraphRAG,2,join_queries#4,Join,False,0.0
+Neo4j-GraphRAG,2,join_queries#5,Join,True,0.2247191011235955
+Neo4j-GraphRAG,2,join_queries#7,Join,True,0.0036572622779519337
+Neo4j-GraphRAG,2,join_queries#8,Join,True,0.01146131805157593
+Neo4j-GraphRAG,2,join_queries#9,Join,True,0.01146131805157593
+Neo4j-GraphRAG,2,mixed_queries_agg_join#1,Mixed,True,0.4611872146118721
+Neo4j-GraphRAG,2,mixed_queries_agg_join#2,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#11,Mixed,True,0.06089743589743589
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#12,Mixed,True,0.16666666666666669
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#3,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#5,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#6,Mixed,True,0.11347797501643656
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#7,Mixed,True,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_join#9,Mixed,True,0.6111111111111112
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_player#1,Mixed,True,0.32
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_player#3,Mixed,True,0.3875450334534225
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_player#4,Mixed,True,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_player#5,Mixed,True,0.19734779987944542
+Neo4j-GraphRAG,2,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_join#10,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_join#11,Mixed,True,0.013282732447817837
+Neo4j-GraphRAG,2,mixed_queries_filter_join#5,Mixed,True,2.5369034511173816e-05
+Neo4j-GraphRAG,2,mixed_queries_filter_join#6,Mixed,False,0.0
+Neo4j-GraphRAG,2,mixed_queries_filter_join#9,Mixed,True,0.03785780240073869
+Neo4j-GraphRAG,2,select_queries_city#1,Select,True,0.228956228956229
+Neo4j-GraphRAG,2,select_queries_manager#1,Select,True,0.0006903282629912638
+Neo4j-GraphRAG,2,select_queries_player#1,Select,True,0.09210526315789475
+Neo4j-GraphRAG,2,select_queries_player#2,Select,True,0.037061403508771934
+Neo4j-GraphRAG,2,select_queries_player#3,Select,True,0.020175438596491232
+Neo4j-GraphRAG,2,select_queries_player#4,Select,True,0.03333333333333333
+Neo4j-GraphRAG,2,select_queries_player#5,Select,True,0.010087719298245616
+Neo4j-GraphRAG,2,select_queries_player#6,Select,True,0.04035087719298246
+Neo4j-GraphRAG,3,agg_queries#1,Agg,True,0.5
+Neo4j-GraphRAG,3,agg_queries#10,Agg,True,0.8466403443361968
+Neo4j-GraphRAG,3,agg_queries#2,Agg,True,0.6223456741909448
+Neo4j-GraphRAG,3,agg_queries#3,Agg,True,0.0
+Neo4j-GraphRAG,3,agg_queries#4,Agg,True,0.9397272677102106
+Neo4j-GraphRAG,3,agg_queries#5,Agg,True,0.6223456741909448
+Neo4j-GraphRAG,3,agg_queries#6,Agg,False,0.0
+Neo4j-GraphRAG,3,agg_queries#7,Agg,True,0.9584189549077331
+Neo4j-GraphRAG,3,agg_queries#8,Agg,False,0.0
+Neo4j-GraphRAG,3,agg_queries#9,Agg,True,0.5518518518518518
+Neo4j-GraphRAG,3,filter_queries_city#1,Filter,True,0.038461538461538464
+Neo4j-GraphRAG,3,filter_queries_city#2,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_city#5,Filter,True,0.36936936936936937
+Neo4j-GraphRAG,3,filter_queries_city#6,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_manager#1,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_manager#2,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_manager#3,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_manager#5,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_manager#6,Filter,True,0.03278688524590164
+Neo4j-GraphRAG,3,filter_queries_player#1,Filter,True,0.11111111111111112
+Neo4j-GraphRAG,3,filter_queries_player#11,Filter,True,0.09903381642512077
+Neo4j-GraphRAG,3,filter_queries_player#12,Filter,True,0.0
+Neo4j-GraphRAG,3,filter_queries_player#13,Filter,True,0.028921998247151623
+Neo4j-GraphRAG,3,filter_queries_player#14,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#15,Filter,True,0.5487364620938627
+Neo4j-GraphRAG,3,filter_queries_player#16,Filter,True,0.0010141987829614604
+Neo4j-GraphRAG,3,filter_queries_player#17,Filter,True,0.20363636363636362
+Neo4j-GraphRAG,3,filter_queries_player#18,Filter,True,0.0
+Neo4j-GraphRAG,3,filter_queries_player#19,Filter,True,0.0
+Neo4j-GraphRAG,3,filter_queries_player#2,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#20,Filter,True,0.3333333333333333
+Neo4j-GraphRAG,3,filter_queries_player#24,Filter,True,0.08888888888888889
+Neo4j-GraphRAG,3,filter_queries_player#25,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#26,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#27,Filter,True,0.06153846153846154
+Neo4j-GraphRAG,3,filter_queries_player#28,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#29,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#3,Filter,True,0.024922118380062308
+Neo4j-GraphRAG,3,filter_queries_player#30,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#31,Filter,True,0.15320910973084886
+Neo4j-GraphRAG,3,filter_queries_player#32,Filter,True,0.2170542635658915
+Neo4j-GraphRAG,3,filter_queries_player#33,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#34,Filter,True,0.6889818688981869
+Neo4j-GraphRAG,3,filter_queries_player#36,Filter,False,0.0
+Neo4j-GraphRAG,3,filter_queries_player#4,Filter,True,0.0
+Neo4j-GraphRAG,3,filter_queries_player#5,Filter,True,0.01694915254237288
+Neo4j-GraphRAG,3,filter_queries_player#6,Filter,True,0.6666666666666666
+Neo4j-GraphRAG,3,filter_queries_player#7,Filter,True,0.5
+Neo4j-GraphRAG,3,filter_queries_player#8,Filter,True,0.35555555555555557
+Neo4j-GraphRAG,3,filter_queries_player#9,Filter,True,0.22055137844611528
+Neo4j-GraphRAG,3,filter_queries_team#1,Filter,True,0.0
+Neo4j-GraphRAG,3,filter_queries_team#10,Filter,True,0.11951447245564895
+Neo4j-GraphRAG,3,filter_queries_team#11,Filter,True,0.355889724310777
+Neo4j-GraphRAG,3,filter_queries_team#12,Filter,True,0.7499999999999999
+Neo4j-GraphRAG,3,filter_queries_team#2,Filter,True,0.001572891555965875
+Neo4j-GraphRAG,3,filter_queries_team#3,Filter,True,0.0024949675370701144
+Neo4j-GraphRAG,3,filter_queries_team#5,Filter,True,0.17708333333333334
+Neo4j-GraphRAG,3,filter_queries_team#6,Filter,True,0.0012405495868735808
+Neo4j-GraphRAG,3,filter_queries_team#9,Filter,True,0.3047619047619048
+Neo4j-GraphRAG,3,join_queries#10,Join,True,9.256523931949211e-07
+Neo4j-GraphRAG,3,join_queries#11,Join,True,0.0010016870518768453
+Neo4j-GraphRAG,3,join_queries#12,Join,True,0.016616855947399884
+Neo4j-GraphRAG,3,join_queries#13,Join,True,0.010400478182904963
+Neo4j-GraphRAG,3,join_queries#15,Join,False,0.0
+Neo4j-GraphRAG,3,join_queries#18,Join,True,0.00017960908610670893
+Neo4j-GraphRAG,3,join_queries#19,Join,True,0.00022187004754358158
+Neo4j-GraphRAG,3,join_queries#2,Join,True,0.10378117457763476
+Neo4j-GraphRAG,3,join_queries#4,Join,False,0.0
+Neo4j-GraphRAG,3,join_queries#5,Join,True,0.00016121664830588174
+Neo4j-GraphRAG,3,join_queries#7,Join,True,0.003804347826086957
+Neo4j-GraphRAG,3,join_queries#8,Join,True,0.010638297872340425
+Neo4j-GraphRAG,3,join_queries#9,Join,True,0.010638297872340425
+Neo4j-GraphRAG,3,mixed_queries_agg_join#1,Mixed,True,0.39436619718309857
+Neo4j-GraphRAG,3,mixed_queries_agg_join#2,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#11,Mixed,True,0.05866666666666667
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#12,Mixed,True,0.14285714285714285
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#3,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#5,Mixed,True,0.32258064516129037
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#6,Mixed,True,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#7,Mixed,True,0.16666666666666669
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_player#1,Mixed,True,0.05555555555555555
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_player#3,Mixed,True,0.44119911991199123
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_player#4,Mixed,True,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_player#5,Mixed,True,0.1926163723916533
+Neo4j-GraphRAG,3,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_join#10,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_join#11,Mixed,True,0.011299435028248588
+Neo4j-GraphRAG,3,mixed_queries_filter_join#5,Mixed,True,0.013101109741060421
+Neo4j-GraphRAG,3,mixed_queries_filter_join#6,Mixed,False,0.0
+Neo4j-GraphRAG,3,mixed_queries_filter_join#9,Mixed,True,0.034371643394199784
+Neo4j-GraphRAG,3,select_queries_city#1,Select,True,0.23809523809523805
+Neo4j-GraphRAG,3,select_queries_manager#1,Select,True,0.062196307094266275
+Neo4j-GraphRAG,3,select_queries_player#1,Select,True,0.0930839495432797
+Neo4j-GraphRAG,3,select_queries_player#2,Select,True,0.03414528055676381
+Neo4j-GraphRAG,3,select_queries_player#3,Select,True,0.019138755980861243
+Neo4j-GraphRAG,3,select_queries_player#4,Select,True,0.03102798318109323
+Neo4j-GraphRAG,3,select_queries_player#5,Select,True,0.009134406263592866
+Neo4j-GraphRAG,3,select_queries_player#6,Select,True,0.04349717268377555
+Neo4j-GraphRAG +guidance,1,agg_queries#1,Agg,True,0.8
+Neo4j-GraphRAG +guidance,1,agg_queries#10,Agg,False,0.0
+Neo4j-GraphRAG +guidance,1,agg_queries#2,Agg,True,0.9777777777777777
+Neo4j-GraphRAG +guidance,1,agg_queries#3,Agg,True,0.7813819815219663
+Neo4j-GraphRAG +guidance,1,agg_queries#4,Agg,True,0.9803835697040408
+Neo4j-GraphRAG +guidance,1,agg_queries#5,Agg,True,0.9782850241545894
+Neo4j-GraphRAG +guidance,1,agg_queries#6,Agg,True,0.9655816460034581
+Neo4j-GraphRAG +guidance,1,agg_queries#7,Agg,True,0.982723878979739
+Neo4j-GraphRAG +guidance,1,agg_queries#8,Agg,True,0.7877251780477588
+Neo4j-GraphRAG +guidance,1,agg_queries#9,Agg,True,1.0
+Neo4j-GraphRAG +guidance,1,filter_queries_city#1,Filter,True,0.1176470588235294
+Neo4j-GraphRAG +guidance,1,filter_queries_city#2,Filter,True,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_city#5,Filter,True,0.6432748538011696
+Neo4j-GraphRAG +guidance,1,filter_queries_city#6,Filter,True,0.8888888888888888
+Neo4j-GraphRAG +guidance,1,filter_queries_manager#1,Filter,False,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_manager#2,Filter,False,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_manager#3,Filter,True,0.05533596837944663
+Neo4j-GraphRAG +guidance,1,filter_queries_manager#5,Filter,False,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_manager#6,Filter,True,0.05847953216374269
+Neo4j-GraphRAG +guidance,1,filter_queries_player#1,Filter,True,0.14623655913978492
+Neo4j-GraphRAG +guidance,1,filter_queries_player#11,Filter,True,0.44604316546762596
+Neo4j-GraphRAG +guidance,1,filter_queries_player#12,Filter,True,0.380952380952381
+Neo4j-GraphRAG +guidance,1,filter_queries_player#13,Filter,True,0.020024420024420026
+Neo4j-GraphRAG +guidance,1,filter_queries_player#14,Filter,True,0.35116598079561046
+Neo4j-GraphRAG +guidance,1,filter_queries_player#15,Filter,True,0.5904761904761905
+Neo4j-GraphRAG +guidance,1,filter_queries_player#16,Filter,True,0.3544303797468354
+Neo4j-GraphRAG +guidance,1,filter_queries_player#17,Filter,True,0.5714285714285714
+Neo4j-GraphRAG +guidance,1,filter_queries_player#18,Filter,True,0.08717948717948719
+Neo4j-GraphRAG +guidance,1,filter_queries_player#19,Filter,False,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_player#2,Filter,True,0.5843621399176956
+Neo4j-GraphRAG +guidance,1,filter_queries_player#20,Filter,True,0.5555555555555555
+Neo4j-GraphRAG +guidance,1,filter_queries_player#24,Filter,True,0.07407407407407408
+Neo4j-GraphRAG +guidance,1,filter_queries_player#25,Filter,True,0.5358974358974359
+Neo4j-GraphRAG +guidance,1,filter_queries_player#26,Filter,True,0.04519230769230769
+Neo4j-GraphRAG +guidance,1,filter_queries_player#27,Filter,True,0.2915173237753883
+Neo4j-GraphRAG +guidance,1,filter_queries_player#28,Filter,True,0.6330749354005167
+Neo4j-GraphRAG +guidance,1,filter_queries_player#29,Filter,True,0.08540218470705063
+Neo4j-GraphRAG +guidance,1,filter_queries_player#3,Filter,True,0.5476190476190476
+Neo4j-GraphRAG +guidance,1,filter_queries_player#30,Filter,True,0.4867256637168142
+Neo4j-GraphRAG +guidance,1,filter_queries_player#31,Filter,True,0.45679012345679015
+Neo4j-GraphRAG +guidance,1,filter_queries_player#32,Filter,True,0.1295238095238095
+Neo4j-GraphRAG +guidance,1,filter_queries_player#33,Filter,True,0.10328638497652583
+Neo4j-GraphRAG +guidance,1,filter_queries_player#34,Filter,True,0.7663551401869159
+Neo4j-GraphRAG +guidance,1,filter_queries_player#36,Filter,True,0.0784313725490196
+Neo4j-GraphRAG +guidance,1,filter_queries_player#4,Filter,True,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_player#5,Filter,True,0.08259587020648967
+Neo4j-GraphRAG +guidance,1,filter_queries_player#6,Filter,True,1.0
+Neo4j-GraphRAG +guidance,1,filter_queries_player#7,Filter,True,0.5277777777777777
+Neo4j-GraphRAG +guidance,1,filter_queries_player#8,Filter,True,0.5238095238095238
+Neo4j-GraphRAG +guidance,1,filter_queries_player#9,Filter,True,0.5751633986928105
+Neo4j-GraphRAG +guidance,1,filter_queries_team#1,Filter,False,0.0
+Neo4j-GraphRAG +guidance,1,filter_queries_team#10,Filter,True,0.2072072072072072
+Neo4j-GraphRAG +guidance,1,filter_queries_team#11,Filter,True,0.34222222222222226
+Neo4j-GraphRAG +guidance,1,filter_queries_team#12,Filter,True,0.7499999999999999
+Neo4j-GraphRAG +guidance,1,filter_queries_team#2,Filter,True,0.21544715447154472
+Neo4j-GraphRAG +guidance,1,filter_queries_team#3,Filter,True,0.30303030303030304
+Neo4j-GraphRAG +guidance,1,filter_queries_team#5,Filter,True,0.4615384615384615
+Neo4j-GraphRAG +guidance,1,filter_queries_team#6,Filter,True,0.18834080717488788
+Neo4j-GraphRAG +guidance,1,filter_queries_team#9,Filter,True,0.32020997375328086
+Neo4j-GraphRAG +guidance,1,join_queries#10,Join,True,0.006398537477148081
+Neo4j-GraphRAG +guidance,1,join_queries#11,Join,True,0.00475486292799454
+Neo4j-GraphRAG +guidance,1,join_queries#12,Join,True,0.05118243243243244
+Neo4j-GraphRAG +guidance,1,join_queries#13,Join,True,2.540057845332195e-05
+Neo4j-GraphRAG +guidance,1,join_queries#15,Join,True,0.0008454244259111161
+Neo4j-GraphRAG +guidance,1,join_queries#18,Join,True,0.0009139723523363417
+Neo4j-GraphRAG +guidance,1,join_queries#19,Join,True,0.0009368216611447503
+Neo4j-GraphRAG +guidance,1,join_queries#2,Join,True,0.5550660792951543
+Neo4j-GraphRAG +guidance,1,join_queries#4,Join,True,0.04641350210970464
+Neo4j-GraphRAG +guidance,1,join_queries#5,Join,True,0.4297520661157025
+Neo4j-GraphRAG +guidance,1,join_queries#7,Join,True,0.006398537477148081
+Neo4j-GraphRAG +guidance,1,join_queries#8,Join,True,0.023529411764705882
+Neo4j-GraphRAG +guidance,1,join_queries#9,Join,True,0.023529411764705882
+Neo4j-GraphRAG +guidance,1,mixed_queries_agg_join#1,Mixed,True,0.463768115942029
+Neo4j-GraphRAG +guidance,1,mixed_queries_agg_join#2,Mixed,True,0.5
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#10,Mixed,True,0.09090909733904623
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#11,Mixed,True,0.7983660130718955
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#12,Mixed,True,0.2
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#5,Mixed,True,0.39181286549707606
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#6,Mixed,True,0.7290984800969831
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#7,Mixed,True,0.06666666666666668
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_join#9,Mixed,True,0.6093073593073594
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_player#1,Mixed,True,0.48571428571428577
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_player#3,Mixed,True,0.44168076706147774
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_player#4,Mixed,True,0.25
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_player#5,Mixed,True,0.20274553571428572
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_agg_player#6,Mixed,True,0.23333333333333336
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_join#10,Mixed,True,0.0
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_join#11,Mixed,True,0.006599378881987578
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_join#5,Mixed,True,0.12382934443288242
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_join#6,Mixed,False,0.0
+Neo4j-GraphRAG +guidance,1,mixed_queries_filter_join#9,Mixed,True,0.11316113161131612
+Neo4j-GraphRAG +guidance,1,select_queries_city#1,Select,False,0.0
+Neo4j-GraphRAG +guidance,1,select_queries_manager#1,Select,True,0.10144927536231883
+Neo4j-GraphRAG +guidance,1,select_queries_player#1,Select,True,0.11730769230769232
+Neo4j-GraphRAG +guidance,1,select_queries_player#2,Select,True,0.07043269230769231
+Neo4j-GraphRAG +guidance,1,select_queries_player#3,Select,True,0.026923076923076925
+Neo4j-GraphRAG +guidance,1,select_queries_player#4,Select,True,0.03653846153846154
+Neo4j-GraphRAG +guidance,1,select_queries_player#5,Select,True,0.07644230769230768
+Neo4j-GraphRAG +guidance,1,select_queries_player#6,Select,True,0.04831730769230769
+Neo4j-GraphRAG +guidance,2,agg_queries#1,Agg,True,0.8
+Neo4j-GraphRAG +guidance,2,agg_queries#10,Agg,True,0.7889930266777558
+Neo4j-GraphRAG +guidance,2,agg_queries#2,Agg,True,0.9708525119245787
+Neo4j-GraphRAG +guidance,2,agg_queries#3,Agg,True,0.7817225845038162
+Neo4j-GraphRAG +guidance,2,agg_queries#4,Agg,True,0.9803835697040408
+Neo4j-GraphRAG +guidance,2,agg_queries#5,Agg,True,0.9701804368471035
+Neo4j-GraphRAG +guidance,2,agg_queries#6,Agg,True,0.9871876854264148
+Neo4j-GraphRAG +guidance,2,agg_queries#7,Agg,True,0.9585830651194887
+Neo4j-GraphRAG +guidance,2,agg_queries#8,Agg,True,0.7877251780477588
+Neo4j-GraphRAG +guidance,2,agg_queries#9,Agg,True,1.0
+Neo4j-GraphRAG +guidance,2,filter_queries_city#1,Filter,True,0.13333333333333333
+Neo4j-GraphRAG +guidance,2,filter_queries_city#2,Filter,True,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_city#5,Filter,True,0.6547619047619048
+Neo4j-GraphRAG +guidance,2,filter_queries_city#6,Filter,True,0.8888888888888888
+Neo4j-GraphRAG +guidance,2,filter_queries_manager#1,Filter,True,0.07797270955165693
+Neo4j-GraphRAG +guidance,2,filter_queries_manager#2,Filter,True,0.48148148148148145
+Neo4j-GraphRAG +guidance,2,filter_queries_manager#3,Filter,True,0.5111111111111112
+Neo4j-GraphRAG +guidance,2,filter_queries_manager#5,Filter,True,0.24242424242424243
+Neo4j-GraphRAG +guidance,2,filter_queries_manager#6,Filter,True,0.06451612903225808
+Neo4j-GraphRAG +guidance,2,filter_queries_player#1,Filter,True,0.1581196581196581
+Neo4j-GraphRAG +guidance,2,filter_queries_player#11,Filter,True,0.44121212121212117
+Neo4j-GraphRAG +guidance,2,filter_queries_player#12,Filter,True,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_player#13,Filter,True,0.04535147392290249
+Neo4j-GraphRAG +guidance,2,filter_queries_player#14,Filter,True,0.3083333333333333
+Neo4j-GraphRAG +guidance,2,filter_queries_player#15,Filter,True,0.5872442839951865
+Neo4j-GraphRAG +guidance,2,filter_queries_player#16,Filter,True,0.013112491373360938
+Neo4j-GraphRAG +guidance,2,filter_queries_player#17,Filter,True,0.6217948717948718
+Neo4j-GraphRAG +guidance,2,filter_queries_player#18,Filter,True,0.2740740740740741
+Neo4j-GraphRAG +guidance,2,filter_queries_player#19,Filter,True,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_player#2,Filter,False,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_player#20,Filter,True,0.3333333333333333
+Neo4j-GraphRAG +guidance,2,filter_queries_player#24,Filter,True,0.125
+Neo4j-GraphRAG +guidance,2,filter_queries_player#25,Filter,True,0.5236270753512132
+Neo4j-GraphRAG +guidance,2,filter_queries_player#26,Filter,True,0.0446980504041845
+Neo4j-GraphRAG +guidance,2,filter_queries_player#27,Filter,True,0.2798053527980535
+Neo4j-GraphRAG +guidance,2,filter_queries_player#28,Filter,False,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_player#29,Filter,True,0.3103030303030303
+Neo4j-GraphRAG +guidance,2,filter_queries_player#3,Filter,True,0.5679012345679012
+Neo4j-GraphRAG +guidance,2,filter_queries_player#30,Filter,True,0.4896755162241888
+Neo4j-GraphRAG +guidance,2,filter_queries_player#31,Filter,True,0.4523809523809524
+Neo4j-GraphRAG +guidance,2,filter_queries_player#32,Filter,True,0.1270772238514174
+Neo4j-GraphRAG +guidance,2,filter_queries_player#33,Filter,True,0.02511415525114155
+Neo4j-GraphRAG +guidance,2,filter_queries_player#34,Filter,True,0.7393364928909952
+Neo4j-GraphRAG +guidance,2,filter_queries_player#36,Filter,True,0.06060606060606061
+Neo4j-GraphRAG +guidance,2,filter_queries_player#4,Filter,True,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_player#5,Filter,True,0.07738095238095238
+Neo4j-GraphRAG +guidance,2,filter_queries_player#6,Filter,True,0.6666666666666666
+Neo4j-GraphRAG +guidance,2,filter_queries_player#7,Filter,True,0.5066666666666667
+Neo4j-GraphRAG +guidance,2,filter_queries_player#8,Filter,True,0.5057471264367815
+Neo4j-GraphRAG +guidance,2,filter_queries_player#9,Filter,True,0.576923076923077
+Neo4j-GraphRAG +guidance,2,filter_queries_team#1,Filter,True,0.0
+Neo4j-GraphRAG +guidance,2,filter_queries_team#10,Filter,True,0.25177304964539005
+Neo4j-GraphRAG +guidance,2,filter_queries_team#11,Filter,True,0.4304461942257218
+Neo4j-GraphRAG +guidance,2,filter_queries_team#12,Filter,True,0.6666666666666666
+Neo4j-GraphRAG +guidance,2,filter_queries_team#2,Filter,True,0.2595078299776286
+Neo4j-GraphRAG +guidance,2,filter_queries_team#3,Filter,True,0.22857142857142856
+Neo4j-GraphRAG +guidance,2,filter_queries_team#5,Filter,True,0.39487179487179486
+Neo4j-GraphRAG +guidance,2,filter_queries_team#6,Filter,True,0.2037037037037037
+Neo4j-GraphRAG +guidance,2,filter_queries_team#9,Filter,True,0.2639821029082774
+Neo4j-GraphRAG +guidance,2,join_queries#10,Join,True,0.006003430531732419
+Neo4j-GraphRAG +guidance,2,join_queries#11,Join,True,0.004336043360433604
+Neo4j-GraphRAG +guidance,2,join_queries#12,Join,True,0.013166905998011711
+Neo4j-GraphRAG +guidance,2,join_queries#13,Join,True,0.011929747045178393
+Neo4j-GraphRAG +guidance,2,join_queries#15,Join,True,0.0009108580949736186
+Neo4j-GraphRAG +guidance,2,join_queries#18,Join,True,0.0009552901971674535
+Neo4j-GraphRAG +guidance,2,join_queries#19,Join,True,0.0009108580949736186
+Neo4j-GraphRAG +guidance,2,join_queries#2,Join,True,0.5522727272727272
+Neo4j-GraphRAG +guidance,2,join_queries#4,Join,True,0.03534660260809883
+Neo4j-GraphRAG +guidance,2,join_queries#5,Join,True,0.39097744360902253
+Neo4j-GraphRAG +guidance,2,join_queries#7,Join,True,0.00010155119449592526
+Neo4j-GraphRAG +guidance,2,join_queries#8,Join,True,0.021875
+Neo4j-GraphRAG +guidance,2,join_queries#9,Join,True,0.00041455073064566275
+Neo4j-GraphRAG +guidance,2,mixed_queries_agg_join#1,Mixed,True,0.48095238095238096
+Neo4j-GraphRAG +guidance,2,mixed_queries_agg_join#2,Mixed,True,0.5
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#10,Mixed,True,0.02970297029702971
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#11,Mixed,True,0.7433155080213903
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#12,Mixed,True,0.2
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#5,Mixed,True,0.40935672514619886
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#6,Mixed,True,0.8969827113149169
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#7,Mixed,True,0.13333333333333336
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_player#1,Mixed,True,0.43778801843317966
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_player#3,Mixed,True,0.4917598746420273
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_player#4,Mixed,True,0.25
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_player#5,Mixed,True,0.19990723562152135
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_agg_player#6,Mixed,True,0.2702702702702703
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_join#10,Mixed,True,0.001156336725254394
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_join#11,Mixed,True,0.01913265306122449
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_join#5,Mixed,True,0.0002260462781863426
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_join#6,Mixed,True,0.012833168805528133
+Neo4j-GraphRAG +guidance,2,mixed_queries_filter_join#9,Mixed,True,0.11138613861386139
+Neo4j-GraphRAG +guidance,2,select_queries_city#1,Select,True,0.19727891156462585
+Neo4j-GraphRAG +guidance,2,select_queries_manager#1,Select,True,0.09961685823754789
+Neo4j-GraphRAG +guidance,2,select_queries_player#1,Select,True,0.11222063718497384
+Neo4j-GraphRAG +guidance,2,select_queries_player#2,Select,True,0.06752258678078935
+Neo4j-GraphRAG +guidance,2,select_queries_player#3,Select,True,0.013116346854505708
+Neo4j-GraphRAG +guidance,2,select_queries_player#4,Select,True,0.034236804564907276
+Neo4j-GraphRAG +guidance,2,select_queries_player#5,Select,True,0.07655729909652875
+Neo4j-GraphRAG +guidance,2,select_queries_player#6,Select,True,0.05087969567284831
+Neo4j-GraphRAG +guidance,3,agg_queries#1,Agg,True,0.8
+Neo4j-GraphRAG +guidance,3,agg_queries#10,Agg,True,0.7894660894660894
+Neo4j-GraphRAG +guidance,3,agg_queries#2,Agg,True,0.9708525511513151
+Neo4j-GraphRAG +guidance,3,agg_queries#3,Agg,True,0.7838514754280395
+Neo4j-GraphRAG +guidance,3,agg_queries#4,Agg,True,0.9803835697040408
+Neo4j-GraphRAG +guidance,3,agg_queries#5,Agg,True,0.9701804368471035
+Neo4j-GraphRAG +guidance,3,agg_queries#6,Agg,True,0.9655816460034581
+Neo4j-GraphRAG +guidance,3,agg_queries#7,Agg,False,0.0
+Neo4j-GraphRAG +guidance,3,agg_queries#8,Agg,True,0.7877251780477588
+Neo4j-GraphRAG +guidance,3,agg_queries#9,Agg,True,0.8571428571428571
+Neo4j-GraphRAG +guidance,3,filter_queries_city#1,Filter,True,0.6666666666666666
+Neo4j-GraphRAG +guidance,3,filter_queries_city#2,Filter,True,0.0
+Neo4j-GraphRAG +guidance,3,filter_queries_city#5,Filter,True,0.6666666666666666
+Neo4j-GraphRAG +guidance,3,filter_queries_city#6,Filter,True,0.08333333333333333
+Neo4j-GraphRAG +guidance,3,filter_queries_manager#1,Filter,True,0.06603773584905662
+Neo4j-GraphRAG +guidance,3,filter_queries_manager#2,Filter,True,0.4444444444444444
+Neo4j-GraphRAG +guidance,3,filter_queries_manager#3,Filter,True,0.5111111111111112
+Neo4j-GraphRAG +guidance,3,filter_queries_manager#5,Filter,True,0.2692307692307692
+Neo4j-GraphRAG +guidance,3,filter_queries_manager#6,Filter,True,0.07751937984496124
+Neo4j-GraphRAG +guidance,3,filter_queries_player#1,Filter,True,0.2153209109730849
+Neo4j-GraphRAG +guidance,3,filter_queries_player#11,Filter,True,0.46859903381642515
+Neo4j-GraphRAG +guidance,3,filter_queries_player#12,Filter,True,0.8000000000000002
+Neo4j-GraphRAG +guidance,3,filter_queries_player#13,Filter,True,0.08395061728395063
+Neo4j-GraphRAG +guidance,3,filter_queries_player#14,Filter,True,0.3236514522821577
+Neo4j-GraphRAG +guidance,3,filter_queries_player#15,Filter,True,0.31365313653136534
+Neo4j-GraphRAG +guidance,3,filter_queries_player#16,Filter,True,0.013492475350285417
+Neo4j-GraphRAG +guidance,3,filter_queries_player#17,Filter,True,0.6095238095238095
+Neo4j-GraphRAG +guidance,3,filter_queries_player#18,Filter,True,0.5161290322580645
+Neo4j-GraphRAG +guidance,3,filter_queries_player#19,Filter,True,0.0
+Neo4j-GraphRAG +guidance,3,filter_queries_player#2,Filter,True,0.5973333333333333
+Neo4j-GraphRAG +guidance,3,filter_queries_player#20,Filter,True,0.48484848484848486
+Neo4j-GraphRAG +guidance,3,filter_queries_player#24,Filter,True,0.2807017543859649
+Neo4j-GraphRAG +guidance,3,filter_queries_player#25,Filter,True,0.5193798449612402
+Neo4j-GraphRAG +guidance,3,filter_queries_player#26,Filter,True,0.04666666666666666
+Neo4j-GraphRAG +guidance,3,filter_queries_player#27,Filter,True,0.29411764705882354
+Neo4j-GraphRAG +guidance,3,filter_queries_player#28,Filter,True,0.6380208333333334
+Neo4j-GraphRAG +guidance,3,filter_queries_player#29,Filter,True,0.2787878787878788
+Neo4j-GraphRAG +guidance,3,filter_queries_player#3,Filter,True,0.5238095238095238
+Neo4j-GraphRAG +guidance,3,filter_queries_player#30,Filter,True,0.49565217391304345
+Neo4j-GraphRAG +guidance,3,filter_queries_player#31,Filter,True,0.48484848484848486
+Neo4j-GraphRAG +guidance,3,filter_queries_player#32,Filter,True,0.3016759776536313
+Neo4j-GraphRAG +guidance,3,filter_queries_player#33,Filter,True,0.11267605633802817
+Neo4j-GraphRAG +guidance,3,filter_queries_player#34,Filter,True,0.7636932707355243
+Neo4j-GraphRAG +guidance,3,filter_queries_player#36,Filter,True,0.0784313725490196
+Neo4j-GraphRAG +guidance,3,filter_queries_player#4,Filter,True,0.0
+Neo4j-GraphRAG +guidance,3,filter_queries_player#5,Filter,True,0.1264367816091954
+Neo4j-GraphRAG +guidance,3,filter_queries_player#6,Filter,True,0.6666666666666666
+Neo4j-GraphRAG +guidance,3,filter_queries_player#7,Filter,True,0.5866666666666667
+Neo4j-GraphRAG +guidance,3,filter_queries_player#8,Filter,True,0.5517241379310345
+Neo4j-GraphRAG +guidance,3,filter_queries_player#9,Filter,True,0.6049382716049383
+Neo4j-GraphRAG +guidance,3,filter_queries_team#1,Filter,True,0.0
+Neo4j-GraphRAG +guidance,3,filter_queries_team#10,Filter,True,0.19970631424375918
+Neo4j-GraphRAG +guidance,3,filter_queries_team#11,Filter,True,0.4405797101449275
+Neo4j-GraphRAG +guidance,3,filter_queries_team#12,Filter,True,0.7499999999999999
+Neo4j-GraphRAG +guidance,3,filter_queries_team#2,Filter,True,0.004136029411764706
+Neo4j-GraphRAG +guidance,3,filter_queries_team#3,Filter,True,0.21296296296296294
+Neo4j-GraphRAG +guidance,3,filter_queries_team#5,Filter,True,0.4583333333333333
+Neo4j-GraphRAG +guidance,3,filter_queries_team#6,Filter,True,0.003920858969718905
+Neo4j-GraphRAG +guidance,3,filter_queries_team#9,Filter,True,0.4794007490636704
+Neo4j-GraphRAG +guidance,3,join_queries#10,Join,True,0.005922165820642978
+Neo4j-GraphRAG +guidance,3,join_queries#11,Join,True,0.0014068155432629926
+Neo4j-GraphRAG +guidance,3,join_queries#12,Join,True,2.057236669462834e-05
+Neo4j-GraphRAG +guidance,3,join_queries#13,Join,True,0.19217391304347825
+Neo4j-GraphRAG +guidance,3,join_queries#15,Join,True,0.000690746870053245
+Neo4j-GraphRAG +guidance,3,join_queries#18,Join,True,0.000786683935338418
+Neo4j-GraphRAG +guidance,3,join_queries#19,Join,True,0.0008826210006235909
+Neo4j-GraphRAG +guidance,3,join_queries#2,Join,True,0.5386363636363637
+Neo4j-GraphRAG +guidance,3,join_queries#4,Join,True,0.028670721112076455
+Neo4j-GraphRAG +guidance,3,join_queries#5,Join,True,0.4482758620689655
+Neo4j-GraphRAG +guidance,3,join_queries#7,Join,True,0.005922165820642978
+Neo4j-GraphRAG +guidance,3,join_queries#8,Join,True,0.023391812865497075
+Neo4j-GraphRAG +guidance,3,join_queries#9,Join,True,0.00036284470246734403
+Neo4j-GraphRAG +guidance,3,mixed_queries_agg_join#1,Mixed,True,0.516431924882629
+Neo4j-GraphRAG +guidance,3,mixed_queries_agg_join#2,Mixed,True,0.46109496182817966
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#10,Mixed,True,0.06526807169802058
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#11,Mixed,True,0.7288676236044657
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#12,Mixed,True,0.2
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#5,Mixed,True,0.363095238095238
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#6,Mixed,True,0.7138209133094351
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#7,Mixed,True,0.34375
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_join#9,Mixed,True,0.62890625
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_player#1,Mixed,True,0.5666666666666668
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_player#3,Mixed,True,0.5832568105295378
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_player#4,Mixed,True,0.25
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_player#5,Mixed,True,0.37896825396825395
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_agg_player#6,Mixed,True,0.375
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_join#10,Mixed,True,0.0015728216420257944
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_join#11,Mixed,True,0.010568031704095112
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_join#5,Mixed,True,0.03927813163481953
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_join#6,Mixed,True,0.016618497109826588
+Neo4j-GraphRAG +guidance,3,mixed_queries_filter_join#9,Mixed,True,0.0006734661538239913
+Neo4j-GraphRAG +guidance,3,select_queries_city#1,Select,True,0.2061855670103093
+Neo4j-GraphRAG +guidance,3,select_queries_manager#1,Select,True,0.09729729729729729
+Neo4j-GraphRAG +guidance,3,select_queries_player#1,Select,True,0.1142857142857143
+Neo4j-GraphRAG +guidance,3,select_queries_player#2,Select,True,0.07190476190476192
+Neo4j-GraphRAG +guidance,3,select_queries_player#3,Select,True,0.01544774318126961
+Neo4j-GraphRAG +guidance,3,select_queries_player#4,Select,True,0.035555555555555556
+Neo4j-GraphRAG +guidance,3,select_queries_player#5,Select,True,0.0761904761904762
+Neo4j-GraphRAG +guidance,3,select_queries_player#6,Select,True,0.05047619047619047
+LlamaIndex,1,agg_queries#1,Agg,True,0.6000000000000001
+LlamaIndex,1,agg_queries#10,Agg,True,0.9921711353162965
+LlamaIndex,1,agg_queries#2,Agg,True,0.46531159812409817
+LlamaIndex,1,agg_queries#3,Agg,True,0.0
+LlamaIndex,1,agg_queries#4,Agg,False,0.0
+LlamaIndex,1,agg_queries#5,Agg,True,0.45390070921985815
+LlamaIndex,1,agg_queries#6,Agg,False,0.0
+LlamaIndex,1,agg_queries#7,Agg,False,0.0
+LlamaIndex,1,agg_queries#8,Agg,False,0.0
+LlamaIndex,1,agg_queries#9,Agg,True,0.8095238095238095
+LlamaIndex,1,filter_queries_city#1,Filter,True,0.0
+LlamaIndex,1,filter_queries_city#2,Filter,True,0.0
+LlamaIndex,1,filter_queries_city#5,Filter,True,0.09523809523809523
+LlamaIndex,1,filter_queries_city#6,Filter,True,0.0
+LlamaIndex,1,filter_queries_manager#1,Filter,True,0.018648018648018645
+LlamaIndex,1,filter_queries_manager#2,Filter,False,0.0
+LlamaIndex,1,filter_queries_manager#3,Filter,True,0.2051282051282051
+LlamaIndex,1,filter_queries_manager#5,Filter,False,0.0
+LlamaIndex,1,filter_queries_manager#6,Filter,True,0.030165912518853696
+LlamaIndex,1,filter_queries_player#1,Filter,True,0.05517241379310345
+LlamaIndex,1,filter_queries_player#11,Filter,True,0.04597701149425287
+LlamaIndex,1,filter_queries_player#12,Filter,True,0.2222222222222222
+LlamaIndex,1,filter_queries_player#13,Filter,True,0.05320379366180893
+LlamaIndex,1,filter_queries_player#14,Filter,True,0.09329940627650551
+LlamaIndex,1,filter_queries_player#15,Filter,True,0.35947712418300654
+LlamaIndex,1,filter_queries_player#16,Filter,True,0.0
+LlamaIndex,1,filter_queries_player#17,Filter,True,0.11188811188811187
+LlamaIndex,1,filter_queries_player#18,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#19,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#2,Filter,True,0.2642998027613412
+LlamaIndex,1,filter_queries_player#20,Filter,True,0.06666666666666667
+LlamaIndex,1,filter_queries_player#24,Filter,True,0.13333333333333333
+LlamaIndex,1,filter_queries_player#25,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#26,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#27,Filter,True,0.0591016548463357
+LlamaIndex,1,filter_queries_player#28,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#29,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#3,Filter,True,0.027777777777777776
+LlamaIndex,1,filter_queries_player#30,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#31,Filter,True,0.010355029585798816
+LlamaIndex,1,filter_queries_player#32,Filter,True,0.07606263982102908
+LlamaIndex,1,filter_queries_player#33,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#34,Filter,True,0.4031936127744511
+LlamaIndex,1,filter_queries_player#36,Filter,False,0.0
+LlamaIndex,1,filter_queries_player#4,Filter,True,0.0
+LlamaIndex,1,filter_queries_player#5,Filter,True,0.05263157894736842
+LlamaIndex,1,filter_queries_player#6,Filter,True,0.3333333333333333
+LlamaIndex,1,filter_queries_player#7,Filter,True,0.0
+LlamaIndex,1,filter_queries_player#8,Filter,True,0.03333333333333333
+LlamaIndex,1,filter_queries_player#9,Filter,True,0.09523809523809523
+LlamaIndex,1,filter_queries_team#1,Filter,False,0.0
+LlamaIndex,1,filter_queries_team#10,Filter,True,0.08306010928961748
+LlamaIndex,1,filter_queries_team#11,Filter,True,0.22831050228310504
+LlamaIndex,1,filter_queries_team#12,Filter,True,0.0
+LlamaIndex,1,filter_queries_team#2,Filter,True,0.046511627906976744
+LlamaIndex,1,filter_queries_team#3,Filter,True,0.021164021164021163
+LlamaIndex,1,filter_queries_team#5,Filter,True,0.0773158278628738
+LlamaIndex,1,filter_queries_team#6,Filter,True,0.005657708628005658
+LlamaIndex,1,filter_queries_team#9,Filter,True,0.0029112081513828244
+LlamaIndex,1,join_queries#10,Join,True,0.009302325581395347
+LlamaIndex,1,join_queries#11,Join,True,0.003555555555555555
+LlamaIndex,1,join_queries#12,Join,True,0.007766990291262136
+LlamaIndex,1,join_queries#13,Join,True,0.007766990291262136
+LlamaIndex,1,join_queries#15,Join,False,0.0
+LlamaIndex,1,join_queries#18,Join,True,0.0
+LlamaIndex,1,join_queries#19,Join,True,0.0
+LlamaIndex,1,join_queries#2,Join,True,0.07016434892541087
+LlamaIndex,1,join_queries#4,Join,True,0.01904761904761905
+LlamaIndex,1,join_queries#5,Join,True,0.06076759061833688
+LlamaIndex,1,join_queries#7,Join,True,0.00697674418604651
+LlamaIndex,1,join_queries#8,Join,True,0.010830324909747292
+LlamaIndex,1,join_queries#9,Join,True,0.009025270758122744
+LlamaIndex,1,mixed_queries_agg_join#1,Mixed,True,0.125
+LlamaIndex,1,mixed_queries_agg_join#2,Mixed,True,0.28571428571428575
+LlamaIndex,1,mixed_queries_filter_agg_join#10,Mixed,True,0.07142857142857142
+LlamaIndex,1,mixed_queries_filter_agg_join#11,Mixed,True,0.04090909090909091
+LlamaIndex,1,mixed_queries_filter_agg_join#12,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_agg_join#5,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_agg_join#6,Mixed,False,0.0
+LlamaIndex,1,mixed_queries_filter_agg_join#7,Mixed,True,0.35507246376811596
+LlamaIndex,1,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+LlamaIndex,1,mixed_queries_filter_agg_player#1,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_agg_player#3,Mixed,True,0.1409090909090909
+LlamaIndex,1,mixed_queries_filter_agg_player#4,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_agg_player#5,Mixed,True,0.2784090909090909
+LlamaIndex,1,mixed_queries_filter_agg_player#6,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_join#10,Mixed,True,0.0
+LlamaIndex,1,mixed_queries_filter_join#11,Mixed,True,0.0023939808481532147
+LlamaIndex,1,mixed_queries_filter_join#5,Mixed,True,0.015140927090612624
+LlamaIndex,1,mixed_queries_filter_join#6,Mixed,False,0.0
+LlamaIndex,1,mixed_queries_filter_join#9,Mixed,True,0.02317880794701987
+LlamaIndex,1,select_queries_city#1,Select,True,0.17042606516290726
+LlamaIndex,1,select_queries_manager#1,Select,True,0.027491408934707907
+LlamaIndex,1,select_queries_player#1,Select,True,0.07918088737201366
+LlamaIndex,1,select_queries_player#2,Select,True,0.04607508532423208
+LlamaIndex,1,select_queries_player#3,Select,True,0.006825938566552901
+LlamaIndex,1,select_queries_player#4,Select,True,0.04004550625711035
+LlamaIndex,1,select_queries_player#5,Select,True,0.00273037542662116
+LlamaIndex,1,select_queries_player#6,Select,True,0.05358361774744027
+LlamaIndex,2,agg_queries#1,Agg,True,0.4
+LlamaIndex,2,agg_queries#10,Agg,True,0.9902453650081733
+LlamaIndex,2,agg_queries#2,Agg,True,0.39549672097637767
+LlamaIndex,2,agg_queries#3,Agg,True,0.0
+LlamaIndex,2,agg_queries#4,Agg,False,0.0
+LlamaIndex,2,agg_queries#5,Agg,True,0.38034420289855075
+LlamaIndex,2,agg_queries#6,Agg,True,0.0
+LlamaIndex,2,agg_queries#7,Agg,False,0.0
+LlamaIndex,2,agg_queries#8,Agg,True,0.9870828096634547
+LlamaIndex,2,agg_queries#9,Agg,True,0.8253968253968254
+LlamaIndex,2,filter_queries_city#1,Filter,True,0.0
+LlamaIndex,2,filter_queries_city#2,Filter,True,0.0
+LlamaIndex,2,filter_queries_city#5,Filter,True,0.08743169398907102
+LlamaIndex,2,filter_queries_city#6,Filter,True,0.0
+LlamaIndex,2,filter_queries_manager#1,Filter,False,0.0
+LlamaIndex,2,filter_queries_manager#2,Filter,True,0.2745098039215686
+LlamaIndex,2,filter_queries_manager#3,Filter,True,0.24444444444444446
+LlamaIndex,2,filter_queries_manager#5,Filter,False,0.0
+LlamaIndex,2,filter_queries_manager#6,Filter,True,0.03459119496855346
+LlamaIndex,2,filter_queries_player#1,Filter,True,0.02347417840375587
+LlamaIndex,2,filter_queries_player#11,Filter,True,0.020408163265306124
+LlamaIndex,2,filter_queries_player#12,Filter,True,0.0
+LlamaIndex,2,filter_queries_player#13,Filter,True,0.03007518796992481
+LlamaIndex,2,filter_queries_player#14,Filter,True,0.08710217755443887
+LlamaIndex,2,filter_queries_player#15,Filter,True,0.32323232323232326
+LlamaIndex,2,filter_queries_player#16,Filter,True,0.005208333333333333
+LlamaIndex,2,filter_queries_player#17,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#18,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#19,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#2,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#20,Filter,True,0.0
+LlamaIndex,2,filter_queries_player#24,Filter,True,0.13333333333333333
+LlamaIndex,2,filter_queries_player#25,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#26,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#27,Filter,True,0.04716227018385291
+LlamaIndex,2,filter_queries_player#28,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#29,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#3,Filter,True,0.05797101449275363
+LlamaIndex,2,filter_queries_player#30,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#31,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#32,Filter,True,0.041666666666666664
+LlamaIndex,2,filter_queries_player#33,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#34,Filter,True,0.35021097046413496
+LlamaIndex,2,filter_queries_player#36,Filter,False,0.0
+LlamaIndex,2,filter_queries_player#4,Filter,True,0.3333333333333333
+LlamaIndex,2,filter_queries_player#5,Filter,True,0.017857142857142856
+LlamaIndex,2,filter_queries_player#6,Filter,True,0.0
+LlamaIndex,2,filter_queries_player#7,Filter,True,0.08333333333333333
+LlamaIndex,2,filter_queries_player#8,Filter,True,0.06666666666666667
+LlamaIndex,2,filter_queries_player#9,Filter,True,0.13836477987421383
+LlamaIndex,2,filter_queries_team#1,Filter,True,0.0
+LlamaIndex,2,filter_queries_team#10,Filter,True,0.03258145363408522
+LlamaIndex,2,filter_queries_team#11,Filter,True,0.24413145539906103
+LlamaIndex,2,filter_queries_team#12,Filter,True,0.010439970171513796
+LlamaIndex,2,filter_queries_team#2,Filter,True,0.036036036036036036
+LlamaIndex,2,filter_queries_team#3,Filter,True,0.056497175141242924
+LlamaIndex,2,filter_queries_team#5,Filter,True,0.07311827956989247
+LlamaIndex,2,filter_queries_team#6,Filter,True,0.020618556701030927
+LlamaIndex,2,filter_queries_team#9,Filter,True,0.047619047619047616
+LlamaIndex,2,join_queries#10,Join,True,0.008997429305912597
+LlamaIndex,2,join_queries#11,Join,True,0.006896551724137931
+LlamaIndex,2,join_queries#12,Join,True,0.025688073394495414
+LlamaIndex,2,join_queries#13,Join,True,0.01263157894736842
+LlamaIndex,2,join_queries#15,Join,True,0.0
+LlamaIndex,2,join_queries#18,Join,True,0.0
+LlamaIndex,2,join_queries#19,Join,True,0.0
+LlamaIndex,2,join_queries#2,Join,True,0.0673076923076923
+LlamaIndex,2,join_queries#4,Join,True,0.021052631578947368
+LlamaIndex,2,join_queries#5,Join,True,0.06236786469344609
+LlamaIndex,2,join_queries#7,Join,True,0.007712082262210798
+LlamaIndex,2,join_queries#8,Join,True,0.011320754716981131
+LlamaIndex,2,join_queries#9,Join,True,0.009433962264150943
+LlamaIndex,2,mixed_queries_agg_join#1,Mixed,True,0.21212121212121213
+LlamaIndex,2,mixed_queries_agg_join#2,Mixed,True,0.28571428571428575
+LlamaIndex,2,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+LlamaIndex,2,mixed_queries_filter_agg_join#11,Mixed,True,0.25
+LlamaIndex,2,mixed_queries_filter_agg_join#12,Mixed,True,0.0
+LlamaIndex,2,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+LlamaIndex,2,mixed_queries_filter_agg_join#5,Mixed,True,0.09090909090909091
+LlamaIndex,2,mixed_queries_filter_agg_join#6,Mixed,True,0.0
+LlamaIndex,2,mixed_queries_filter_agg_join#7,Mixed,True,0.0
+LlamaIndex,2,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+LlamaIndex,2,mixed_queries_filter_agg_player#1,Mixed,False,0.0
+LlamaIndex,2,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+LlamaIndex,2,mixed_queries_filter_agg_player#3,Mixed,True,0.06296296296296296
+LlamaIndex,2,mixed_queries_filter_agg_player#4,Mixed,True,0.5
+LlamaIndex,2,mixed_queries_filter_agg_player#5,Mixed,True,0.14285714285714285
+LlamaIndex,2,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+LlamaIndex,2,mixed_queries_filter_join#10,Mixed,False,0.0
+LlamaIndex,2,mixed_queries_filter_join#11,Mixed,True,0.0
+LlamaIndex,2,mixed_queries_filter_join#5,Mixed,True,0.014364035087719298
+LlamaIndex,2,mixed_queries_filter_join#6,Mixed,False,0.0
+LlamaIndex,2,mixed_queries_filter_join#9,Mixed,True,0.01953125
+LlamaIndex,2,select_queries_city#1,Select,True,0.14767932489451477
+LlamaIndex,2,select_queries_manager#1,Select,True,0.05973715651135005
+LlamaIndex,2,select_queries_player#1,Select,True,0.07901907356948229
+LlamaIndex,2,select_queries_player#2,Select,True,0.043256130790190736
+LlamaIndex,2,select_queries_player#3,Select,True,0.006811989100817439
+LlamaIndex,2,select_queries_player#4,Select,True,0.0340599455040872
+LlamaIndex,2,select_queries_player#5,Select,True,0.0027247956403269754
+LlamaIndex,2,select_queries_player#6,Select,True,0.0473433242506812
+LlamaIndex,3,agg_queries#1,Agg,True,0.6000000000000001
+LlamaIndex,3,agg_queries#10,Agg,True,0.9925509276044415
+LlamaIndex,3,agg_queries#2,Agg,True,0.463229556803995
+LlamaIndex,3,agg_queries#3,Agg,True,0.0
+LlamaIndex,3,agg_queries#4,Agg,False,0.0
+LlamaIndex,3,agg_queries#5,Agg,True,0.463229556803995
+LlamaIndex,3,agg_queries#6,Agg,True,0.5243383523609817
+LlamaIndex,3,agg_queries#7,Agg,True,0.490036474533994
+LlamaIndex,3,agg_queries#8,Agg,True,0.9821264924591537
+LlamaIndex,3,agg_queries#9,Agg,True,0.6333333333333333
+LlamaIndex,3,filter_queries_city#1,Filter,True,0.0
+LlamaIndex,3,filter_queries_city#2,Filter,True,0.0
+LlamaIndex,3,filter_queries_city#5,Filter,True,0.10062893081761005
+LlamaIndex,3,filter_queries_city#6,Filter,True,0.0
+LlamaIndex,3,filter_queries_manager#1,Filter,False,0.0
+LlamaIndex,3,filter_queries_manager#2,Filter,False,0.0
+LlamaIndex,3,filter_queries_manager#3,Filter,True,0.25641025641025644
+LlamaIndex,3,filter_queries_manager#5,Filter,False,0.0
+LlamaIndex,3,filter_queries_manager#6,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#1,Filter,True,0.058956916099773236
+LlamaIndex,3,filter_queries_player#11,Filter,True,0.04666666666666667
+LlamaIndex,3,filter_queries_player#12,Filter,True,0.0
+LlamaIndex,3,filter_queries_player#13,Filter,True,0.056847545219638244
+LlamaIndex,3,filter_queries_player#14,Filter,True,0.09640522875816993
+LlamaIndex,3,filter_queries_player#15,Filter,True,0.3582089552238806
+LlamaIndex,3,filter_queries_player#16,Filter,True,0.0019521717911176184
+LlamaIndex,3,filter_queries_player#17,Filter,True,0.11740041928721173
+LlamaIndex,3,filter_queries_player#18,Filter,True,0.06491885143570536
+LlamaIndex,3,filter_queries_player#19,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#2,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#20,Filter,True,0.0
+LlamaIndex,3,filter_queries_player#24,Filter,True,0.0
+LlamaIndex,3,filter_queries_player#25,Filter,True,0.10989010989010989
+LlamaIndex,3,filter_queries_player#26,Filter,True,0.028906955736224024
+LlamaIndex,3,filter_queries_player#27,Filter,True,0.0571658615136876
+LlamaIndex,3,filter_queries_player#28,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#29,Filter,True,0.055
+LlamaIndex,3,filter_queries_player#3,Filter,True,0.02469135802469136
+LlamaIndex,3,filter_queries_player#30,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#31,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#32,Filter,True,0.07657657657657657
+LlamaIndex,3,filter_queries_player#33,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#34,Filter,True,0.41117764471057877
+LlamaIndex,3,filter_queries_player#36,Filter,False,0.0
+LlamaIndex,3,filter_queries_player#4,Filter,True,0.3333333333333333
+LlamaIndex,3,filter_queries_player#5,Filter,True,0.04204204204204204
+LlamaIndex,3,filter_queries_player#6,Filter,True,0.0
+LlamaIndex,3,filter_queries_player#7,Filter,True,0.19607843137254902
+LlamaIndex,3,filter_queries_player#8,Filter,True,0.14492753623188406
+LlamaIndex,3,filter_queries_player#9,Filter,True,0.0808080808080808
+LlamaIndex,3,filter_queries_team#1,Filter,True,0.0
+LlamaIndex,3,filter_queries_team#10,Filter,True,0.09389671361502348
+LlamaIndex,3,filter_queries_team#11,Filter,True,0.07391304347826086
+LlamaIndex,3,filter_queries_team#12,Filter,True,0.5
+LlamaIndex,3,filter_queries_team#2,Filter,True,0.06451612903225806
+LlamaIndex,3,filter_queries_team#3,Filter,True,0.08888888888888889
+LlamaIndex,3,filter_queries_team#5,Filter,True,0.07289293849658314
+LlamaIndex,3,filter_queries_team#6,Filter,True,0.0050200803212851405
+LlamaIndex,3,filter_queries_team#9,Filter,True,0.03703703703703704
+LlamaIndex,3,join_queries#10,Join,True,0.0103359173126615
+LlamaIndex,3,join_queries#11,Join,True,0.0017241379310344827
+LlamaIndex,3,join_queries#12,Join,True,0.003333333333333333
+LlamaIndex,3,join_queries#13,Join,True,0.026119969627942292
+LlamaIndex,3,join_queries#15,Join,True,0.0
+LlamaIndex,3,join_queries#18,Join,True,0.0
+LlamaIndex,3,join_queries#19,Join,True,0.0
+LlamaIndex,3,join_queries#2,Join,True,0.07581699346405228
+LlamaIndex,3,join_queries#4,Join,False,0.0
+LlamaIndex,3,join_queries#5,Join,True,0.06290672451193058
+LlamaIndex,3,join_queries#7,Join,True,0.007751937984496124
+LlamaIndex,3,join_queries#8,Join,True,0.011538461538461537
+LlamaIndex,3,join_queries#9,Join,True,0.009615384615384614
+LlamaIndex,3,mixed_queries_agg_join#1,Mixed,True,0.14285714285714285
+LlamaIndex,3,mixed_queries_agg_join#2,Mixed,True,0.25
+LlamaIndex,3,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+LlamaIndex,3,mixed_queries_filter_agg_join#11,Mixed,True,0.037606837606837605
+LlamaIndex,3,mixed_queries_filter_agg_join#12,Mixed,True,0.3333333333333333
+LlamaIndex,3,mixed_queries_filter_agg_join#3,Mixed,False,0.0
+LlamaIndex,3,mixed_queries_filter_agg_join#5,Mixed,True,0.0
+LlamaIndex,3,mixed_queries_filter_agg_join#6,Mixed,True,0.11353352529823117
+LlamaIndex,3,mixed_queries_filter_agg_join#7,Mixed,True,0.0
+LlamaIndex,3,mixed_queries_filter_agg_join#9,Mixed,True,0.7344961240310077
+LlamaIndex,3,mixed_queries_filter_agg_player#1,Mixed,False,0.0
+LlamaIndex,3,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+LlamaIndex,3,mixed_queries_filter_agg_player#3,Mixed,True,0.14072072072072073
+LlamaIndex,3,mixed_queries_filter_agg_player#4,Mixed,True,0.0
+LlamaIndex,3,mixed_queries_filter_agg_player#5,Mixed,True,0.08883994126284875
+LlamaIndex,3,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+LlamaIndex,3,mixed_queries_filter_join#10,Mixed,True,0.0
+LlamaIndex,3,mixed_queries_filter_join#11,Mixed,True,0.00892857142857143
+LlamaIndex,3,mixed_queries_filter_join#5,Mixed,True,0.009708737864077669
+LlamaIndex,3,mixed_queries_filter_join#6,Mixed,False,0.0
+LlamaIndex,3,mixed_queries_filter_join#9,Mixed,True,0.03184713375796178
+LlamaIndex,3,select_queries_city#1,Select,True,0.15458937198067635
+LlamaIndex,3,select_queries_manager#1,Select,True,0.06569343065693431
+LlamaIndex,3,select_queries_player#1,Select,True,0.07723577235772358
+LlamaIndex,3,select_queries_player#2,Select,True,0.04437669376693767
+LlamaIndex,3,select_queries_player#3,Select,True,0.008130081300813009
+LlamaIndex,3,select_queries_player#4,Select,True,0.081799591002045
+LlamaIndex,3,select_queries_player#5,Select,True,0.003387533875338753
+LlamaIndex,3,select_queries_player#6,Select,True,0.048441734417344166
+LlamaIndex +guidance,1,agg_queries#1,Agg,True,0.8
+LlamaIndex +guidance,1,agg_queries#10,Agg,True,0.6560330050262936
+LlamaIndex +guidance,1,agg_queries#2,Agg,True,0.5300112612612612
+LlamaIndex +guidance,1,agg_queries#3,Agg,True,0.7255718111773876
+LlamaIndex +guidance,1,agg_queries#4,Agg,True,0.410232665925102
+LlamaIndex +guidance,1,agg_queries#5,Agg,True,0.5443035148333162
+LlamaIndex +guidance,1,agg_queries#6,Agg,True,0.3754597701149426
+LlamaIndex +guidance,1,agg_queries#7,Agg,True,0.4412162472611978
+LlamaIndex +guidance,1,agg_queries#8,Agg,True,0.6468253968253969
+LlamaIndex +guidance,1,agg_queries#9,Agg,True,0.45108695652173914
+LlamaIndex +guidance,1,filter_queries_city#1,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_city#2,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_city#5,Filter,True,0.2463768115942029
+LlamaIndex +guidance,1,filter_queries_city#6,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_manager#1,Filter,True,0.34920634920634924
+LlamaIndex +guidance,1,filter_queries_manager#2,Filter,True,0.3333333333333333
+LlamaIndex +guidance,1,filter_queries_manager#3,Filter,True,0.2727272727272727
+LlamaIndex +guidance,1,filter_queries_manager#5,Filter,True,0.20512820512820515
+LlamaIndex +guidance,1,filter_queries_manager#6,Filter,True,0.05031446540880504
+LlamaIndex +guidance,1,filter_queries_player#1,Filter,True,0.2754491017964072
+LlamaIndex +guidance,1,filter_queries_player#11,Filter,True,0.34188034188034183
+LlamaIndex +guidance,1,filter_queries_player#12,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#13,Filter,True,0.2251655629139073
+LlamaIndex +guidance,1,filter_queries_player#14,Filter,True,0.26881720430107525
+LlamaIndex +guidance,1,filter_queries_player#15,Filter,True,0.4000000000000001
+LlamaIndex +guidance,1,filter_queries_player#16,Filter,True,0.30434782608695654
+LlamaIndex +guidance,1,filter_queries_player#17,Filter,True,0.2222222222222222
+LlamaIndex +guidance,1,filter_queries_player#18,Filter,True,0.1761006289308176
+LlamaIndex +guidance,1,filter_queries_player#19,Filter,True,0.25
+LlamaIndex +guidance,1,filter_queries_player#2,Filter,True,0.3372549019607843
+LlamaIndex +guidance,1,filter_queries_player#20,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#24,Filter,True,0.08888888888888889
+LlamaIndex +guidance,1,filter_queries_player#25,Filter,False,0.0
+LlamaIndex +guidance,1,filter_queries_player#26,Filter,True,0.04178537511870845
+LlamaIndex +guidance,1,filter_queries_player#27,Filter,True,0.26540284360189575
+LlamaIndex +guidance,1,filter_queries_player#28,Filter,True,0.3633156966490301
+LlamaIndex +guidance,1,filter_queries_player#29,Filter,True,0.1266464032421479
+LlamaIndex +guidance,1,filter_queries_player#3,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#30,Filter,True,0.3333333333333333
+LlamaIndex +guidance,1,filter_queries_player#31,Filter,True,0.22222222222222218
+LlamaIndex +guidance,1,filter_queries_player#32,Filter,True,0.28048780487804875
+LlamaIndex +guidance,1,filter_queries_player#33,Filter,True,0.026706979087931463
+LlamaIndex +guidance,1,filter_queries_player#34,Filter,True,0.3796296296296297
+LlamaIndex +guidance,1,filter_queries_player#36,Filter,True,0.25925925925925924
+LlamaIndex +guidance,1,filter_queries_player#4,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#5,Filter,True,0.3076923076923077
+LlamaIndex +guidance,1,filter_queries_player#6,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#7,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#8,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_player#9,Filter,True,0.3247863247863248
+LlamaIndex +guidance,1,filter_queries_team#1,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_team#10,Filter,True,0.1933842239185751
+LlamaIndex +guidance,1,filter_queries_team#11,Filter,True,0.3234323432343234
+LlamaIndex +guidance,1,filter_queries_team#12,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_team#2,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_team#3,Filter,True,0.11904761904761903
+LlamaIndex +guidance,1,filter_queries_team#5,Filter,True,0.15718157181571815
+LlamaIndex +guidance,1,filter_queries_team#6,Filter,True,0.0
+LlamaIndex +guidance,1,filter_queries_team#9,Filter,True,0.0
+LlamaIndex +guidance,1,join_queries#10,Join,True,0.02247191011235955
+LlamaIndex +guidance,1,join_queries#11,Join,True,0.02193103448275862
+LlamaIndex +guidance,1,join_queries#12,Join,True,0.06455445544554456
+LlamaIndex +guidance,1,join_queries#13,Join,True,0.05544554455445544
+LlamaIndex +guidance,1,join_queries#15,Join,True,0.003116147308781869
+LlamaIndex +guidance,1,join_queries#18,Join,True,0.003541076487252124
+LlamaIndex +guidance,1,join_queries#19,Join,True,0.004249291784702549
+LlamaIndex +guidance,1,join_queries#2,Join,True,0.13333333333333333
+LlamaIndex +guidance,1,join_queries#4,Join,True,0.07608695652173912
+LlamaIndex +guidance,1,join_queries#5,Join,True,0.28431372549019607
+LlamaIndex +guidance,1,join_queries#7,Join,True,0.016853932584269662
+LlamaIndex +guidance,1,join_queries#8,Join,True,0.028037383177570097
+LlamaIndex +guidance,1,join_queries#9,Join,True,0.023364485981308414
+LlamaIndex +guidance,1,mixed_queries_agg_join#1,Mixed,True,0.6041666666666667
+LlamaIndex +guidance,1,mixed_queries_agg_join#2,Mixed,True,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#10,Mixed,True,0.09375
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#11,Mixed,True,0.75
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#12,Mixed,True,0.2
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#5,Mixed,True,0.6020408163265306
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#6,Mixed,True,0.8273221328526963
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#7,Mixed,True,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_agg_join#9,Mixed,True,0.623059866962306
+LlamaIndex +guidance,1,mixed_queries_filter_agg_player#1,Mixed,True,0.1111111111111111
+LlamaIndex +guidance,1,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_agg_player#3,Mixed,True,0.1289967637540453
+LlamaIndex +guidance,1,mixed_queries_filter_agg_player#4,Mixed,True,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_agg_player#5,Mixed,True,0.5049019607843137
+LlamaIndex +guidance,1,mixed_queries_filter_agg_player#6,Mixed,True,0.4375
+LlamaIndex +guidance,1,mixed_queries_filter_join#10,Mixed,False,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_join#11,Mixed,True,0.0016899028305872414
+LlamaIndex +guidance,1,mixed_queries_filter_join#5,Mixed,True,0.0201067615658363
+LlamaIndex +guidance,1,mixed_queries_filter_join#6,Mixed,True,0.0
+LlamaIndex +guidance,1,mixed_queries_filter_join#9,Mixed,True,0.03968253968253968
+LlamaIndex +guidance,1,select_queries_city#1,Select,True,0.30701754385964913
+LlamaIndex +guidance,1,select_queries_manager#1,Select,True,0.15426997245179064
+LlamaIndex +guidance,1,select_queries_player#1,Select,True,0.30588235294117644
+LlamaIndex +guidance,1,select_queries_player#2,Select,True,0.05626780626780627
+LlamaIndex +guidance,1,select_queries_player#3,Select,True,0.037037037037037035
+LlamaIndex +guidance,1,select_queries_player#4,Select,True,0.05175688509021842
+LlamaIndex +guidance,1,select_queries_player#5,Select,True,0.05840455840455841
+LlamaIndex +guidance,1,select_queries_player#6,Select,True,0.0584045584045584
+LlamaIndex +guidance,2,agg_queries#1,Agg,True,0.8
+LlamaIndex +guidance,2,agg_queries#10,Agg,True,0.7967983677953467
+LlamaIndex +guidance,2,agg_queries#2,Agg,True,0.443010752688172
+LlamaIndex +guidance,2,agg_queries#3,Agg,True,0.7227548744686623
+LlamaIndex +guidance,2,agg_queries#4,Agg,True,0.35431547619047615
+LlamaIndex +guidance,2,agg_queries#5,Agg,True,0.443010752688172
+LlamaIndex +guidance,2,agg_queries#6,Agg,True,0.33886904761904757
+LlamaIndex +guidance,2,agg_queries#7,Agg,True,0.34221203041771797
+LlamaIndex +guidance,2,agg_queries#8,Agg,True,0.7908452203534171
+LlamaIndex +guidance,2,agg_queries#9,Agg,True,0.5238095238095238
+LlamaIndex +guidance,2,filter_queries_city#1,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_city#2,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_city#5,Filter,True,0.2695035460992908
+LlamaIndex +guidance,2,filter_queries_city#6,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_manager#1,Filter,True,0.3333333333333333
+LlamaIndex +guidance,2,filter_queries_manager#2,Filter,True,0.3333333333333333
+LlamaIndex +guidance,2,filter_queries_manager#3,Filter,False,0.0
+LlamaIndex +guidance,2,filter_queries_manager#5,Filter,True,0.2878787878787879
+LlamaIndex +guidance,2,filter_queries_manager#6,Filter,False,0.0
+LlamaIndex +guidance,2,filter_queries_player#1,Filter,True,0.22916666666666666
+LlamaIndex +guidance,2,filter_queries_player#11,Filter,True,0.3194444444444445
+LlamaIndex +guidance,2,filter_queries_player#12,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_player#13,Filter,True,0.2114942528735632
+LlamaIndex +guidance,2,filter_queries_player#14,Filter,True,0.25
+LlamaIndex +guidance,2,filter_queries_player#15,Filter,True,0.3993055555555555
+LlamaIndex +guidance,2,filter_queries_player#16,Filter,True,0.012412723041117143
+LlamaIndex +guidance,2,filter_queries_player#17,Filter,True,0.1846153846153846
+LlamaIndex +guidance,2,filter_queries_player#18,Filter,True,0.17857142857142858
+LlamaIndex +guidance,2,filter_queries_player#19,Filter,True,0.15384615384615385
+LlamaIndex +guidance,2,filter_queries_player#2,Filter,True,0.27499999999999997
+LlamaIndex +guidance,2,filter_queries_player#20,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_player#24,Filter,True,0.002059202059202059
+LlamaIndex +guidance,2,filter_queries_player#25,Filter,True,0.3225806451612903
+LlamaIndex +guidance,2,filter_queries_player#26,Filter,False,0.0
+LlamaIndex +guidance,2,filter_queries_player#27,Filter,True,0.24561403508771928
+LlamaIndex +guidance,2,filter_queries_player#28,Filter,True,0.3672014260249554
+LlamaIndex +guidance,2,filter_queries_player#29,Filter,True,0.18679549114331725
+LlamaIndex +guidance,2,filter_queries_player#3,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_player#30,Filter,True,0.3185185185185185
+LlamaIndex +guidance,2,filter_queries_player#31,Filter,True,0.26666666666666666
+LlamaIndex +guidance,2,filter_queries_player#32,Filter,True,0.25
+LlamaIndex +guidance,2,filter_queries_player#33,Filter,True,0.06153846153846154
+LlamaIndex +guidance,2,filter_queries_player#34,Filter,True,0.3782505910165485
+LlamaIndex +guidance,2,filter_queries_player#36,Filter,True,0.31578947368421045
+LlamaIndex +guidance,2,filter_queries_player#4,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_player#5,Filter,True,0.26666666666666666
+LlamaIndex +guidance,2,filter_queries_player#6,Filter,True,1.0
+LlamaIndex +guidance,2,filter_queries_player#7,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_player#8,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_player#9,Filter,True,0.3333333333333333
+LlamaIndex +guidance,2,filter_queries_team#1,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_team#10,Filter,True,0.17966903073286047
+LlamaIndex +guidance,2,filter_queries_team#11,Filter,True,0.21350762527233114
+LlamaIndex +guidance,2,filter_queries_team#12,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_team#2,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_team#3,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_team#5,Filter,True,0.375
+LlamaIndex +guidance,2,filter_queries_team#6,Filter,True,0.0
+LlamaIndex +guidance,2,filter_queries_team#9,Filter,True,0.047619047619047616
+LlamaIndex +guidance,2,join_queries#10,Join,True,0.014767932489451475
+LlamaIndex +guidance,2,join_queries#11,Join,True,0.014687567103285375
+LlamaIndex +guidance,2,join_queries#12,Join,True,0.052895148669796554
+LlamaIndex +guidance,2,join_queries#13,Join,True,0.05569620253164557
+LlamaIndex +guidance,2,join_queries#15,Join,True,0.0017444395987788921
+LlamaIndex +guidance,2,join_queries#18,Join,True,0.0018336607727570398
+LlamaIndex +guidance,2,join_queries#19,Join,True,0.00244488103034272
+LlamaIndex +guidance,2,join_queries#2,Join,True,0.08702290076335878
+LlamaIndex +guidance,2,join_queries#4,Join,True,0.05390625
+LlamaIndex +guidance,2,join_queries#5,Join,True,0.2692307692307692
+LlamaIndex +guidance,2,join_queries#7,Join,True,0.010548523206751054
+LlamaIndex +guidance,2,join_queries#8,Join,True,0.026086956521739132
+LlamaIndex +guidance,2,join_queries#9,Join,True,0.021739130434782608
+LlamaIndex +guidance,2,mixed_queries_agg_join#1,Mixed,True,0.5454545454545454
+LlamaIndex +guidance,2,mixed_queries_agg_join#2,Mixed,True,0.3333333333333333
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#10,Mixed,True,0.09090909090909091
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#11,Mixed,True,0.6666666666666666
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#12,Mixed,True,0.2
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#5,Mixed,True,0.5
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#6,Mixed,True,0.6968406252799311
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#7,Mixed,True,0.52
+LlamaIndex +guidance,2,mixed_queries_filter_agg_join#9,Mixed,True,0.4875
+LlamaIndex +guidance,2,mixed_queries_filter_agg_player#1,Mixed,True,0.1111111111111111
+LlamaIndex +guidance,2,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+LlamaIndex +guidance,2,mixed_queries_filter_agg_player#3,Mixed,True,0.14190476190476192
+LlamaIndex +guidance,2,mixed_queries_filter_agg_player#4,Mixed,True,0.8
+LlamaIndex +guidance,2,mixed_queries_filter_agg_player#5,Mixed,True,0.45833333333333337
+LlamaIndex +guidance,2,mixed_queries_filter_agg_player#6,Mixed,True,0.38095238095238093
+LlamaIndex +guidance,2,mixed_queries_filter_join#10,Mixed,True,0.0
+LlamaIndex +guidance,2,mixed_queries_filter_join#11,Mixed,True,0.0013870908082115776
+LlamaIndex +guidance,2,mixed_queries_filter_join#5,Mixed,True,0.020871143375680582
+LlamaIndex +guidance,2,mixed_queries_filter_join#6,Mixed,True,0.0
+LlamaIndex +guidance,2,mixed_queries_filter_join#9,Mixed,True,0.01968503937007874
+LlamaIndex +guidance,2,select_queries_city#1,Select,True,0.29535864978902954
+LlamaIndex +guidance,2,select_queries_manager#1,Select,True,0.16020671834625322
+LlamaIndex +guidance,2,select_queries_player#1,Select,True,0.08298171589310831
+LlamaIndex +guidance,2,select_queries_player#2,Select,True,0.056962025316455694
+LlamaIndex +guidance,2,select_queries_player#3,Select,True,0.0309423347398031
+LlamaIndex +guidance,2,select_queries_player#4,Select,True,0.04735114861697141
+LlamaIndex +guidance,2,select_queries_player#5,Select,True,0.05274261603375527
+LlamaIndex +guidance,2,select_queries_player#6,Select,True,0.05450070323488045
+LlamaIndex +guidance,3,agg_queries#1,Agg,True,0.8
+LlamaIndex +guidance,3,agg_queries#10,Agg,True,0.7872396060315524
+LlamaIndex +guidance,3,agg_queries#2,Agg,True,0.540534420289855
+LlamaIndex +guidance,3,agg_queries#3,Agg,True,0.9004303846871
+LlamaIndex +guidance,3,agg_queries#4,Agg,True,0.4801479989771129
+LlamaIndex +guidance,3,agg_queries#5,Agg,True,0.5545072560882838
+LlamaIndex +guidance,3,agg_queries#6,Agg,True,0.33886904761904757
+LlamaIndex +guidance,3,agg_queries#7,Agg,False,0.0
+LlamaIndex +guidance,3,agg_queries#8,Agg,True,0.7761904761904763
+LlamaIndex +guidance,3,agg_queries#9,Agg,True,0.606060606060606
+LlamaIndex +guidance,3,filter_queries_city#1,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_city#2,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_city#5,Filter,True,0.2608695652173913
+LlamaIndex +guidance,3,filter_queries_city#6,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_manager#1,Filter,True,0.12021857923497266
+LlamaIndex +guidance,3,filter_queries_manager#2,Filter,True,0.3888888888888889
+LlamaIndex +guidance,3,filter_queries_manager#3,Filter,True,0.3333333333333333
+LlamaIndex +guidance,3,filter_queries_manager#5,Filter,True,0.3
+LlamaIndex +guidance,3,filter_queries_manager#6,Filter,True,0.07142857142857142
+LlamaIndex +guidance,3,filter_queries_player#1,Filter,True,0.20833333333333334
+LlamaIndex +guidance,3,filter_queries_player#11,Filter,True,0.3195876288659794
+LlamaIndex +guidance,3,filter_queries_player#12,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_player#13,Filter,True,0.228310502283105
+LlamaIndex +guidance,3,filter_queries_player#14,Filter,True,0.2355072463768116
+LlamaIndex +guidance,3,filter_queries_player#15,Filter,True,0.3986254295532646
+LlamaIndex +guidance,3,filter_queries_player#16,Filter,True,0.3398692810457516
+LlamaIndex +guidance,3,filter_queries_player#17,Filter,True,0.20202020202020202
+LlamaIndex +guidance,3,filter_queries_player#18,Filter,True,0.1954022988505747
+LlamaIndex +guidance,3,filter_queries_player#19,Filter,True,0.2857142857142857
+LlamaIndex +guidance,3,filter_queries_player#2,Filter,False,0.0
+LlamaIndex +guidance,3,filter_queries_player#20,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_player#24,Filter,True,0.13333333333333333
+LlamaIndex +guidance,3,filter_queries_player#25,Filter,True,0.32978723404255317
+LlamaIndex +guidance,3,filter_queries_player#26,Filter,True,0.03996238834038551
+LlamaIndex +guidance,3,filter_queries_player#27,Filter,True,0.22955974842767293
+LlamaIndex +guidance,3,filter_queries_player#28,Filter,True,0.3205828779599271
+LlamaIndex +guidance,3,filter_queries_player#29,Filter,True,0.16113744075829387
+LlamaIndex +guidance,3,filter_queries_player#3,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_player#30,Filter,True,0.3165735567970205
+LlamaIndex +guidance,3,filter_queries_player#31,Filter,True,0.19298245614035084
+LlamaIndex +guidance,3,filter_queries_player#32,Filter,True,0.23456790123456792
+LlamaIndex +guidance,3,filter_queries_player#33,Filter,True,0.052083333333333336
+LlamaIndex +guidance,3,filter_queries_player#34,Filter,True,0.3916083916083916
+LlamaIndex +guidance,3,filter_queries_player#36,Filter,True,0.19047619047619047
+LlamaIndex +guidance,3,filter_queries_player#4,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_player#5,Filter,True,0.2782152230971129
+LlamaIndex +guidance,3,filter_queries_player#6,Filter,True,1.0
+LlamaIndex +guidance,3,filter_queries_player#7,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_player#8,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_player#9,Filter,True,0.30769230769230765
+LlamaIndex +guidance,3,filter_queries_team#1,Filter,False,0.0
+LlamaIndex +guidance,3,filter_queries_team#10,Filter,True,0.2058823529411765
+LlamaIndex +guidance,3,filter_queries_team#11,Filter,True,0.23266219239373606
+LlamaIndex +guidance,3,filter_queries_team#12,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_team#2,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_team#3,Filter,True,0.12919896640826875
+LlamaIndex +guidance,3,filter_queries_team#5,Filter,True,0.3986254295532646
+LlamaIndex +guidance,3,filter_queries_team#6,Filter,True,0.0
+LlamaIndex +guidance,3,filter_queries_team#9,Filter,True,0.0
+LlamaIndex +guidance,3,join_queries#10,Join,True,0.01951219512195122
+LlamaIndex +guidance,3,join_queries#11,Join,True,0.01998236849838378
+LlamaIndex +guidance,3,join_queries#12,Join,True,0.06582278481012657
+LlamaIndex +guidance,3,join_queries#13,Join,True,0.05789473684210526
+LlamaIndex +guidance,3,join_queries#15,Join,True,0.0026450255485422304
+LlamaIndex +guidance,3,join_queries#18,Join,True,0.003005710850616171
+LlamaIndex +guidance,3,join_queries#19,Join,True,0.0036068530207394047
+LlamaIndex +guidance,3,join_queries#2,Join,True,0.1510791366906475
+LlamaIndex +guidance,3,join_queries#4,Join,True,0.07191448007774538
+LlamaIndex +guidance,3,join_queries#5,Join,True,0.28431372549019607
+LlamaIndex +guidance,3,join_queries#7,Join,True,0.014634146341463414
+LlamaIndex +guidance,3,join_queries#8,Join,True,0.027027027027027032
+LlamaIndex +guidance,3,join_queries#9,Join,True,0.02252252252252253
+LlamaIndex +guidance,3,mixed_queries_agg_join#1,Mixed,True,0.5138888888888888
+LlamaIndex +guidance,3,mixed_queries_agg_join#2,Mixed,True,0.3333333333333333
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#10,Mixed,True,0.09090909090909091
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#11,Mixed,True,0.25
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#12,Mixed,True,0.2
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#5,Mixed,True,0.51
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#6,Mixed,True,0.7208709468123694
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#7,Mixed,True,0.0
+LlamaIndex +guidance,3,mixed_queries_filter_agg_join#9,Mixed,True,0.4813953488372093
+LlamaIndex +guidance,3,mixed_queries_filter_agg_player#1,Mixed,True,0.1111111111111111
+LlamaIndex +guidance,3,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+LlamaIndex +guidance,3,mixed_queries_filter_agg_player#3,Mixed,True,0.20065022696601642
+LlamaIndex +guidance,3,mixed_queries_filter_agg_player#4,Mixed,True,0.5
+LlamaIndex +guidance,3,mixed_queries_filter_agg_player#5,Mixed,True,0.505050505050505
+LlamaIndex +guidance,3,mixed_queries_filter_agg_player#6,Mixed,True,0.2708333333333333
+LlamaIndex +guidance,3,mixed_queries_filter_join#10,Mixed,True,0.002358490566037736
+LlamaIndex +guidance,3,mixed_queries_filter_join#11,Mixed,True,0.001785360047609601
+LlamaIndex +guidance,3,mixed_queries_filter_join#5,Mixed,True,0.020968908170643525
+LlamaIndex +guidance,3,mixed_queries_filter_join#6,Mixed,False,0.0
+LlamaIndex +guidance,3,mixed_queries_filter_join#9,Mixed,True,0.028
+LlamaIndex +guidance,3,select_queries_city#1,Select,True,0.2905982905982906
+LlamaIndex +guidance,3,select_queries_manager#1,Select,True,0.16
+LlamaIndex +guidance,3,select_queries_player#1,Select,True,0.08180535966149506
+LlamaIndex +guidance,3,select_queries_player#2,Select,True,0.05535966149506347
+LlamaIndex +guidance,3,select_queries_player#3,Select,True,0.02679830747531735
+LlamaIndex +guidance,3,select_queries_player#4,Select,True,0.047014574518100614
+LlamaIndex +guidance,3,select_queries_player#5,Select,True,0.052186177715091674
+LlamaIndex +guidance,3,select_queries_player#6,Select,True,0.0535966149506347
+OntoGPT,1,agg_queries#1,Agg,True,0.8
+OntoGPT,1,agg_queries#10,Agg,False,0.0
+OntoGPT,1,agg_queries#2,Agg,True,0.6480672268907564
+OntoGPT,1,agg_queries#3,Agg,False,0.0
+OntoGPT,1,agg_queries#4,Agg,False,0.0
+OntoGPT,1,agg_queries#5,Agg,True,0.6480672268907564
+OntoGPT,1,agg_queries#6,Agg,True,0.0
+OntoGPT,1,agg_queries#7,Agg,True,0.6991737434164517
+OntoGPT,1,agg_queries#8,Agg,False,0.0
+OntoGPT,1,agg_queries#9,Agg,True,1.0
+OntoGPT,1,filter_queries_city#1,Filter,True,1.0
+OntoGPT,1,filter_queries_city#2,Filter,False,0.0
+OntoGPT,1,filter_queries_city#5,Filter,True,0.32142857142857145
+OntoGPT,1,filter_queries_city#6,Filter,False,0.0
+OntoGPT,1,filter_queries_manager#1,Filter,False,0.0
+OntoGPT,1,filter_queries_manager#2,Filter,False,0.0
+OntoGPT,1,filter_queries_manager#3,Filter,True,0.6444444444444445
+OntoGPT,1,filter_queries_manager#5,Filter,False,0.0
+OntoGPT,1,filter_queries_manager#6,Filter,False,0.0
+OntoGPT,1,filter_queries_player#1,Filter,True,0.8357142857142857
+OntoGPT,1,filter_queries_player#11,Filter,True,0.5952380952380952
+OntoGPT,1,filter_queries_player#12,Filter,True,0.6666666666666666
+OntoGPT,1,filter_queries_player#13,Filter,True,0.2989417989417989
+OntoGPT,1,filter_queries_player#14,Filter,True,0.5928571428571429
+OntoGPT,1,filter_queries_player#15,Filter,True,0.6785290628706998
+OntoGPT,1,filter_queries_player#16,Filter,True,0.4166666666666667
+OntoGPT,1,filter_queries_player#17,Filter,True,0.7227414330218068
+OntoGPT,1,filter_queries_player#18,Filter,False,0.0
+OntoGPT,1,filter_queries_player#19,Filter,False,0.0
+OntoGPT,1,filter_queries_player#2,Filter,False,0.0
+OntoGPT,1,filter_queries_player#20,Filter,True,0.7619047619047619
+OntoGPT,1,filter_queries_player#24,Filter,True,0.14035087719298245
+OntoGPT,1,filter_queries_player#25,Filter,False,0.0
+OntoGPT,1,filter_queries_player#26,Filter,False,0.0
+OntoGPT,1,filter_queries_player#27,Filter,True,0.4494664155681105
+OntoGPT,1,filter_queries_player#28,Filter,False,0.0
+OntoGPT,1,filter_queries_player#29,Filter,False,0.0
+OntoGPT,1,filter_queries_player#3,Filter,True,0.6666666666666666
+OntoGPT,1,filter_queries_player#30,Filter,False,0.0
+OntoGPT,1,filter_queries_player#31,Filter,False,0.0
+OntoGPT,1,filter_queries_player#32,Filter,True,0.7806060606060606
+OntoGPT,1,filter_queries_player#33,Filter,False,0.0
+OntoGPT,1,filter_queries_player#34,Filter,True,0.5465116279069767
+OntoGPT,1,filter_queries_player#36,Filter,False,0.0
+OntoGPT,1,filter_queries_player#4,Filter,True,0.0
+OntoGPT,1,filter_queries_player#5,Filter,True,0.6003159557661927
+OntoGPT,1,filter_queries_player#6,Filter,True,0.3333333333333333
+OntoGPT,1,filter_queries_player#7,Filter,True,0.6923076923076922
+OntoGPT,1,filter_queries_player#8,Filter,True,0.3333333333333333
+OntoGPT,1,filter_queries_player#9,Filter,True,0.7757575757575758
+OntoGPT,1,filter_queries_team#1,Filter,True,0.0
+OntoGPT,1,filter_queries_team#10,Filter,True,0.19642857142857142
+OntoGPT,1,filter_queries_team#11,Filter,True,0.46
+OntoGPT,1,filter_queries_team#12,Filter,True,0.5925925925925926
+OntoGPT,1,filter_queries_team#2,Filter,True,0.19191919191919193
+OntoGPT,1,filter_queries_team#3,Filter,True,0.21025641025641026
+OntoGPT,1,filter_queries_team#5,Filter,True,0.4781144781144781
+OntoGPT,1,filter_queries_team#6,Filter,True,0.1921921921921922
+OntoGPT,1,filter_queries_team#9,Filter,True,0.42962962962962964
+OntoGPT,1,join_queries#10,Join,True,0.16666666666666669
+OntoGPT,1,join_queries#11,Join,True,0.19642857142857142
+OntoGPT,1,join_queries#12,Join,True,0.24166666666666664
+OntoGPT,1,join_queries#13,Join,True,0.11990171990171991
+OntoGPT,1,join_queries#15,Join,False,0.0
+OntoGPT,1,join_queries#18,Join,True,0.07698744769874477
+OntoGPT,1,join_queries#19,Join,True,0.07538461538461538
+OntoGPT,1,join_queries#2,Join,True,0.6497326203208557
+OntoGPT,1,join_queries#4,Join,False,0.0
+OntoGPT,1,join_queries#5,Join,True,0.6268656716417911
+OntoGPT,1,join_queries#7,Join,True,0.16666666666666669
+OntoGPT,1,join_queries#8,Join,True,0.19999999999999998
+OntoGPT,1,join_queries#9,Join,True,0.2222222222222222
+OntoGPT,1,mixed_queries_agg_join#1,Mixed,True,0.75
+OntoGPT,1,mixed_queries_agg_join#2,Mixed,True,0.6000000000000001
+OntoGPT,1,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+OntoGPT,1,mixed_queries_filter_agg_join#11,Mixed,True,0.631
+OntoGPT,1,mixed_queries_filter_agg_join#12,Mixed,True,0.5
+OntoGPT,1,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+OntoGPT,1,mixed_queries_filter_agg_join#5,Mixed,False,0.0
+OntoGPT,1,mixed_queries_filter_agg_join#6,Mixed,True,0.7040198652013384
+OntoGPT,1,mixed_queries_filter_agg_join#7,Mixed,True,0.4886201991465149
+OntoGPT,1,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+OntoGPT,1,mixed_queries_filter_agg_player#1,Mixed,True,0.5903361344537815
+OntoGPT,1,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+OntoGPT,1,mixed_queries_filter_agg_player#3,Mixed,True,0.6587016738340825
+OntoGPT,1,mixed_queries_filter_agg_player#4,Mixed,True,0.8
+OntoGPT,1,mixed_queries_filter_agg_player#5,Mixed,True,0.3796390774474423
+OntoGPT,1,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+OntoGPT,1,mixed_queries_filter_join#10,Mixed,False,0.0
+OntoGPT,1,mixed_queries_filter_join#11,Mixed,True,0.13
+OntoGPT,1,mixed_queries_filter_join#5,Mixed,True,0.1695137976346912
+OntoGPT,1,mixed_queries_filter_join#6,Mixed,True,0.0871559633027523
+OntoGPT,1,mixed_queries_filter_join#9,Mixed,True,0.2772151898734177
+OntoGPT,1,select_queries_city#1,Select,True,0.3218390804597701
+OntoGPT,1,select_queries_manager#1,Select,True,0.8039215686274511
+OntoGPT,1,select_queries_player#1,Select,True,0.6808510638297872
+OntoGPT,1,select_queries_player#2,Select,True,0.574468085106383
+OntoGPT,1,select_queries_player#3,Select,True,0.9574468085106385
+OntoGPT,1,select_queries_player#4,Select,True,0.8297872340425533
+OntoGPT,1,select_queries_player#5,Select,True,0.47872340425531923
+OntoGPT,1,select_queries_player#6,Select,True,0.7960992907801419
+OntoGPT,2,agg_queries#1,Agg,True,0.8
+OntoGPT,2,agg_queries#10,Agg,False,0.0
+OntoGPT,2,agg_queries#2,Agg,True,0.7479704696523919
+OntoGPT,2,agg_queries#3,Agg,False,0.0
+OntoGPT,2,agg_queries#4,Agg,False,0.0
+OntoGPT,2,agg_queries#5,Agg,True,0.7479704696523919
+OntoGPT,2,agg_queries#6,Agg,False,0.0
+OntoGPT,2,agg_queries#7,Agg,False,0.0
+OntoGPT,2,agg_queries#8,Agg,False,0.0
+OntoGPT,2,agg_queries#9,Agg,True,1.0
+OntoGPT,2,filter_queries_city#1,Filter,True,1.0
+OntoGPT,2,filter_queries_city#2,Filter,False,0.0
+OntoGPT,2,filter_queries_city#5,Filter,True,0.32142857142857145
+OntoGPT,2,filter_queries_city#6,Filter,False,0.0
+OntoGPT,2,filter_queries_manager#1,Filter,False,0.0
+OntoGPT,2,filter_queries_manager#2,Filter,False,0.0
+OntoGPT,2,filter_queries_manager#3,Filter,False,0.0
+OntoGPT,2,filter_queries_manager#5,Filter,False,0.0
+OntoGPT,2,filter_queries_manager#6,Filter,False,0.0
+OntoGPT,2,filter_queries_player#1,Filter,True,0.8904761904761904
+OntoGPT,2,filter_queries_player#11,Filter,True,0.6047619047619047
+OntoGPT,2,filter_queries_player#12,Filter,True,0.6666666666666666
+OntoGPT,2,filter_queries_player#13,Filter,True,0.7244094488188977
+OntoGPT,2,filter_queries_player#14,Filter,False,0.0
+OntoGPT,2,filter_queries_player#15,Filter,True,0.704626334519573
+OntoGPT,2,filter_queries_player#16,Filter,True,0.42611683848797255
+OntoGPT,2,filter_queries_player#17,Filter,True,0.7217125382262997
+OntoGPT,2,filter_queries_player#18,Filter,False,0.0
+OntoGPT,2,filter_queries_player#19,Filter,True,0.0
+OntoGPT,2,filter_queries_player#2,Filter,False,0.0
+OntoGPT,2,filter_queries_player#20,Filter,True,0.8095238095238094
+OntoGPT,2,filter_queries_player#24,Filter,True,0.3063063063063063
+OntoGPT,2,filter_queries_player#25,Filter,False,0.0
+OntoGPT,2,filter_queries_player#26,Filter,False,0.0
+OntoGPT,2,filter_queries_player#27,Filter,True,0.8605200945626478
+OntoGPT,2,filter_queries_player#28,Filter,False,0.0
+OntoGPT,2,filter_queries_player#29,Filter,False,0.0
+OntoGPT,2,filter_queries_player#3,Filter,True,0.7160493827160493
+OntoGPT,2,filter_queries_player#30,Filter,True,0.6762589928057553
+OntoGPT,2,filter_queries_player#31,Filter,True,0.253968253968254
+OntoGPT,2,filter_queries_player#32,Filter,True,0.8072727272727273
+OntoGPT,2,filter_queries_player#33,Filter,False,0.0
+OntoGPT,2,filter_queries_player#34,Filter,True,0.5824175824175825
+OntoGPT,2,filter_queries_player#36,Filter,True,0.1666666666666667
+OntoGPT,2,filter_queries_player#4,Filter,True,0.0
+OntoGPT,2,filter_queries_player#5,Filter,True,0.610062893081761
+OntoGPT,2,filter_queries_player#6,Filter,True,0.16666666666666666
+OntoGPT,2,filter_queries_player#7,Filter,False,0.0
+OntoGPT,2,filter_queries_player#8,Filter,True,0.24242424242424243
+OntoGPT,2,filter_queries_player#9,Filter,True,0.7636363636363637
+OntoGPT,2,filter_queries_team#1,Filter,True,0.0
+OntoGPT,2,filter_queries_team#10,Filter,True,0.19676945668135096
+OntoGPT,2,filter_queries_team#11,Filter,True,0.5085910652920962
+OntoGPT,2,filter_queries_team#12,Filter,True,0.6666666666666666
+OntoGPT,2,filter_queries_team#2,Filter,True,0.19627749576988154
+OntoGPT,2,filter_queries_team#3,Filter,True,0.2205128205128205
+OntoGPT,2,filter_queries_team#5,Filter,True,0.5277777777777778
+OntoGPT,2,filter_queries_team#6,Filter,True,0.18502202643171808
+OntoGPT,2,filter_queries_team#9,Filter,True,0.4370370370370371
+OntoGPT,2,join_queries#10,Join,True,0.19999999999999998
+OntoGPT,2,join_queries#11,Join,True,0.19210526315789472
+OntoGPT,2,join_queries#12,Join,True,0.22601626016260162
+OntoGPT,2,join_queries#13,Join,True,0.17073170731707318
+OntoGPT,2,join_queries#15,Join,True,0.030913348946135833
+OntoGPT,2,join_queries#18,Join,True,0.07768595041322315
+OntoGPT,2,join_queries#19,Join,True,0.08099173553719008
+OntoGPT,2,join_queries#2,Join,True,0.3037037037037037
+OntoGPT,2,join_queries#4,Join,False,0.0
+OntoGPT,2,join_queries#5,Join,True,0.625
+OntoGPT,2,join_queries#7,Join,True,0.19999999999999998
+OntoGPT,2,join_queries#8,Join,True,0.2222222222222222
+OntoGPT,2,join_queries#9,Join,True,0.2222222222222222
+OntoGPT,2,mixed_queries_agg_join#1,Mixed,True,0.8301886792452831
+OntoGPT,2,mixed_queries_agg_join#2,Mixed,False,0.0
+OntoGPT,2,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+OntoGPT,2,mixed_queries_filter_agg_join#11,Mixed,True,0.6268518518518519
+OntoGPT,2,mixed_queries_filter_agg_join#12,Mixed,True,0.5
+OntoGPT,2,mixed_queries_filter_agg_join#3,Mixed,True,0.0
+OntoGPT,2,mixed_queries_filter_agg_join#5,Mixed,False,0.0
+OntoGPT,2,mixed_queries_filter_agg_join#6,Mixed,True,0.8254370120450625
+OntoGPT,2,mixed_queries_filter_agg_join#7,Mixed,True,0.46356275303643724
+OntoGPT,2,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+OntoGPT,2,mixed_queries_filter_agg_player#1,Mixed,True,0.5903361344537815
+OntoGPT,2,mixed_queries_filter_agg_player#2,Mixed,True,1.0
+OntoGPT,2,mixed_queries_filter_agg_player#3,Mixed,True,0.7401463963963965
+OntoGPT,2,mixed_queries_filter_agg_player#4,Mixed,True,0.8
+OntoGPT,2,mixed_queries_filter_agg_player#5,Mixed,True,0.4065437465145174
+OntoGPT,2,mixed_queries_filter_agg_player#6,Mixed,False,0.0
+OntoGPT,2,mixed_queries_filter_join#10,Mixed,True,0.0475
+OntoGPT,2,mixed_queries_filter_join#11,Mixed,True,0.16666666666666666
+OntoGPT,2,mixed_queries_filter_join#5,Mixed,True,0.3032178217821782
+OntoGPT,2,mixed_queries_filter_join#6,Mixed,False,0.0
+OntoGPT,2,mixed_queries_filter_join#9,Mixed,True,0.2654320987654321
+OntoGPT,2,select_queries_city#1,Select,False,0.0
+OntoGPT,2,select_queries_manager#1,Select,True,0.7708333333333334
+OntoGPT,2,select_queries_player#1,Select,True,0.6808510638297872
+OntoGPT,2,select_queries_player#2,Select,True,0.5851063829787234
+OntoGPT,2,select_queries_player#3,Select,True,0.9574468085106385
+OntoGPT,2,select_queries_player#4,Select,True,0.8463356973995272
+OntoGPT,2,select_queries_player#5,Select,True,0.47872340425531923
+OntoGPT,2,select_queries_player#6,Select,True,0.8067375886524822
+OntoGPT,3,agg_queries#1,Agg,True,0.8
+OntoGPT,3,agg_queries#10,Agg,True,0.0
+OntoGPT,3,agg_queries#2,Agg,True,0.7723426212590299
+OntoGPT,3,agg_queries#3,Agg,False,0.0
+OntoGPT,3,agg_queries#4,Agg,False,0.0
+OntoGPT,3,agg_queries#5,Agg,True,0.7789812719959779
+OntoGPT,3,agg_queries#6,Agg,False,0.0
+OntoGPT,3,agg_queries#7,Agg,True,0.7703889156458688
+OntoGPT,3,agg_queries#8,Agg,False,0.0
+OntoGPT,3,agg_queries#9,Agg,True,1.0
+OntoGPT,3,filter_queries_city#1,Filter,True,1.0
+OntoGPT,3,filter_queries_city#2,Filter,False,0.0
+OntoGPT,3,filter_queries_city#5,Filter,True,0.32142857142857145
+OntoGPT,3,filter_queries_city#6,Filter,False,0.0
+OntoGPT,3,filter_queries_manager#1,Filter,False,0.0
+OntoGPT,3,filter_queries_manager#2,Filter,False,0.0
+OntoGPT,3,filter_queries_manager#3,Filter,False,0.0
+OntoGPT,3,filter_queries_manager#5,Filter,False,0.0
+OntoGPT,3,filter_queries_manager#6,Filter,False,0.0
+OntoGPT,3,filter_queries_player#1,Filter,True,0.8517200474495848
+OntoGPT,3,filter_queries_player#11,Filter,True,0.5952380952380952
+OntoGPT,3,filter_queries_player#12,Filter,True,0.6666666666666666
+OntoGPT,3,filter_queries_player#13,Filter,True,0.3116370808678501
+OntoGPT,3,filter_queries_player#14,Filter,False,0.0
+OntoGPT,3,filter_queries_player#15,Filter,True,0.6998813760379597
+OntoGPT,3,filter_queries_player#16,Filter,True,0.4305555555555556
+OntoGPT,3,filter_queries_player#17,Filter,True,0.7227414330218068
+OntoGPT,3,filter_queries_player#18,Filter,False,0.0
+OntoGPT,3,filter_queries_player#19,Filter,False,0.0
+OntoGPT,3,filter_queries_player#2,Filter,False,0.0
+OntoGPT,3,filter_queries_player#20,Filter,True,0.717948717948718
+OntoGPT,3,filter_queries_player#24,Filter,True,0.7179487179487181
+OntoGPT,3,filter_queries_player#25,Filter,False,0.0
+OntoGPT,3,filter_queries_player#26,Filter,False,0.0
+OntoGPT,3,filter_queries_player#27,Filter,True,0.8540925266903914
+OntoGPT,3,filter_queries_player#28,Filter,True,0.274582560296846
+OntoGPT,3,filter_queries_player#29,Filter,False,0.0
+OntoGPT,3,filter_queries_player#3,Filter,True,0.691358024691358
+OntoGPT,3,filter_queries_player#30,Filter,False,0.0
+OntoGPT,3,filter_queries_player#31,Filter,True,0.5757575757575758
+OntoGPT,3,filter_queries_player#32,Filter,True,0.7970479704797048
+OntoGPT,3,filter_queries_player#33,Filter,False,0.0
+OntoGPT,3,filter_queries_player#34,Filter,True,0.5632183908045977
+OntoGPT,3,filter_queries_player#36,Filter,False,0.0
+OntoGPT,3,filter_queries_player#4,Filter,True,0.0
+OntoGPT,3,filter_queries_player#5,Filter,True,0.6019417475728155
+OntoGPT,3,filter_queries_player#6,Filter,True,0.16666666666666666
+OntoGPT,3,filter_queries_player#7,Filter,True,0.7692307692307692
+OntoGPT,3,filter_queries_player#8,Filter,True,0.4691358024691357
+OntoGPT,3,filter_queries_player#9,Filter,True,0.7380952380952381
+OntoGPT,3,filter_queries_team#1,Filter,True,0.0
+OntoGPT,3,filter_queries_team#10,Filter,True,0.18914728682170545
+OntoGPT,3,filter_queries_team#11,Filter,True,0.4948453608247423
+OntoGPT,3,filter_queries_team#12,Filter,True,0.6666666666666666
+OntoGPT,3,filter_queries_team#2,Filter,True,0.20540540540540542
+OntoGPT,3,filter_queries_team#3,Filter,True,0.1864801864801865
+OntoGPT,3,filter_queries_team#5,Filter,True,0.5
+OntoGPT,3,filter_queries_team#6,Filter,True,0.18827160493827158
+OntoGPT,3,filter_queries_team#9,Filter,True,0.449438202247191
+OntoGPT,3,join_queries#10,Join,True,0.1
+OntoGPT,3,join_queries#11,Join,True,0.2043343653250774
+OntoGPT,3,join_queries#12,Join,True,0.24497991967871488
+OntoGPT,3,join_queries#13,Join,True,0.18152610441767067
+OntoGPT,3,join_queries#15,Join,False,0.0
+OntoGPT,3,join_queries#18,Join,True,0.07611336032388664
+OntoGPT,3,join_queries#19,Join,True,0.08097165991902835
+OntoGPT,3,join_queries#2,Join,True,0.6711229946524064
+OntoGPT,3,join_queries#4,Join,False,0.0
+OntoGPT,3,join_queries#5,Join,True,0.6044776119402984
+OntoGPT,3,join_queries#7,Join,True,0.19999999999999998
+OntoGPT,3,join_queries#8,Join,True,0.2222222222222222
+OntoGPT,3,join_queries#9,Join,True,0.23529411764705882
+OntoGPT,3,mixed_queries_agg_join#1,Mixed,True,0.6666666666666666
+OntoGPT,3,mixed_queries_agg_join#2,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_agg_join#10,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_agg_join#11,Mixed,True,0.6115555555555556
+OntoGPT,3,mixed_queries_filter_agg_join#12,Mixed,True,0.5
+OntoGPT,3,mixed_queries_filter_agg_join#3,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_agg_join#5,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_agg_join#6,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_agg_join#7,Mixed,True,0.5148448043184886
+OntoGPT,3,mixed_queries_filter_agg_join#9,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_agg_player#1,Mixed,True,0.5882352941176471
+OntoGPT,3,mixed_queries_filter_agg_player#2,Mixed,True,0.0
+OntoGPT,3,mixed_queries_filter_agg_player#3,Mixed,True,0.7791680541680541
+OntoGPT,3,mixed_queries_filter_agg_player#4,Mixed,True,0.8
+OntoGPT,3,mixed_queries_filter_agg_player#5,Mixed,True,0.4069043481164647
+OntoGPT,3,mixed_queries_filter_agg_player#6,Mixed,True,0.456043956043956
+OntoGPT,3,mixed_queries_filter_join#10,Mixed,False,0.0
+OntoGPT,3,mixed_queries_filter_join#11,Mixed,True,0.10999999999999999
+OntoGPT,3,mixed_queries_filter_join#5,Mixed,True,0.18281036834924966
+OntoGPT,3,mixed_queries_filter_join#6,Mixed,True,0.08837209302325581
+OntoGPT,3,mixed_queries_filter_join#9,Mixed,True,0.28102189781021897
+OntoGPT,3,select_queries_city#1,Select,False,0.0
+OntoGPT,3,select_queries_manager#1,Select,True,0.7291666666666666
+OntoGPT,3,select_queries_player#1,Select,True,0.6808510638297872
+OntoGPT,3,select_queries_player#2,Select,True,0.5904255319148937
+OntoGPT,3,select_queries_player#3,Select,True,0.9787234042553191
+OntoGPT,3,select_queries_player#4,Select,True,0.8368794326241136
+OntoGPT,3,select_queries_player#5,Select,True,0.48936170212765956
+OntoGPT,3,select_queries_player#6,Select,True,0.8156028368794327

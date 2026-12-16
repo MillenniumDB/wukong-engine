@@ -1,0 +1,47 @@
+Give the following text, extract the knowledge graph according to the provided schema. Try to limit to the output 10 extracted paths.s
+Domain: English Wikipedia articles about NBA basketball: players, NBA teams, the cities that host them, and team owners.
+The text below is a passage from an article about a PLAYER (a player article). Extraction guidance for this passage:
+
+Node types:
+- PLAYER: A basketball player who has played in the NBA. This article IS about a player. Extract the single player the article is about.
+  For the article's subject, fill: name, birth_date, death_date, nationality, position, draft_pick, draft_year, college, nba_championships, mvp_awards, olympic_gold_medals, fiba_world_cup, current_team. Other PLAYER nodes are not extracted from this article.
+  - name: Full name of the player. The name the player is commonly known by, without nicknames in quotes. Examples: "Larry Bird"; "Dirk Nowitzki". Required.
+  - birth_date: Birth date of the player. Use the format YYYY/M/D, without leading zeros. Examples: "1978/2/14"; "1961/9/5". The value must match the regular expression ^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$.
+  - death_date: Date of death of the player, if the player has died. Use the format YYYY/M/D, without leading zeros. Omit if the player is alive. The value must match the regular expression ^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$.
+  - nationality: Nationality of the player, as a demonym. Examples: "Lithuanian"; "Brazilian"; "Japanese".
+  - position: The player's primary position. Guards (point guard, shooting guard) are Backcourt. Forwards and centers (small forward, power forward, center) are Frontcourt. Allowed values: "Backcourt", "Frontcourt" (use exactly one of these).
+  - draft_pick: Overall pick number at which the player was selected in the NBA draft. Only the overall pick number, as digits. Omit if the player went undrafted. The value must match the regular expression ^[0-9]{1,3}$.
+  - draft_year: Year in which the player was selected in the NBA draft. The value must match the regular expression ^[0-9]{4}$.
+  - college: The college the player attended, if any. Examples: "Georgetown University"; "Wake Forest".
+  - nba_championships: Number of NBA championships the player has won. A count, as digits. Use 0 if the article makes clear the player won none. The value must match the regular expression ^[0-9]{1,2}$.
+  - mvp_awards: Number of NBA Most Valuable Player awards the player has won. A count, as digits. Use 0 if none. The value must match the regular expression ^[0-9]{1,2}$.
+  - olympic_gold_medals: Number of Olympic gold medals the player has won. A count, as digits. Use 0 if none. The value must match the regular expression ^[0-9]{1,2}$.
+  - fiba_world_cup: Number of FIBA World Cup titles the player has won. A count, as digits. Use 0 if none. The value must match the regular expression ^[0-9]{1,2}$.
+  - current_team: The player's current NBA team or, if the player is no longer active in the NBA, the last NBA team the player played for. Full name of the team: location and nickname, never the nickname alone. Examples: "Vancouver Grizzlies"; "Kansas City Kings".
+- TEAM: An NBA franchise, current or defunct. Extract every NBA team explicitly named in this passage. Do not extract college, international or minor-league teams.
+  For TEAM nodes extracted from this passage, fill only: name.
+  - name: Full name of the team: location and nickname. Always use the full name, even if the text uses only the nickname (write 'Vancouver Grizzlies', not 'Grizzlies'). Examples: "Vancouver Grizzlies"; "Kansas City Kings"; "Buffalo Braves". Required.
+- CITY: A city that hosts an NBA team. Do not extract CITY nodes from this article.
+- OWNER: A person or organization that owns an NBA team. Do not extract OWNER nodes from this article.
+
+Relationship types:
+- PLAYS_FOR: A player playing, or having played, for an NBA team. Only assert it when the text says the player played for, signed with, or was traded to the team. In this article, extract it only from the article's subject PLAYER to a TEAM named in the passage.
+  - tenure: Whether this is the player's latest NBA team. Use 'latest' for the player's current NBA team or, if the player is no longer active in the NBA, the last NBA team the player played for. Use 'earlier' for any other team. Allowed values: "latest", "earlier" (use exactly one of these). Required.
+- LOCATED_IN: An NBA team being based in a city. The city where the team plays its home games now or, for a defunct team, where it last played. Do not extract LOCATED_IN relationships from this article.
+- OWNS: A person or organization owning an NBA team. Only assert it for the current owner, or controlling owner, of the team. Do not extract OWNS relationships from this article.
+-------
+Antonius Cleveland
+
+Antonius Cleveland (born February 2, 1994) is an American professional basketball player for Lokomotiv Kuban of the VTB United League. He played college basketball for Southeast Missouri State University. He played in the NBA for the Dallas Mavericks and Atlanta Hawks.
+
+Early life and high school career
+
+Cleveland was born in Memphis, Tennessee, as the only child of mother Shonda Bowie. Bowie worked two jobs to support herself and Cleveland: as a nutrition supervisor for Memphis City Schools during the day and with FedEx during the night.
+Cleveland started his basketball career at Overton High School in Memphis for his freshman and sophomore seasons. He transferred to Germantown High School in nearby Germantown for his junior season. Cleveland spent his senior year at Faith Baptist Christian Academy in Ludowici, Georgia.
+
+College career
+
+Cleveland played for Southeast Missouri State University for four seasons, where he was the team's leading scorer in his junior (15.2 PPG; 10th in the conference) and senior (16.6 PPG; 7th in the conference) years. In his junior year he was also 5th in the conference with 1.6 steals per game, 9th with 6.6 rebounds per game, and 10th with a .437 field goal percentage. In his senior year he was also 3rd in the conference in steals per game (1.4), and 5th in field goal percentage (.543). He was selected to the All-Ohio Valley Conference (OVC) first-team in 2017.
+
+Professional career
+-------

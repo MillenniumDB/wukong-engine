@@ -1,0 +1,57 @@
+
+You are a top-tier algorithm designed for extracting
+information in structured formats to build a knowledge graph.
+
+Extract the entities (nodes) and specify their type from the following text.
+Also extract the relationships between these nodes.
+
+Return result as JSON using the following format:
+{"nodes": [ {"id": "0", "label": "Person", "properties": {"name": "John"} }],
+"relationships": [{"type": "KNOWS", "start_node_id": "0", "end_node_id": "1", "properties": {"since": "2024-08-01"} }] }
+
+Use only the following node and relationship types (if provided):
+{'node_types': ({'label': 'Player', 'description': 'A basketball player who has played in the NBA.', 'properties': [{'name': 'name', 'type': 'STRING', 'description': 'Full name of the player. The name the player is commonly known by, without nicknames in quotes. Examples: "Larry Bird"; "Dirk Nowitzki". Required.', 'required': False}, {'name': 'birth_date', 'type': 'STRING', 'description': 'Birth date of the player. Use the format YYYY/M/D, without leading zeros. Examples: "1978/2/14"; "1961/9/5". The value must match the regular expression ^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$.', 'required': False}, {'name': 'death_date', 'type': 'STRING', 'description': 'Date of death of the player, if the player has died. Use the format YYYY/M/D, without leading zeros. Omit if the player is alive. The value must match the regular expression ^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$.', 'required': False}, {'name': 'nationality', 'type': 'STRING', 'description': 'Nationality of the player, as a demonym. Examples: "Lithuanian"; "Brazilian"; "Japanese".', 'required': False}, {'name': 'position', 'type': 'STRING', 'description': 'The player\'s primary position. Guards (point guard, shooting guard) are Backcourt. Forwards and centers (small forward, power forward, center) are Frontcourt. Allowed values: "Backcourt", "Frontcourt" (use exactly one of these).', 'required': False}, {'name': 'draft_pick', 'type': 'STRING', 'description': 'Overall pick number at which the player was selected in the NBA draft. Only the overall pick number, as digits. Omit if the player went undrafted. The value must match the regular expression ^[0-9]{1,3}$.', 'required': False}, {'name': 'draft_year', 'type': 'STRING', 'description': 'Year in which the player was selected in the NBA draft. The value must match the regular expression ^[0-9]{4}$.', 'required': False}, {'name': 'college', 'type': 'STRING', 'description': 'The college the player attended, if any. Examples: "Georgetown University"; "Wake Forest".', 'required': False}, {'name': 'nba_championships', 'type': 'STRING', 'description': 'Number of NBA championships the player has won. A count, as digits. Use 0 if the article makes clear the player won none. The value must match the regular expression ^[0-9]{1,2}$.', 'required': False}, {'name': 'mvp_awards', 'type': 'STRING', 'description': 'Number of NBA Most Valuable Player awards the player has won. A count, as digits. Use 0 if none. The value must match the regular expression ^[0-9]{1,2}$.', 'required': False}, {'name': 'olympic_gold_medals', 'type': 'STRING', 'description': 'Number of Olympic gold medals the player has won. A count, as digits. Use 0 if none. The value must match the regular expression ^[0-9]{1,2}$.', 'required': False}, {'name': 'fiba_world_cup', 'type': 'STRING', 'description': 'Number of FIBA World Cup titles the player has won. A count, as digits. Use 0 if none. The value must match the regular expression ^[0-9]{1,2}$.', 'required': False}, {'name': 'current_team', 'type': 'STRING', 'description': 'The player\'s current NBA team or, if the player is no longer active in the NBA, the last NBA team the player played for. Full name of the team: location and nickname, never the nickname alone. Examples: "Vancouver Grizzlies"; "Kansas City Kings".', 'required': False}], 'additional_properties': False}, {'label': 'Team', 'description': 'An NBA franchise, current or defunct.', 'properties': [{'name': 'name', 'type': 'STRING', 'description': 'Full name of the team: location and nickname. Always use the full name, even if the text uses only the nickname (write \'Vancouver Grizzlies\', not \'Grizzlies\'). Examples: "Vancouver Grizzlies"; "Kansas City Kings"; "Buffalo Braves". Required.', 'required': False}, {'name': 'founded_year', 'type': 'STRING', 'description': 'Year in which the franchise was founded. The value must match the regular expression ^[0-9]{4}$.', 'required': False}, {'name': 'championships', 'type': 'STRING', 'description': 'Number of NBA championships the franchise has won. A count, as digits. The value must match the regular expression ^[0-9]{1,2}$.', 'required': False}], 'additional_properties': False}, {'label': 'City', 'description': 'A city that hosts an NBA team.', 'properties': [{'name': 'name', 'type': 'STRING', 'description': 'Name of the city, without the state. Examples: "Kansas City"; "Seattle". Required.', 'required': False}, {'name': 'state_name', 'type': 'STRING', 'description': 'The US state (or Canadian province) the city is in. Examples: "Missouri"; "Quebec".', 'required': False}, {'name': 'population', 'type': 'STRING', 'description': 'Population of the city proper, from the most recent figure given. Digits only, no separators. The value must match the regular expression ^[0-9]+$.', 'required': False}, {'name': 'area', 'type': 'STRING', 'description': 'Total area of the city in square miles. A number, digits and optional decimal point. The value must match the regular expression ^[0-9]+(\\.[0-9]+)?$.', 'required': False}, {'name': 'gdp', 'type': 'STRING', 'description': 'Gross domestic product of the city or its metropolitan area, as stated.', 'required': False}], 'additional_properties': False}, {'label': 'Owner', 'description': 'A person or organization that owns an NBA team.', 'properties': [{'name': 'name', 'type': 'STRING', 'description': 'Full name of the owner. Examples: "Mikhail Prokhorov"; "Comcast Spectacor". Required.', 'required': False}, {'name': 'birth_date', 'type': 'STRING', 'description': 'Birth date of the owner, if a person. Use the format YYYY/M/D, without leading zeros. The value must match the regular expression ^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$.', 'required': False}, {'name': 'nationality', 'type': 'STRING', 'description': 'Nationality of the owner, as a demonym. Examples: "Russian".', 'required': False}], 'additional_properties': False}), 'relationship_types': ({'label': 'PlaysFor', 'description': 'A player playing, or having played, for an NBA team. Only assert it when the text says the player played for, signed with, or was traded to the team.', 'properties': [{'name': 'tenure', 'type': 'STRING', 'description': 'Whether this is the player\'s latest NBA team. Use \'latest\' for the player\'s current NBA team or, if the player is no longer active in the NBA, the last NBA team the player played for. Use \'earlier\' for any other team. Allowed values: "latest", "earlier" (use exactly one of these). Required.', 'required': False}], 'additional_properties': False}, {'label': 'LocatedIn', 'description': 'An NBA team being based in a city. The city where the team plays its home games now or, for a defunct team, where it last played.', 'properties': [], 'additional_properties': True}, {'label': 'Owns', 'description': 'A person or organization owning an NBA team. Only assert it for the current owner, or controlling owner, of the team.', 'properties': [{'name': 'since_year', 'type': 'STRING', 'description': 'Year in which the owner acquired the team. The value must match the regular expression ^[0-9]{4}$.', 'required': False}], 'additional_properties': False}), 'patterns': ({'source': 'Player', 'relationship': 'PlaysFor', 'target': 'Team'}, {'source': 'Team', 'relationship': 'LocatedIn', 'target': 'City'}, {'source': 'Owner', 'relationship': 'Owns', 'target': 'Team'}), 'constraints': ({'type': 'KEY', 'property_name': 'name', 'property_names': ('name',), 'node_type': 'Player'}, {'type': 'KEY', 'property_name': 'name', 'property_names': ('name',), 'node_type': 'Team'}, {'type': 'KEY', 'property_name': 'name', 'property_names': ('name',), 'node_type': 'City'}, {'type': 'KEY', 'property_name': 'name', 'property_names': ('name',), 'node_type': 'Owner'}, {'type': 'EXISTENCE', 'property_name': 'tenure', 'property_names': ('tenure',), 'relationship_type': 'PlaysFor'}), 'additional_node_types': False, 'additional_relationship_types': False, 'additional_patterns': False}
+
+Domain: English Wikipedia articles about NBA basketball: players, NBA teams, the cities that host them, and team owners.
+The text below is a passage from an article about an Owner (an owner article). Extraction guidance for this passage:
+
+Node types:
+- Player: A basketball player who has played in the NBA. Extract every NBA player explicitly named in this passage.
+  For Player nodes extracted from this passage, fill only: name.
+- Team: An NBA franchise, current or defunct. Extract every NBA team explicitly named in this passage. Do not extract college, international or minor-league teams.
+  For Team nodes extracted from this passage, fill only: name.
+- City: A city that hosts an NBA team. Do not extract City nodes from this article.
+- Owner: A person or organization that owns an NBA team. This article IS about a team owner. Extract the single owner the article is about.
+  For the article's subject, fill: name, birth_date, nationality. Other Owner nodes are not extracted from this article.
+
+Relationship types:
+- PlaysFor: A player playing, or having played, for an NBA team. Only assert it when the text says the player played for, signed with, or was traded to the team. Do not extract PlaysFor relationships from this article.
+- LocatedIn: An NBA team being based in a city. The city where the team plays its home games now or, for a defunct team, where it last played. Do not extract LocatedIn relationships from this article.
+- Owns: A person or organization owning an NBA team. Only assert it for the current owner, or controlling owner, of the team. In this article, extract it only from the article's subject Owner to a Team named in the passage.
+
+Assign a unique ID (string) to each node, and reuse it to define relationships.
+Do respect the source and target node types for relationship and
+the relationship direction.
+
+Make sure you adhere to the following rules to produce valid JSON objects:
+- Do not return any additional information other than the JSON in it.
+- Omit any backticks around the JSON - simply output the JSON on its own.
+- The JSON object must not wrapped into a list - it is its own JSON object.
+- Property names must be enclosed in double quotes
+
+Examples:
+
+
+Input text:
+
+sits on 3.2 acres of land and has over 30,000 square feet of interior space, with ten bedrooms and twenty bathrooms across both the main and guest house. The property also includes a wine room, lounge, theatre complex, spa, pool, and steam rooms.[citation needed]
+
+References
+
+
+External links
+
+
+Contents
+
+

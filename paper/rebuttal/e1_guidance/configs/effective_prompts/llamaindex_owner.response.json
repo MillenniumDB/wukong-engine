@@ -1,0 +1,61 @@
+{
+ "triplets": [
+  {
+   "subject": {
+    "type": "OWNER",
+    "name": "Tom Gores",
+    "properties": {
+     "birth_date": "1964/7/31",
+     "death_date": null,
+     "nationality": "American",
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": null,
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": null,
+     "founded_year": null,
+     "championships": null,
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   },
+   "relation": {
+    "type": "OWNS",
+    "properties": {
+     "tenure": null,
+     "since_year": "2011"
+    }
+   },
+   "object": {
+    "type": "TEAM",
+    "name": "Detroit Pistons",
+    "properties": {
+     "birth_date": null,
+     "death_date": null,
+     "nationality": null,
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": null,
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": null,
+     "founded_year": null,
+     "championships": null,
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   }
+  }
+ ]
+}

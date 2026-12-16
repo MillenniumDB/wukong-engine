@@ -1,0 +1,118 @@
+{
+ "triplets": [
+  {
+   "subject": {
+    "type": "PLAYER",
+    "name": "Trae Young",
+    "properties": null
+   },
+   "relation": {
+    "type": "PLAYS_FOR",
+    "properties": {
+     "tenure": "latest",
+     "since_year": null
+    }
+   },
+   "object": {
+    "type": "TEAM",
+    "name": "Atlanta Hawks",
+    "properties": {
+     "birth_date": null,
+     "death_date": null,
+     "nationality": null,
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": null,
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": null,
+     "founded_year": "1946",
+     "championships": "1",
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   }
+  },
+  {
+   "subject": {
+    "type": "PLAYER",
+    "name": "Jalen Johnson",
+    "properties": null
+   },
+   "relation": {
+    "type": "PLAYS_FOR",
+    "properties": {
+     "tenure": "latest",
+     "since_year": null
+    }
+   },
+   "object": {
+    "type": "TEAM",
+    "name": "Atlanta Hawks",
+    "properties": {
+     "birth_date": null,
+     "death_date": null,
+     "nationality": null,
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": null,
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": null,
+     "founded_year": "1946",
+     "championships": "1",
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   }
+  },
+  {
+   "subject": {
+    "type": "TEAM",
+    "name": "Atlanta Hawks",
+    "properties": {
+     "birth_date": null,
+     "death_date": null,
+     "nationality": null,
+     "position": null,
+     "draft_pick": null,
+     "draft_year": null,
+     "college": null,
+     "nba_championships": null,
+     "mvp_awards": null,
+     "olympic_gold_medals": null,
+     "fiba_world_cup": null,
+     "current_team": null,
+     "founded_year": "1946",
+     "championships": "1",
+     "state_name": null,
+     "population": null,
+     "area": null,
+     "gdp": null
+    }
+   },
+   "relation": {
+    "type": "LOCATED_IN",
+    "properties": {
+     "tenure": null,
+     "since_year": null
+    }
+   },
+   "object": {
+    "type": "CITY",
+    "name": "Atlanta",
+    "properties": null
+   }
+  }
+ ]
+}

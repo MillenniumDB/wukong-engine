@@ -1,0 +1,163 @@
+{
+ "nodes": [
+  {
+   "id": "0",
+   "label": "Team",
+   "properties": {
+    "name": "Atlanta Hawks"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "1",
+   "label": "City",
+   "properties": {
+    "name": "Atlanta"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "2",
+   "label": "City",
+   "properties": {
+    "name": "New Orleans"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "3",
+   "label": "Player",
+   "properties": {
+    "name": "Pete Maravich"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "4",
+   "label": "Player",
+   "properties": {
+    "name": "Lou Hudson"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "5",
+   "label": "Player",
+   "properties": {
+    "name": "Dominique Wilkins"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "6",
+   "label": "Player",
+   "properties": {
+    "name": "Spud Webb"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "7",
+   "label": "Player",
+   "properties": {
+    "name": "Stacey Augmon"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "8",
+   "label": "Player",
+   "properties": {
+    "name": "Mookie Blaylock"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "id": "9",
+   "label": "Owner",
+   "properties": {
+    "name": "Ted Turner"
+   },
+   "embedding_properties": {}
+  }
+ ],
+ "relationships": [
+  {
+   "start_node_id": "0",
+   "end_node_id": "1",
+   "type": "LocatedIn",
+   "properties": {},
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "0",
+   "end_node_id": "2",
+   "type": "LocatedIn",
+   "properties": {},
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "3",
+   "end_node_id": "0",
+   "type": "PlaysFor",
+   "properties": {
+    "tenure": "earlier"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "4",
+   "end_node_id": "0",
+   "type": "PlaysFor",
+   "properties": {
+    "tenure": "earlier"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "5",
+   "end_node_id": "0",
+   "type": "PlaysFor",
+   "properties": {
+    "tenure": "earlier"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "6",
+   "end_node_id": "0",
+   "type": "PlaysFor",
+   "properties": {
+    "tenure": "earlier"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "7",
+   "end_node_id": "0",
+   "type": "PlaysFor",
+   "properties": {
+    "tenure": "earlier"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "8",
+   "end_node_id": "0",
+   "type": "PlaysFor",
+   "properties": {
+    "tenure": "earlier"
+   },
+   "embedding_properties": {}
+  },
+  {
+   "start_node_id": "9",
+   "end_node_id": "0",
+   "type": "Owns",
+   "properties": {
+    "since_year": "1977"
+   },
+   "embedding_properties": {}
+  }
+ ]
+}

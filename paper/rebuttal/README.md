@@ -22,17 +22,22 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | E7 | Query-usable recall of LightRAG and GraphRAG (three levels) | done; KGGen pending its graph | `e7_strict_recall/strict_recall.txt` |
 | E8 | Validation rejections by reason | Text2KGBench (9 builds) and the three NBA small-model builds done; the paper's three NBA builds need their staging DBs | `e8_rejections/` |
 | E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
-| E1, E9, s0/s3 QA | Guidance-matched baselines; held-out questions; s0/s3 exports | pending | |
+| E1 | Neo4j GraphRAG and LlamaIndex given the XSchema's text (guidance, plus each chunk's article type), three builds each, with QA | done | `e1_guidance/README.md` (results by reviewer question), `e1_guidance/notes.md` (design, text-vs-execution matrix, incidents), `e1_guidance/results/` (Table 3 rows per build, QA per question and summary, paired-test inputs, costs), `e1_guidance/configs/` (effective prompts, frozen hashes) |
+| E9, s0/s3 QA | Held-out questions; s0/s3 exports | pending | |
 
 ## Scripts
 
 `scripts/` has the exact code behind each file: `one_attempt.py` (E3), `score_wukong_run.py` (Table 3 row of a
 Wukong build, reusing `paper/uda-nba/nba_quality.py`), `e7_strict_recall.py` (E7, reusing `e1_analysis.py`),
 `rejections.py` (E8 from Text2KGBench run records), `rejections_db.sh` (E8 from a staging DB),
-`run_e4_mini_r2r3.sh` (E4 builds and QA). Environments: the engine venv for builds; the M1 harness environment
+`run_e4_mini_r2r3.sh` (E4 builds and QA), `e1/` (E1: `guidance.py` renders the XSchema text, `neo4j_guided_build.py`
+and `llamaindex_guided_build.py` wrap the unchanged `paper/uda-nba/baselines/*_build.py`, `quality.py` runs
+`nba_quality.py` with the new builds, `run_e1.sh` / `recover_e1.sh` the builds and QA). Environments: the engine venv for builds; the M1 harness environment
 (`paper/uda-nba/m1/README.md`) for QA; pandas < 3 is required by UDA-Bench's evaluator.
 
 ## Not in git
 
 The small-model builds (`runs/e4-mini-r{1,2,3}/`: staging DB with raw responses, Neo4j exports; 32 MB each) and the
-Kùzu databases of the QA runs are kept outside the repository and shared as a zip on request.
+Kùzu databases of the QA runs are kept outside the repository and shared as a zip on request. The same goes for E1's six builds
+(`paper/uda-nba/runs/{neo4j-graphrag,llamaindex}-guid-s5-r{1,2,3}/`, about 40 MB each, with every request logged) and their
+QA answers (`runs/m1-root/work/answers/*_guid_s5_r*`, up to 1.3 GB per Neo4j build).
