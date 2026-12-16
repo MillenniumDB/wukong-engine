@@ -70,6 +70,29 @@ Lo que ya existe de s0 y s3, media de tres corridas (`paper/uda-nba/runs/x6/summ
 Lo que falta y necesita las exportaciones de s0 y s3: las columnas de la tabla 3 (P/R/F1 CEAF, conformidad,
 valores sin respaldo) para s0, y el QA de la tabla 5 para s0 y s3.
 
+**Hecho por Juan, 16 de diciembre (`paper/rebuttal/e2_ablation/`, commit `c4fb6ec`).** QA de s0–s3 con el
+protocolo del paper (s0 con 1 de 3 construcciones puntuadas; faltan r2 y r3):
+
+| Variante | QA total | paso | pareado por pregunta |
+|---|---|---|---|
+| s0, núcleo | 0.10 (1 constr.) | | |
+| s1, +contextos | 0.17 (0.17–0.18) | s1−s0 | +0.07 [+0.04, +0.10]; Select +0.24 |
+| s2, +guía | 0.39 (0.35–0.41) | s2−s1 | +0.21 [+0.16, +0.26]; Agg +0.51, Mixed +0.25, Filter +0.19 |
+| s3, +validación | 0.36 (0.36–0.36) | s3−s2 | −0.03 [−0.05, −0.01]; pérdidas chicas en Select y Filter |
+| s4, completo (paper) | 0.44 (0.43–0.46) | s4−s3 | +0.09 [+0.05, +0.12]; Join +0.21 [+0.13, +0.29], 12/0/1 |
+
+Tabla 3 de s0: entidades F1 84.8, relaciones F1 9.8 (P 5.2, R 89.1: cada arista repetida cuenta contra la
+precisión), atributos F1 85.6, valor único 53.3, conformidad de valores 72.6, exactos 47.0 / 79.9, partidas 62.3,
+aristas 8,919. s3 contra s4 con **las mismas consultas Cypher** sobre el otro grafo: las de s4 dan 0.476 en su
+grafo y 0.398 en el de s3 (+0.078 [+0.053, +0.105]); las de s3 dan 0.374 en el suyo y 0.458 en el de s4. O sea
+la diferencia está en el grafo, no en cómo el agente escribe la consulta, y casi toda en Join: en s3 las mismas
+consultas devuelven muchas más filas (mediana de Join 828 contra 98; 341,207 filas duplicadas exactas en las
+respuestas de Join). Auditoría: aplicar las políticas de s4 a los grafos de s3 deja 3,336 aristas de media
+contra 3,284 de s4, con los mismos pares de extremos (la caída 5,149 → 3,212 son observaciones repetidas del
+mismo hecho, hasta 42 copias, no hechos perdidos); las 8 entidades partidas son las mismas variantes de nombre
+(nombre legal contra común, guiones); los valores erróneos 19 → 21 son variación entre construcciones (12 comunes
+a todas). Nota de Juan: validación (s3) baja un poco el QA respecto de s2; hay que decirlo tal cual.
+
 **Hechos verificados para E11.** Único tipo de dato: `string` (los demás están comentados en `data_type.py`).
 La clave primaria debe ser un campo marcado `required` y con modo `extract` o `load`; no hay claves compuestas ni
 claves por defecto. Políticas de identidad: entidades `primary_key`; relaciones `none`, `endpoints`,
@@ -184,8 +207,9 @@ Pareado por pregunta (puntaje de cada pregunta promediado sobre los tres grafos 
 `paired.py` con las corridas del paper), grafos de mini menos grafos de luna: +0.06, IC 95% [+0.02, +0.11],
 gana 52 / empata 6 / pierde 43. Por grafo de mini: +0.03 [−0.02, +0.09], +0.08 [+0.03, +0.12], +0.07 [+0.02,
 +0.12]. Contra los demás sistemas del paper: OntoGPT +0.17 [+0.11, +0.22], LLM solo +0.26 [+0.18, +0.33],
-LightRAG mix +0.33, Neo4j +0.37, GraphRAG local +0.41, LlamaIndex +0.41 (todos significativos). Respuestas que no
-se pudieron interpretar: 2, 4 y 3 por grafo (4 en la corrida de luna que reproduje).
+LightRAG mix +0.33, Neo4j +0.37, GraphRAG local +0.41, LlamaIndex +0.41 (todos significativos); contra las
+herramientas con guía de E1 (Juan): Neo4j+guía +0.18 [+0.14, +0.23], LlamaIndex+guía +0.30 [+0.25, +0.34].
+Respuestas que no se pudieron interpretar: 2, 4 y 3 por grafo (4 en la corrida de luna que reproduje).
 
 Lectura: para consultar el grafo, el modelo chico no pierde nada; con tres grafos la diferencia pareada queda a
 su favor y fuera del cero, y el grafo sigue muy por encima de todos los demás sistemas. La peor precisión en
@@ -222,6 +246,30 @@ LlamaIndex 242 / 340, OntoGPT 618 / 770, Wukong 871 / 871. En Wukong la guía so
 sujeto del documento (registran solo el chunk de la mención) ni identidad por tipo, que son lo que rompe el QA
 según el README de M1.
 
+
+**Hecho por Juan, 15–16 de diciembre (`paper/rebuttal/e1_guidance/`, commit `508967d`).** Neo4j GraphRAG y
+LlamaIndex con el texto del XSchema (dominio, instrucciones, ejemplos, valores admitidos, regex, aplicabilidad, y
+por decisión de los autores el tipo de artículo de cada chunk) en sus descripciones de propiedades y prompts,
+sin cambiar sus pipelines; tres construcciones cada uno; prompts efectivos guardados y congelados.
+
+| Sistema | Entidades F1 | Relaciones F1 | Atributos F1 | Valor único F1 | Conf. valores | Exactos / cualquiera | Partidas | QA (rango) |
+|---|---|---|---|---|---|---|---|---|
+| Wukong | 97.6 | 91.9 | 94.3 | 83.6 | 100 | 91.2 / 91.2 | 8.0 | 0.445 (0.43–0.46) |
+| Neo4j GraphRAG | 88.1 | 87.8 | 90.8 | 68.5 | 66.4 | 62.8 / 85.6 | 50.7 | 0.134 |
+| Neo4j GraphRAG + guía | 97.0 | 94.5 | 92.7 | 72.5 | 100 | 88.3 / 88.3 | 8.7 | 0.323 (0.31–0.34) |
+| LlamaIndex | 94.7 | 94.6 | 51.3 | 60.9 | 66.7 | 24.6 / 35.0 | 20.7 | 0.096 |
+| LlamaIndex + guía | 98.5 | 97.1 | 45.8 | 46.5 | 99.9 | 30.1 / 30.1 | 4.7 | 0.211 (0.20–0.22) |
+| OntoGPT (paper) | 87.6 | 85.8 | 86.5 | 80.5 | 91.6 | 65.4 / 81.1 | 55.7 | 0.341 |
+
+Pareado: Wukong − Neo4j+guía +0.12 [+0.08, +0.16], 74/12/15; Wukong − LlamaIndex+guía +0.23 [+0.18, +0.28];
+Neo4j+guía − Neo4j +0.19; Neo4j+guía − OntoGPT −0.02 [−0.09, +0.05] (iguales). Costo: Neo4j+guía 8.6M tokens de
+entrada (+40%), 0.57M de salida; LlamaIndex+guía 7.8M / 1.13M; Wukong 6.4M / 0.40M. Lectura de Juan: con el texto
+igualado, Neo4j cierra casi toda la brecha de calidad del grafo (supera a Wukong en relaciones, 94.5 contra 91.9)
+y un 60% de la de QA; lo que queda (+0.12) es el diseño de ejecución, no el texto. LlamaIndex mejora en todo menos
+atributos, porque su almacén sobreescribe las propiedades de un nodo con cada mención posterior del mismo nombre.
+**Hallazgo que corrige el paper:** OntoGPT 1.2.0 descarta las anotaciones `prompt` del esquema; a su prompt solo
+llegan las descripciones de campo y los enumerados, así que la afirmación de que OntoGPT recibe los mismos
+elementos del esquema (tabla 8) hay que matizarla en el rebuttal y corregirla en la versión final.
 ## 5. E5: no correr el borrador sin corregir aunque E4 se bloquee
 
 `paper/uda-nba/make_schema_variants.py` documenta que los ejemplos del esquema original filtraban respuestas del

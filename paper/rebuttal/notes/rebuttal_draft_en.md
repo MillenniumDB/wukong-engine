@@ -14,7 +14,26 @@ graph with a smaller extraction model, (ii) recounted several quantities on the 
 submission without new LLM calls, and (iii) checked every implementation question against the code. We summarize
 the new evidence here and answer each reviewer below.
 
-**1. A smaller extraction model (dqEG W2/Q1, a5f6 W3/Q2).** We rebuilt the NBA graph three times with
+**1. Guidance-matched schema-guided baselines (a5f6 W1/Q1).** We re-ran Neo4j GraphRAG and LlamaIndex with
+the XSchema's text rendered mechanically into their property descriptions and extraction prompts: domain and type
+descriptions, field instructions, examples, allowed values and formats, which fields belong to which type, and the
+article type of each chunk; pipelines, chunking, model, resolution and export unchanged; three builds each;
+effective prompts frozen before the runs. Table 3 (F1, mean of three builds): Neo4j GraphRAG goes from entities
+88 / relations 88 / attributes 91 / single-valued relations 69 / value conformance 66 / split entities 51 to
+97 / 95 / 93 / 73 / 100 / 9: it matches Wukong on entities (98) and exceeds it on relations (92), with attributes
+93 vs. 94 and single-valued relations 73 vs. 84. LlamaIndex improves on entities, relations and conformance
+(99 / 97 / 100) but its attribute F1 falls from 51 to 46, because its store overwrites a node's properties on every
+later mention of the same name (native behaviour, unchanged). QA with the unchanged agent: Neo4j GraphRAG 0.13 →
+0.32 (0.31–0.34), LlamaIndex 0.10 → 0.21 (0.20–0.22); Wukong 0.44. Paired per question: Wukong − Neo4j+guidance
++0.12 [+0.08, +0.16]; Wukong − LlamaIndex+guidance +0.23 [+0.18, +0.28]; Neo4j+guidance − OntoGPT −0.02
+[−0.09, +0.05]. The reviewer is right that part of the gap was the text: matched text closes most of the
+graph-quality gap and about 60% of the QA gap. The remainder, +0.12, is what executing the schema adds (the
+document's subject as an entity and a candidate endpoint in every chunk, endpoint candidates, validation,
+reconciliation), at a lower cost (Neo4j+guidance 8.6M input / 0.57M output tokens per build vs. Wukong
+6.4M / 0.40M). Even the small-model Wukong graphs of item 2 stay above the guidance-matched Neo4j GraphRAG
+(+0.18 [+0.14, +0.23]).
+
+**2. A smaller extraction model (dqEG W2/Q1, a5f6 W3/Q2).** We rebuilt the NBA graph three times with
 `gpt-4.1-mini`, with the submitted schema and configuration and the model as the only change. Table 3 columns,
 small model vs. the paper's model (ranges over three builds): entities F1 94 vs. 98, relations 88–89 vs. 91–93,
 attribute values 94 vs. 94 (exact recall 92–93 vs. 91), single-valued relations 62–66 vs. 83–84, edge and value
@@ -26,23 +45,40 @@ macro F1 0.51 (0.49–0.52) vs. 0.44 (0.43–0.46); paired over the 101 question
 the small model's graphs, which remain far above every other system (closest: OntoGPT, +0.17 [+0.11, +0.22]).
 The build is also cheaper and faster: 0.43M output tokens vs. 1.1M, 9–11 min vs. 18. So a smaller model costs
 precision in relations and deduplication, which the validation layer partly absorbs, and costs nothing in
-query-answering. **[PENDING: the same with an open-weight model, gpt-oss-120b, served locally.]**
+query answering. **[PENDING: the same with an open-weight model, gpt-oss-120b, served locally.]**
 
-**2. Query-usable recall of the schema-free graphs (dqEG W3/Q3).** Over the same 955 gold attribute values, we
+**3. Which schema components matter for QA, and whether reconciliation matters beyond graph size (dqEG Q4,
+a5f6 W2/Q3).** We ran the unchanged QA protocol on the ablation graphs of Table 6 (three builds each; s0 one build
+so far): s0 core 0.10, s1 +bindings 0.17, s2 +guidance 0.39, s3 +validation 0.36, s4 full 0.44. Paired steps:
+bindings +0.07 [+0.04, +0.10] (Select +0.24); guidance +0.21 [+0.16, +0.26] (Agg +0.51, Mixed +0.25, Filter
++0.19); validation −0.03 [−0.05, −0.01]; reconciliation policies +0.09 [+0.05, +0.12], almost all on Join (+0.21
+[+0.13, +0.29], 12 wins, 0 ties, 1 loss). Validation keeps conformance (value conformance 99.8 → 100) but does
+not help the agent, and we will say so. On s3 vs. s4 (a5f6 Q3): the defaults in s0–s3 are primary-key identity
+for entities and `none` for relations (every observation is an edge); s4 adds only the relation policies. Replaying
+the *same* Cypher queries on the other graph of the same build index separates the graph from query writing:
+s4's queries score 0.476 on s4 and 0.398 on s3 (+0.078 [+0.053, +0.105]); s3's queries score 0.374 on s3 and
+0.458 on s4. The mechanism is duplicate rows: on s3 the same Join queries return a median of 828 rows against 98,
+with 341,207 exact duplicate rows over the replayed Join answers against 0. Applying s4's policies to the s3
+graphs leaves the same distinct endpoint pairs (3,336 edges vs. 3,284): the 5,149 → 3,212 drop is repeated
+observations of the same facts (up to 42 copies of one edge), not lost facts; the split entities (8 → 8) are the
+same name variants under the same entity identity; the wrong-value counts (19 → 21) are variation between
+independent builds (12 cells are wrong in every build of both).
+
+**4. Query-usable recall of the schema-free graphs (dqEG W3/Q3).** Over the same 955 gold attribute values, we
 report three levels: the value is anywhere in the text attached to the matched entity (the paper's count), the
 value appears in the form the schema prescribes (what a string query could retrieve), and the value sits in a typed
 field. LightRAG: 714 (75%) / 469 (49%) / 0; GraphRAG: 729 (76%) / 477 (50%) / 0; Wukong: 871 / 871 / 871 (91%).
 The form is lost mainly on birth dates (0 of 141 for both), populations (0 of 29) and positions; nationalities,
 colleges, draft years and purchase years survive. We will add the three-level table to Section 4.3.
 
-**3. One-attempt QA (a5f6 W3/Q4).** Recounted from the stored traces, scoring a question 0 whenever the first
+**5. One-attempt QA (a5f6 W3/Q4).** Recounted from the stored traces, scoring a question 0 whenever the first
 Cypher query failed or returned no rows: Wukong 0.31 (vs. 0.44 with up to four attempts), OntoGPT 0.25 (0.34),
 Neo4j GraphRAG 0.08 (0.13), LlamaIndex 0.05 (0.10); the first query returned rows for 66% / 50% / 44% / 43% of
 the questions. The ranking does not change; Wukong's one-attempt score stays above the LLM alone (0.25) and
 LightRAG's best mode (0.18), and the paired gap to OntoGPT is +0.06 [+0.00, +0.11]. The agent only ever sees the
 database error or "no rows", never the gold.
 
-**4. Why the ontology-only Wukong scores 0.27 on Text2KGBench (a5f6 W1/Q2).** Over the three ontology-only
+**6. Why the ontology-only Wukong scores 0.27 on Text2KGBench (a5f6 W1/Q2).** Over the three ontology-only
 builds, 4,482 gold triples have both arguments in their sentence; 41.5–42.4% are recovered. The losses: one
 argument not extracted as an entity, 36%; both extracted but with types the relation does not admit, 31%
 (e.g. `platform` admits only `Computer`, while the texts' subjects were extracted as `ComputerModel`); both
@@ -52,22 +88,25 @@ for typed-entity objects. A zero-shot prompt pays neither the type-admissibility
 cost, which is the gap to 0.32–0.34; the full schema recovers it (0.38) precisely through the literal properties
 and the entity examples, while keeping type conformance at 0.94 (prompting 0.87, EDC+R 0.74, gold itself 0.85).
 
-**5. How often strict validation blocks Stage 2 (a5f6 W4/Q4).** In every schema we ran, the only required
+**7. How often strict validation blocks Stage 2 (a5f6 W4/Q4).** In every schema we ran, the only required
 entity field is the primary key. Entities rejected for a missing required value: 5 of 14,198 returned
 observations (Text2KGBench, ontology only), 0–11 of ~12,500 per build (full schema), 1 of 13,919 (NBA, paper's
 model, one build) and 7–14 of ~14,200 (NBA, small model, three builds). Relations rejected because an endpoint
 was not among the chunk's candidates: 3–6 of 7,270–7,453 (small model) **[PENDING: paper's three builds]**. The
 upper bound on relations lost to required-field rejection is therefore well under 1%.
 
-**6. Pending at submission of this response.** **[PENDING: Neo4j GraphRAG and LlamaIndex with the schema's
-instructions and examples placed in their property descriptions (a5f6 Q1); Wukong s0 and s3 downstream QA (a5f6
-Q1/Q3); QA on held-out questions written by a person who did not see the gold tables (dqEG Q2).]**
+**8. Pending at submission of this response.** **[PENDING: open-weight model (item 2); QA on held-out questions
+written by a person who did not see the gold tables (dqEG Q2); builds 2–3 of s0 (item 3); rejection counts of the
+paper's three builds (item 7).]**
 
 **Text corrections we will make:** Example 2.1 rewritten in the concrete syntax of Appendix F; the missing PG-Key
 of `NewsArticle` in Example 2.2; the sentence in Section 2 describing a MinHash custom policy (an extension point,
 not a shipped policy); `identity`/`string` removed from the JSON Schema (aliases of `primary_key`); "ontology"
 replaced by "schema" wherever the paper means a property-graph schema; Section 4.5 stating that it uses the NBA
-collection; the three-level recall table; the small-model and one-attempt rows.
+collection; Table 8 and Section 4.1 stating which schema elements actually reached each tool (we found during the
+rebuttal that OntoGPT 1.2.0 drops the `prompt` annotations of its LinkML schema, so only field descriptions and
+enumerations reached its prompt); the three-level recall table; the guidance-matched, small-model, ablation-QA
+and one-attempt rows.
 
 ---
 
@@ -77,12 +116,15 @@ collection; the three-level recall table; the small-model and one-attempt rows.
 is not new and say so in Section 5. Our claim is narrower and, we think, still useful: one declarative artifact
 that fixes *where* each type is read from (document or chunk contexts), *which* entities can be endpoints of a
 relation and at which level, how observations are reconciled, and what graph type results, executed by an engine
-whose two stages are derived from it. That the coupling matters beyond the schema's text is what the OntoGPT
-comparison shows: same descriptions, instructions, examples and value sets, 0.10 lower QA with four attempts,
-+0.06 [+0.00, +0.11] with one. We will tone down the abstract's framing to "a declarative artifact that couples
-schema and extraction", and say that the contribution is the language, its engine and the evaluation.
+whose two stages are derived from it. That executing the schema matters beyond its text is what General response
+1 now shows directly: with the full text of the schema given to Neo4j GraphRAG, it reaches OntoGPT's QA level and
+stays 0.12 below Wukong [+0.08, +0.16], and the ablation (General response 3) attributes +0.07 to executed
+bindings and +0.09 to reconciliation on top of the text. We will tone down the abstract's framing to "a
+declarative artifact that couples schema and extraction", and say that the contribution is the language, its
+engine and the evaluation. (We also found that OntoGPT received less of the text than Table 8 states; see the
+corrections above.)
 
-**W2 (one model, one LLM-drafted schema).** See General response 1 for the smaller model. For the schema without
+**W2 (one model, one LLM-drafted schema).** See General response 2 for the smaller model. For the schema without
 human correction (also P7tZ Q3): we diffed the LLM draft against the submitted schema field by field. Descriptions,
 instructions, regular expressions, required fields, identity policies, contexts and domain text are identical.
 The human revision changed two things: the examples of 9 fields, which we replaced because the draft had quoted
@@ -92,7 +134,7 @@ only, 90% with the field). Under the coverage protocol of Appendix B the draft a
 cells and 139 of 185 relations against 893–901 and 139–142 for the submitted schema. **[PENDING: confirm with the
 schema's author that `workspace/` is the untouched draft.]**
 
-**W3 (generous comparison for schema-free graphs).** Agreed; see General response 2. Under the "form a query
+**W3 (generous comparison for schema-free graphs).** Agreed; see General response 4. Under the "form a query
 could retrieve" criterion the schema-free graphs hold about half of the gold values, and none in a typed field.
 
 **W4 and Q2 (questions the schema author did not anticipate).** The schema was written for the gold tables'
@@ -102,19 +144,19 @@ the gold tables, the question list or the schema, with answers checked against t
 unchanged protocol on the existing graphs and report, per question, whether it is expressible in the submitted
 schema. **[PENDING: results.]**
 
-**Q1.** Both: smaller model done (General response 1); uncorrected schema answered by the diff above.
+**Q1.** Both: smaller model done (General response 2); uncorrected schema answered by the diff above.
 
-**Q3.** General response 2.
+**Q3.** General response 4.
 
-**Q4 (which features explain the advantage over OntoGPT).** OntoGPT already has the field-level guidance, so
-guidance (s1→s2 in Table 6, exact attributes 467→861) is not the difference. What OntoGPT lacks is the context
-binding and endpoint binding: it extracts one chunk at a time with no notion of the document's subject, so the
-player of an article is re-extracted from every chunk and relations are proposed among chunk mentions only;
-Wukong extracts the subject once at document level and offers it as a candidate endpoint in every chunk. This is
-visible in the single-valued relations (current team F1 84 vs. 81) and in splits (8 vs. **[PENDING: OntoGPT
-split count, Table 3]**), and in Wukong s0, which has contexts and endpoint binding but no guidance and no
-validation and already finds 133 of 148 relations. Reconciliation policies (s3→s4) only remove duplicate edges
-(5,149→3,212) and move nothing else; we will say so explicitly.
+**Q4 (which features explain the advantage over OntoGPT).** Two measurements now answer this. Within Wukong
+(General response 3), the guidance text is the largest single factor for QA (+0.21), executed bindings add +0.07
+(Select +0.24: the article's subject is extracted once at document level and is a candidate endpoint in every
+chunk), reconciliation adds +0.09 (Join +0.21, by removing duplicate edges), and validation adds nothing for the
+agent (−0.03) while keeping conformance. Across tools (General response 1), giving Neo4j GraphRAG the same text
+recovers about 60% of the QA gap and leaves +0.12; OntoGPT, which we found receives only field descriptions and
+enumerations, sits at that same level. So: text explains most of the gap to the submitted OntoGPT, and the
+execution model (bindings and endpoint candidates, then reconciliation) explains the rest. We will replace the
+Table 8 discussion with this breakdown.
 
 **Q5 (numeric fields).** Not in this release: every field value is a string, and the checks are regular
 expressions and closed value sets, so a format or a unit can be enforced ("digits only", "YYYY/M/D") but not a
@@ -125,36 +167,36 @@ checks are the natural next step and we will list them in Limitations.
 
 ## Reviewer a5f6
 
-**W1 (confounded NBA baselines; ontology-only Text2KGBench).** We are running Neo4j GraphRAG and LlamaIndex with
-the schema's domain description, field instructions, examples, allowed values and formats appended to their
-property descriptions and prompts, pipelines unchanged **[PENDING: results]**; the reviewer is right that this is
-the fair control. What the guidance cannot give them is the document's subject (they record only the chunk of a
-mention) and type-scoped identity, and those are what breaks their QA (0.13 and 0.10). Wukong s0 in Tables 3 and
-5: **[PENDING: s0 export]**; what we have from Table 6: s0 finds 205 of 216 entities with 62 splits, 449 exact
-values of 955 and 133 of 148 relations. The ontology-only error breakdown is General response 4.
+**W1 (confounded NBA baselines; ontology-only Text2KGBench).** The controlled run the reviewer asks for is
+General response 1: with the schema's text in their descriptions and prompts, Neo4j GraphRAG reaches 97 / 95 / 93
+(entities / relations / attributes F1) and QA 0.32, LlamaIndex 99 / 97 / 46 and 0.21, against Wukong's 98 / 92 /
+94 and 0.44; the remaining paired gap is +0.12 [+0.08, +0.16] and +0.23 [+0.18, +0.28]. Wukong s0 (structure only)
+in Table 3 terms: entities F1 85, relations F1 10 (precision 5, because every repeated edge counts against the
+one-to-one alignment, recall 89), attributes F1 86, single-valued relations 53, value conformance 73, exact
+attribute recall 47, 62 split entities, 8,919 edges; QA 0.10 (one build; two more are being scored). The
+ontology-only error breakdown is General response 6.
 
-**W2 (reconciliation under-validated; defaults in s0–s3).** Defaults (Q3): in s0–s3 entities are identified by
-their primary key (the only entity policy the engine implements) and relations use `none`, i.e. every
-observation is an edge; s4 adds only the relation policies (`PlaysFor` by endpoints plus `tenure`, `LocatedIn` and
-`Owns` by endpoints). That is why s3→s4 moves the edge count (5,149→3,212) and nothing else: entity merging is
-the same by construction. The merge strategy is the engine default `keep` everywhere. Cross-document aliases are
-indeed not merged: identity is the normalized key, which the schema's instructions make stable ("full team name,
-never the nickname"); the residue is the 8 split entities of 216. s3 vs. s4 on QA: **[PENDING: s3 export]**; we
-expect a small effect, since the duplicate edges of s3 are visible to the agent but do not change set answers.
+**W2 (reconciliation under-validated; defaults in s0–s3).** General response 3 answers both parts: defaults
+(primary-key identity for entities, `none` for relations, merge `keep`), the s3 → s4 QA effect (+0.09 [+0.05,
++0.12], Join +0.21), the same-query replay that places the effect in the graph (+0.078), and the audit showing that
+the edge drop is repeated observations, that split entities are the same name variants under the same identity,
+and that the wrong-value counts are build variation. Cross-document aliases are indeed not merged: identity is the
+normalized key, which the schema's instructions make stable ("full team name, never the nickname"); the residue is
+the 8 split entities of 216 (legal vs. common names, hyphens).
 
 **W3 (KARMA, iText2KG; single LLM; narrow QA).** KARMA and iText2KG were not omitted for a recorded reason. On
 inspection, neither accepts a target schema: iText2KG extracts entities and relations and merges them by
 embedding similarity (cosine 0.7), and KARMA is a multi-agent pipeline with fixed types for biomedical literature.
 They would enter as schema-free comparators next to KGGen, not as schema-guided ones. **[DECISION: run them on
-NBA for the camera-ready, or state the above.]** Single LLM: General response 1 and the pending open-weight run.
-QA setup: General response 3 for the one-attempt score; the one-article-per-entity structure is also what the
+NBA for the camera-ready, or state the above.]** Single LLM: General response 2 and the pending open-weight run.
+QA setup: General response 5 for the one-attempt score; the one-article-per-entity structure is also what the
 gold tables encode for every system, and the pending held-out questions (dqEG Q2) address the narrowness in part.
 
 **W4 (locality; "Ontology").** The locality constraint is as the reviewer describes and we will state it: the
 candidates for a chunk are the entities observed in that chunk plus the document-level entities of its document,
 so a relation between two chunk-level entities that never co-occur is not extracted. On NBA every article's
 subject is a document-level entity and therefore a candidate in all of its chunks. The required-field effect is
-General response 5: the only required field is the key, and its rejections are a few per ten thousand
+General response 7: the only required field is the key, and its rejections are a few per ten thousand
 observations. "Ontology": agreed; XSchema is a typed property-graph schema with no hierarchies or axioms, and we
 will use "schema" throughout and keep "ontology" for the Text2KGBench ontologies.
 
@@ -166,8 +208,8 @@ syntax of Section 2.1 and will be rewritten in the concrete syntax of Appendix F
 `primary_key` policy, which is the only one implemented for entities, and the transpilation emits the key
 constraint only then.
 
-**Q1.** Pending runs (W1). **Q2.** General response 4; open-weight pending. **Q3.** W2 above. **Q4.** General
-responses 3 and 5; W3 above.
+**Q1.** General responses 1 and 3. **Q2.** General response 6; open-weight pending. **Q3.** General response 3.
+**Q4.** General responses 5 and 7; W3 above.
 
 ---
 
