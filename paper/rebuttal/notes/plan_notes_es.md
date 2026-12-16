@@ -403,6 +403,22 @@ Es decir, ninguno de los dos puede recibir el XSchema de NBA ni una ontología d
 categoría guiada por esquema del paper. Si se quisiera, iText2KG podría correr como sistema libre de esquema
 más, con el mismo modelo.
 
+
+**Hecho el 16 de diciembre.** KARMA: inspeccionado el código publicado (`paper/rebuttal/e10_academic_baselines/KARMA_inspection.md`,
+con archivo y línea). No se puede correr sobre NBA tal cual: los cinco prompts son para literatura biomédica, con
+siete categorías de entidad (fármaco, enfermedad, gen, proteína, química, ruta, anatomía) y ocho relaciones (trata,
+inhibe, activa, causa...) fijas sin parámetro para cambiarlas; la ingesta borra los saltos de línea y el resumidor
+reduce cada documento a 100 palabras antes de extraer; manda temperatura fija, que el modelo del paper rechaza, y
+cuando una llamada falla cae en silencio a reglas (cualquier sigla pasa a ser "Gene"); la salida no tiene tipos,
+atributos, evidencia ni documento de origen. Reescribir los prompts y la segmentación sería otro sistema. Se reporta
+como no ejecutable con esas razones. iText2KG: sí corre (versión 1.1.0, mismo algoritmo que las de 2024, importado sin
+cambios; constructor `scripts/e10/itext2kg_build.py`): secciones de ~800 tokens por párrafos sin solape, incremental
+documento a documento, umbrales 0.7/0.7 por defecto, luna a esfuerzo bajo con salida estructurada por json_schema
+(la API rechaza function calling con esfuerzo de razonamiento para este modelo), embeddings text-embedding-3-small;
+procedencia reconstruida por diferencia del grafo porque la herramienta no guarda ninguna. Piloto de 3 artículos: 17
+llamadas, 23k/11k tokens, 95 entidades, 135 relaciones, 1 min por documento sin fallas. Construcción completa en
+curso (secuencial, ~3.5 h); se puntúa con las columnas sin esquema de la tabla 3, la cobertura del apéndice B y el
+recall de tres niveles de E7 (`scripts/e10/score_untyped_run.py`).
 ## 9. Los números borrados en la reseña de a5f6
 
 El texto pegado perdió las cifras. Son las del paper: Wukong solo ontología F1 corregido 0.27, prompting sin

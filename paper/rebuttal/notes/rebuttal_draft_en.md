@@ -184,11 +184,15 @@ and that the wrong-value counts are build variation. Cross-document aliases are 
 normalized key, which the schema's instructions make stable ("full team name, never the nickname"); the residue is
 the 8 split entities of 216 (legal vs. common names, hyphens).
 
-**W3 (KARMA, iText2KG; single LLM; narrow QA).** KARMA and iText2KG were not omitted for a recorded reason. On
-inspection, neither accepts a target schema: iText2KG extracts entities and relations and merges them by
-embedding similarity (cosine 0.7), and KARMA is a multi-agent pipeline with fixed types for biomedical literature.
-They would enter as schema-free comparators next to KGGen, not as schema-guided ones. **[DECISION: run them on
-NBA for the camera-ready, or state the above.]** Single LLM: General response 2 and the pending open-weight run.
+**W3 (KARMA, iText2KG; single LLM; narrow QA).** Neither tool takes a target schema, so both are schema-free
+comparators next to KGGen. We inspected KARMA's released code: every prompt is written for biomedical literature,
+with seven fixed entity categories (drug, disease, gene, protein, chemical, pathway, anatomy) and eight fixed
+relation types (treats, inhibits, causes, ...) and no parameter to change them; ingestion removes paragraph breaks
+and the summarizer reduces each document to at most 100 words before extraction; the output has no types,
+attributes, evidence or source documents. Running it on NBA would mean rewriting its prompts and segmentation,
+i.e. a different system, so we report it as not runnable on this corpus. iText2KG we ran as released (version
+1.1.0, same algorithm as the 2024 releases; ~800-token sections, incremental build, thresholds 0.7, the paper's
+model): **[FILL IN: iText2KG row of Table 3 (schema-free columns), coverage and three-level recall.]** Single LLM: General response 2 and the pending open-weight run.
 QA setup: General response 5 for the one-attempt score; the one-article-per-entity structure is also what the
 gold tables encode for every system, and the pending held-out questions (dqEG Q2) address the narrowness in part.
 
