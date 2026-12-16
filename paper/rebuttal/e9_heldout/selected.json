@@ -1,0 +1,511 @@
+{
+ "questions": [
+  {
+   "id": "h01",
+   "type": "Select",
+   "question": "What are the home arena and conference of every NBA team? For each team, give its full name, home arena and conference.",
+   "columns": [
+    "team name",
+    "home arena",
+    "conference"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "home_city",
+     "conference",
+     "division",
+     "founded_year",
+     "home_arena",
+     "NBA_championships"
+    ]
+   },
+   "source": "q01",
+   "note": "trimmed to attributes every team article states"
+  },
+  {
+   "id": "h02",
+   "type": "Select",
+   "question": "In which state or province is every city that hosts an NBA team, and which team plays there? For each city, give the city, the state or province and the NBA team.",
+   "columns": [
+    "city",
+    "state or province",
+    "NBA team"
+   ],
+   "needed_facts": {
+    "city": [
+     "name",
+     "state_or_province",
+     "population_2020",
+     "metropolitan_area",
+     "NBA_team"
+    ]
+   },
+   "source": "q02",
+   "note": "trimmed"
+  },
+  {
+   "id": "h03",
+   "type": "Select",
+   "question": "What is the principal business of every NBA team owner? For each owner, give the owner's full name, the NBA team and the principal business as described in the article.",
+   "columns": [
+    "owner name",
+    "NBA team",
+    "principal business"
+   ],
+   "needed_facts": {
+    "owner": [
+     "name",
+     "NBA_team",
+     "occupation",
+     "business_background",
+     "birthplace",
+     "net_worth"
+    ]
+   },
+   "source": "q03",
+   "note": "trimmed; drop net worth and birthplace"
+  },
+  {
+   "id": "h04",
+   "type": "Filter",
+   "question": "Which players were selected in the first round of the NBA draft? For each, give the player's full name, draft year, draft position, and selecting team.",
+   "columns": [
+    "player_name",
+    "draft_year",
+    "draft_position",
+    "drafting_team"
+   ],
+   "needed_facts": {
+    "player": [
+     "name",
+     "NBA_draft_year",
+     "draft_round",
+     "draft_position",
+     "drafting_team"
+    ]
+   },
+   "source": "q07"
+  },
+  {
+   "id": "h05",
+   "type": "Filter",
+   "question": "Which NBA teams have won at least three championships? For each, give the team name, championship total, and championship years.",
+   "columns": [
+    "team_name",
+    "championships",
+    "championship_years"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "NBA_championships",
+     "championship_years"
+    ]
+   },
+   "source": "q08"
+  },
+  {
+   "id": "h06",
+   "type": "Filter",
+   "question": "Which host cities had a population of at least 500,000 in the census year stated in the article? For each, give the city, census year, and population.",
+   "columns": [
+    "city",
+    "census_year",
+    "population"
+   ],
+   "needed_facts": {
+    "city": [
+     "name",
+     "census_year",
+     "population"
+    ]
+   },
+   "source": "q09"
+  },
+  {
+   "id": "h07",
+   "type": "Filter",
+   "question": "Which owners are described as billionaires or as having a net worth of at least one billion U.S. dollars? For each, give the owner's full name, NBA team, and stated net worth.",
+   "columns": [
+    "owner_name",
+    "NBA_team",
+    "net_worth"
+   ],
+   "needed_facts": {
+    "owner": [
+     "name",
+     "NBA_team",
+     "net_worth",
+     "billionaire_status"
+    ]
+   },
+   "source": "q10"
+  },
+  {
+   "id": "h08",
+   "type": "Filter",
+   "question": "Which players played for at least three NBA teams? For each, give the player's full name, number of NBA teams, and the teams named in the article.",
+   "columns": [
+    "player_name",
+    "NBA_team_count",
+    "NBA_teams"
+   ],
+   "needed_facts": {
+    "player": [
+     "name",
+     "NBA_teams",
+     "NBA_team_count"
+    ]
+   },
+   "source": "q11"
+  },
+  {
+   "id": "h09",
+   "type": "Filter",
+   "question": "Which NBA teams have won a championship in the 2020s? For each, give the team name and the championship year or years.",
+   "columns": [
+    "team_name",
+    "championship_years"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "championship_years"
+    ]
+   },
+   "source": "q12"
+  },
+  {
+   "id": "h10",
+   "type": "Agg",
+   "question": "How many NBA teams are in each conference? For each conference, give the conference name and team count.",
+   "columns": [
+    "conference",
+    "team_count"
+   ],
+   "needed_facts": {
+    "team": [
+     "conference"
+    ]
+   },
+   "source": "q13"
+  },
+  {
+   "id": "h11",
+   "type": "Agg",
+   "question": "Which host city has the largest population in the census figures stated in the articles? Give the city, census year, and population.",
+   "columns": [
+    "city",
+    "census_year",
+    "population"
+   ],
+   "needed_facts": {
+    "city": [
+     "name",
+     "census_year",
+     "population"
+    ]
+   },
+   "source": "q14"
+  },
+  {
+   "id": "h12",
+   "type": "Agg",
+   "question": "What is the average founding year of NBA teams in each conference? For each conference, give the conference name and average founding year.",
+   "columns": [
+    "conference",
+    "average_founding_year"
+   ],
+   "needed_facts": {
+    "team": [
+     "conference",
+     "founded_year"
+    ]
+   },
+   "source": "q15"
+  },
+  {
+   "id": "h13",
+   "type": "Agg",
+   "question": "How many NBA championships were won by teams in each conference, based on the championship totals stated in the team articles? For each conference, give the conference name and summed championships.",
+   "columns": [
+    "conference",
+    "summed_championships"
+   ],
+   "needed_facts": {
+    "team": [
+     "conference",
+     "NBA_championships"
+    ]
+   },
+   "source": "q16"
+  },
+  {
+   "id": "h14",
+   "type": "Agg",
+   "question": "Which player has the highest stated career NBA scoring total? Give the player's full name and career points.",
+   "columns": [
+    "player_name",
+    "career_NBA_points"
+   ],
+   "needed_facts": {
+    "player": [
+     "name",
+     "career_NBA_points"
+    ]
+   },
+   "source": "q17"
+  },
+  {
+   "id": "h15",
+   "type": "Agg",
+   "question": "How many owners are described as owning a WNBA team in addition to an NBA team? Give the count and the owners identified.",
+   "columns": [
+    "owner_count",
+    "owners"
+   ],
+   "needed_facts": {
+    "owner": [
+     "name",
+     "NBA_team",
+     "WNBA_team"
+    ]
+   },
+   "source": "q18"
+  },
+  {
+   "id": "h16",
+   "type": "Join",
+   "question": "Which NBA teams play in each host city? For each team-city pair, give the team name, city, state or province, and home arena.",
+   "columns": [
+    "team_name",
+    "city",
+    "state_or_province",
+    "home_arena"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "home_city",
+     "home_arena"
+    ],
+    "city": [
+     "name",
+     "state_or_province",
+     "NBA_team"
+    ]
+   },
+   "source": "q19"
+  },
+  {
+   "id": "h17",
+   "type": "Join",
+   "question": "Which owners are associated with which NBA teams? For each team-owner pair, give the team name, owner name, ownership start year if stated, and the owner's principal business.",
+   "columns": [
+    "team_name",
+    "owner_name",
+    "ownership_start_year",
+    "principal_business"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "owner"
+    ],
+    "owner": [
+     "name",
+     "NBA_team",
+     "ownership_start_year",
+     "principal_business"
+    ]
+   },
+   "source": "q20"
+  },
+  {
+   "id": "h18",
+   "type": "Join",
+   "question": "Which players played for the Milwaukee Bucks? For each player named in the player articles, give the player's full name, Bucks tenure, and position.",
+   "columns": [
+    "player_name",
+    "Bucks_tenure",
+    "position"
+   ],
+   "needed_facts": {
+    "player": [
+     "name",
+     "team_history",
+     "Milwaukee_Bucks_tenure",
+     "position"
+    ]
+   },
+   "source": "q21"
+  },
+  {
+   "id": "h19",
+   "type": "Join",
+   "question": "Which NBA teams are associated with owners who also own professional sports teams outside the NBA? For each team-owner pair, give the NBA team, owner, and other professional team or teams.",
+   "columns": [
+    "NBA_team",
+    "owner_name",
+    "other_professional_teams"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "owner"
+    ],
+    "owner": [
+     "name",
+     "NBA_team",
+     "other_professional_teams"
+    ]
+   },
+   "source": "q23"
+  },
+  {
+   "id": "h20",
+   "type": "Join",
+   "question": "Which host cities are home to teams that have won the NBA championship? For each city-team pair, give the city, state or province, team name, and championship years.",
+   "columns": [
+    "city",
+    "state_or_province",
+    "team_name",
+    "championship_years"
+   ],
+   "needed_facts": {
+    "city": [
+     "name",
+     "state_or_province",
+     "NBA_team"
+    ],
+    "team": [
+     "name",
+     "NBA_championships",
+     "championship_years"
+    ]
+   },
+   "source": "q24"
+  },
+  {
+   "id": "h21",
+   "type": "Mixed",
+   "question": "Which teams with at least two NBA championships are located in cities with populations above 500,000 in the census figures stated in the articles? For each, give the team, city, championship total, and city population.",
+   "columns": [
+    "team_name",
+    "city",
+    "championships",
+    "city_population"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "home_city",
+     "NBA_championships"
+    ],
+    "city": [
+     "name",
+     "NBA_team",
+     "population",
+     "census_year"
+    ]
+   },
+   "source": "q25"
+  },
+  {
+   "id": "h22",
+   "type": "Mixed",
+   "question": "Which players selected in the first round later played for the Golden State Warriors? For each, give the player's full name, draft year, draft position, and Warriors tenure.",
+   "columns": [
+    "player_name",
+    "draft_year",
+    "draft_position",
+    "Warriors_tenure"
+   ],
+   "needed_facts": {
+    "player": [
+     "name",
+     "draft_round",
+     "draft_year",
+     "draft_position",
+     "team_history",
+     "Golden_State_Warriors_tenure"
+    ],
+    "team": [
+     "name"
+    ]
+   },
+   "source": "q26"
+  },
+  {
+   "id": "h23",
+   "type": "Mixed",
+   "question": "Which NBA teams have won a championship since 2015 and are owned by owners described as billionaires? For each, give the team name, championship years since 2015, owner name, and stated net worth.",
+   "columns": [
+    "team_name",
+    "recent_championship_years",
+    "owner_name",
+    "net_worth"
+   ],
+   "needed_facts": {
+    "team": [
+     "name",
+     "championship_years",
+     "owner"
+    ],
+    "owner": [
+     "name",
+     "NBA_team",
+     "net_worth",
+     "billionaire_status"
+    ]
+   },
+   "source": "q27"
+  },
+  {
+   "id": "h24",
+   "type": "Mixed",
+   "question": "Among cities with populations above one million in the census figures stated in the articles, which host the NBA teams with the most championships? For each, give the city, population, team name, and championship total.",
+   "columns": [
+    "city",
+    "population",
+    "team_name",
+    "championships"
+   ],
+   "needed_facts": {
+    "city": [
+     "name",
+     "population",
+     "census_year",
+     "NBA_team"
+    ],
+    "team": [
+     "name",
+     "NBA_championships"
+    ]
+   },
+   "source": "q28"
+  },
+  {
+   "id": "h25",
+   "type": "Mixed",
+   "question": "Which owners acquired their NBA teams before 2000 and are described as real estate developers or investment executives? For each, give the owner's full name, NBA team, acquisition year, and business description.",
+   "columns": [
+    "owner_name",
+    "NBA_team",
+    "acquisition_year",
+    "business_description"
+   ],
+   "needed_facts": {
+    "owner": [
+     "name",
+     "NBA_team",
+     "acquisition_year",
+     "occupation",
+     "business_background"
+    ]
+   },
+   "source": "q30"
+  }
+ ]
+}
