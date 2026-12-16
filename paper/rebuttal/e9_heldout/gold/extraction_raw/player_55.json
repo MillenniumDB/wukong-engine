@@ -1,0 +1,71 @@
+{
+ "type": "player",
+ "id": 55,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Utah Jazz",
+    "Milwaukee Bucks",
+    "Denver Nuggets",
+    "Vancouver Grizzlies",
+    "Seattle SuperSonics",
+    "Washington Wizards",
+    "New Jersey Nets",
+    "Toronto Raptors",
+    "New Orleans/Oklahoma City Hornets",
+    "Los Angeles Clippers"
+   ],
+   "quote": "Williams was undrafted after a college career at Xavier University, and played for the NBA's Utah Jazz, Milwaukee Bucks, Denver Nuggets, Vancouver Grizzlies, Seattle SuperSonics, Washington Wizards, New Jersey Nets, Toronto Raptors, New Orleans/Oklahoma City Hornets and Los Angeles Clippers.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 10,
+   "quote": "Williams was undrafted after a college career at Xavier University, and played for the NBA's Utah Jazz, Milwaukee Bucks, Denver Nuggets, Vancouver Grizzlies, Seattle SuperSonics, Washington Wizards, New Jersey Nets, Toronto Raptors, New Orleans/Oklahoma City Hornets and Los Angeles Clippers.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward and center",
+   "quote": "He played at the power forward and center positions.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1012,
+  "output": 382
+ }
+}

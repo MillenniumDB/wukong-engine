@@ -1,0 +1,68 @@
+{
+ "type": "player",
+ "id": 13,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Golden State Warriors",
+    "New Jersey Nets",
+    "Dallas Mavericks",
+    "Boston Celtics",
+    "Phoenix Suns",
+    "Memphis Grizzlies",
+    "Houston Rockets"
+   ],
+   "quote": "Golden State Warriors (2007–2011)\n\n...\n\nNew Jersey Nets (2011)\n\n...\n\nDallas Mavericks (2011–2014)\n\n...\n\nBoston Celtics (2014–2015)\n\n...\n\nPhoenix Suns (2015)\n\n...\n\nMemphis Grizzlies (2015–2018)\n\n...\n\nHouston Rockets (2018)",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 7,
+   "quote": "Golden State Warriors (2007–2011)\n\n...\n\nNew Jersey Nets (2011)\n\n...\n\nDallas Mavericks (2011–2014)\n\n...\n\nBoston Celtics (2014–2015)\n\n...\n\nPhoenix Suns (2015)\n\n...\n\nMemphis Grizzlies (2015–2018)\n\n...\n\nHouston Rockets (2018)",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2007,
+   "quote": "In the 2007 NBA draft, Wright was chosen eighth overall by the Charlotte Bobcats, and in a draft-night trade was dealt to the Golden State Warriors for guard Jason Richardson.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 8,
+   "quote": "In the 2007 NBA draft, Wright was chosen eighth overall by the Charlotte Bobcats, and in a draft-night trade was dealt to the Golden State Warriors for guard Jason Richardson.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Charlotte Bobcats",
+   "quote": "In the 2007 NBA draft, Wright was chosen eighth overall by the Charlotte Bobcats, and in a draft-night trade was dealt to the Golden State Warriors for guard Jason Richardson.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "Considered a five-star recruit by Rivals.com, Wright was listed as the No. 1 power forward and the No. 3 player in the nation in 2006.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2007–2011",
+   "quote": "Golden State Warriors (2007–2011)",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 2494,
+  "output": 619
+ }
+}

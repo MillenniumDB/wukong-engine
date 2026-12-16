@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 117,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Atlanta Hawks",
+    "Boston Celtics",
+    "Philadelphia 76ers",
+    "Oklahoma City Thunder"
+   ],
+   "quote": "Horford played nine seasons before signing with the Celtics as a free agent in the 2016 off-season. After three seasons in Boston, Horford signed with the Philadelphia 76ers in the 2019 offseason and played a season with them before being traded in the 2020 offseason to the Oklahoma City Thunder.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "Horford played nine seasons before signing with the Celtics as a free agent in the 2016 off-season. After three seasons in Boston, Horford signed with the Philadelphia 76ers in the 2019 offseason and played a season with them before being traded in the 2020 offseason to the Oklahoma City Thunder. Prior to the 2021 season, Horford was traded back to the Celtics.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2007,
+   "quote": "He was drafted with the third overall pick in the 2007 NBA draft by the Atlanta Hawks, with whom he played nine seasons before signing with the Celtics as a free agent in the 2016 off-season.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 3,
+   "quote": "On June 28, 2007, Horford was selected by the Atlanta Hawks with the third overall pick in the 2007 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Atlanta Hawks",
+   "quote": "On June 28, 2007, Horford was selected by the Atlanta Hawks with the third overall pick in the 2007 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 9972,
+  "output": 498
+ }
+}

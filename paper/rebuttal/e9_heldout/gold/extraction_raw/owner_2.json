@@ -1,0 +1,53 @@
+{
+ "type": "owner",
+ "id": 2,
+ "facts": {
+  "nba_team": {
+   "value": "Cleveland Cavaliers",
+   "quote": "owner of the National Basketball Association's Cleveland Cavaliers",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "mortgage lending",
+   "quote": "He is the co-founder and majority owner of Rocket Mortgage",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 18.3,
+   "quote": "As of January 2023, Forbes estimated his net worth at US$18.3 billion.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "Daniel Gilbert (born January 17, 1962) is an American billionaire, businessman, and philanthropist.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [
+    "Cleveland Monsters",
+    "Cleveland Charge"
+   ],
+   "quote": "Gilbert owns several sports franchises, including the American Hockey League's Cleveland Monsters, and the NBA G League's Cleveland Charge.",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 2005,
+   "quote": "In 2005, Dan Gilbert bought the Cleveland Cavaliers for $375 million, which was then a record price for an NBA team.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "In 2013, Rock Ventures, the umbrella entity for Gilbert's investments and real estate holdings, announced it had formed Athens Acquisition LLC",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 2489,
+  "output": 265
+ }
+}

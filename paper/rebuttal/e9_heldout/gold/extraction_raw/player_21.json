@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 21,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks",
+    "New Jersey Nets"
+   ],
+   "quote": "Jackson played 12 seasons in the National Basketball Association (NBA), winning championships with the New York Knicks in 1970 and 1973.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "After crossing the Hudson in 1978 to play two seasons for the New Jersey Nets, Jackson retired as a player after the 1979–80 NBA season.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "In 1967, Jackson was drafted in the second round by the New York Knicks.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1967,
+   "quote": "In 1967, Jackson was drafted in the second round by the New York Knicks.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "In 1967, Jackson was drafted in the second round by the New York Knicks.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "A power forward, Jackson played 12 seasons in the National Basketball Association (NBA), winning championships with the New York Knicks in 1970 and 1973.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 6127,
+  "output": 371
+ }
+}

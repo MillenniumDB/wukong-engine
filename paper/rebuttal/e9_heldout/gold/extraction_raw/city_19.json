@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 19,
+ "facts": {
+  "state_or_province": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "population": {
+   "value": 689545,
+   "quote": "As of the 2020 census, the city had a population of 689,545.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "As of the 2020 census, the city had a population of 689,545.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Washington Wizards"
+   ],
+   "quote": "The Washington Capitals, an NHL team, and the Washington Wizards, an NBA team, both play at Capital One Arena.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 19123,
+  "output": 169
+ }
+}

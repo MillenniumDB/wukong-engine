@@ -1,0 +1,70 @@
+{
+ "type": "player",
+ "id": 70,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Washington Bullets",
+    "Atlanta Hawks",
+    "Milwaukee Bucks",
+    "Chicago Bulls",
+    "Minnesota Timberwolves",
+    "Utah Jazz",
+    "Seattle SuperSonics",
+    "Los Angeles Lakers",
+    "Toronto Raptors"
+   ],
+   "quote": "He spent 13 seasons (1990–2003) in the NBA as a member of the Washington Bullets, Atlanta Hawks, Milwaukee Bucks, Chicago Bulls, Minnesota Timberwolves, Utah Jazz, Seattle SuperSonics, Los Angeles Lakers, and Toronto Raptors.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 9,
+   "quote": "He spent 13 seasons (1990–2003) in the NBA as a member of the Washington Bullets, Atlanta Hawks, Milwaukee Bucks, Chicago Bulls, Minnesota Timberwolves, Utah Jazz, Seattle SuperSonics, Los Angeles Lakers, and Toronto Raptors.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "A 6'11\" center–power forward, Foster was selected by the Washington Bullets in the second round (35th overall pick) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1990,
+   "quote": "A 6'11\" center–power forward, Foster was selected by the Washington Bullets in the second round (35th overall pick) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 35,
+   "quote": "A 6'11\" center–power forward, Foster was selected by the Washington Bullets in the second round (35th overall pick) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Washington Bullets",
+   "quote": "A 6'11\" center–power forward, Foster was selected by the Washington Bullets in the second round (35th overall pick) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center–power forward",
+   "quote": "A 6'11\" center–power forward, Foster was selected by the Washington Bullets in the second round (35th overall pick) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1163,
+  "output": 534
+ }
+}

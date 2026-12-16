@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 15,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers",
+    "Utah Jazz",
+    "Washington Wizards"
+   ],
+   "quote": "Felix was selected with the 33rd overall pick in the 2013 NBA draft by the Cleveland Cavaliers.\nOn July 22, 2014, Felix was traded, along with a 2015 second-round draft pick and cash considerations, to the Utah Jazz in exchange for John Lucas III, Malcolm Thomas and Erik Murphy.\nAfter spending preseason with the Washington Wizards, Felix signed with Melbourne United on December 22, 2017, as an injury replacement for Casey Prather.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "Felix was selected with the 33rd overall pick in the 2013 NBA draft by the Cleveland Cavaliers.\nOn July 22, 2014, Felix was traded, along with a 2015 second-round draft pick and cash considerations, to the Utah Jazz in exchange for John Lucas III, Malcolm Thomas and Erik Murphy.\nAfter spending preseason with the Washington Wizards, Felix signed with Melbourne United on December 22, 2017, as an injury replacement for Casey Prather.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2013,
+   "quote": "Felix was selected with the 33rd overall pick in the 2013 NBA draft by the Cleveland Cavaliers.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 33,
+   "quote": "Felix was selected with the 33rd overall pick in the 2013 NBA draft by the Cleveland Cavaliers.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Cleveland Cavaliers",
+   "quote": "Felix was selected with the 33rd overall pick in the 2013 NBA draft by the Cleveland Cavaliers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "shooting guard",
+   "quote": "In his third and final year at Arizona State, Felix led the team, as a shooting guard, in rebounds per game with 8.1 and was second on the team in scoring with 14.6 points.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1397,
+  "output": 880
+ }
+}

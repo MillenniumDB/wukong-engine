@@ -1,0 +1,68 @@
+{
+ "type": "team",
+ "id": 2,
+ "facts": {
+  "home_arena": {
+   "value": "TD Garden",
+   "quote": "Founded in 1946 as one of the league's original eight teams, the Celtics play their home games at TD Garden, a shared arena with the NHL's Boston Bruins.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Celtics compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Boston",
+   "quote": "The Boston Celtics (/ˈsɛltɪks/ SEL-tiks[a]) are an American professional basketball team based in Boston.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1946,
+   "quote": "Founded in 1946 as one of the league's original eight teams, the Celtics play their home games at TD Garden, a shared arena with the NHL's Boston Bruins.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 18,
+   "quote": "The Celtics are commonly regarded as the most successful team in NBA history and hold the records for most NBA championships won, with 18, and most recorded wins of any NBA franchise.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1957",
+    "1959",
+    "1960",
+    "1961",
+    "1962",
+    "1963",
+    "1964",
+    "1965",
+    "1966",
+    "1968",
+    "1969",
+    "1974",
+    "1976",
+    "1981",
+    "1984",
+    "1986",
+    "2008",
+    "2024"
+   ],
+   "quote": "The Celtics won their first NBA championship in 1957. Russell, along with a talented supporting cast of future Hall of Famers including Heinsohn, Don Nelson, K. C. Jones, John Havlicek, Sam Jones, Satch Sanders, and Bill Sharman, would usher the Celtics into the greatest period in franchise history, winning eight consecutive NBA championships from 1959 to 1966. After Russell became the team's player-coach, as well as the first African-American head coach in any US sport, they won back-to-back titles in 1968 and 1969. In the mid-1970s, the Celtics became contenders once again, winning championships in 1974 and 1976 under the leadership of head coach Tom Heinsohn with Dave Cowens, Havlicek, and Jo Jo White. Anchored by the \"Big Three\" of Larry Bird, Kevin McHale, and Robert Parish, the team experienced a renewed rivalry with the \"Showtime\" Lakers and won championships in 1981, 1984, and 1986, the latter two with head coach K. C. Jones against the Lakers. Under the leadership of head coach Doc Rivers, the team defeated the Lakers to win their 17th championship in 2008, while also losing to the Lakers in the 2010 Finals. The Celtics ... defeated the Dallas Mavericks in 2024 to secure their 18th championship.",
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "H. Irving Grousbeck",
+    "Wycliffe Grousbeck",
+    "Steve Pagliuca"
+   ],
+   "quote": "In 2003, the Celtics were sold by owner Paul Gaston to Boston Basketball Partners L.L.C., led by H. Irving Grousbeck, Wycliffe Grousbeck and Steve Pagliuca.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16249,
+  "output": 942
+ }
+}

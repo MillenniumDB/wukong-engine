@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 92,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia 76ers",
+    "Milwaukee Bucks",
+    "Chicago Bulls",
+    "Charlotte Hornets",
+    "Houston Rockets",
+    "Orlando Magic"
+   ],
+   "quote": "He was named NBA Rookie of the Year in 2014, and he has also played for the Milwaukee Bucks, Chicago Bulls, Charlotte Hornets, Houston Rockets, and Orlando Magic.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "He was drafted in the first round with the 11th overall pick in the 2013 NBA draft by the Philadelphia 76ers, after playing college basketball for the Syracuse Orange. He was named NBA Rookie of the Year in 2014, and he has also played for the Milwaukee Bucks, Chicago Bulls, Charlotte Hornets, Houston Rockets, and Orlando Magic.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "He was drafted in the first round with the 11th overall pick in the 2013 NBA draft by the Philadelphia 76ers, after playing college basketball for the Syracuse Orange.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2013,
+   "quote": "He was drafted in the first round with the 11th overall pick in the 2013 NBA draft by the Philadelphia 76ers, after playing college basketball for the Syracuse Orange.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 11,
+   "quote": "He was drafted in the first round with the 11th overall pick in the 2013 NBA draft by the Philadelphia 76ers, after playing college basketball for the Syracuse Orange.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Philadelphia 76ers",
+   "quote": "He was drafted in the first round with the 11th overall pick in the 2013 NBA draft by the Philadelphia 76ers, after playing college basketball for the Syracuse Orange.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "His hard work over the offseason translated into Carter-Williams' emergence as a breakout star for Syracuse and one of the best point guards in the nation during the 2012–13 season.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": "2015–2016",
+   "quote": "Milwaukee Bucks (2015–2016)",
+   "quote_found": true
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 3844,
+  "output": 601
+ }
+}

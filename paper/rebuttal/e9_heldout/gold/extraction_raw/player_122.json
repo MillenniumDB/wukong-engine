@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 122,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers",
+    "Miami Heat",
+    "Los Angeles Lakers"
+   ],
+   "quote": "James left in 2010 as a free agent to join the Miami Heat",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "James left in 2010 as a free agent to join the Miami Heat;",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2003,
+   "quote": "James was selected by the Cleveland Cavaliers with the first overall pick of the 2003 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "James was selected by the Cleveland Cavaliers with the first overall pick of the 2003 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Cleveland Cavaliers",
+   "quote": "James was selected by the Cleveland Cavaliers with the first overall pick of the 2003 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "small forward and power forward",
+   "quote": "James has played the majority of his career at the small forward and power forward positions",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 51985,
+  "output": 357
+ }
+}

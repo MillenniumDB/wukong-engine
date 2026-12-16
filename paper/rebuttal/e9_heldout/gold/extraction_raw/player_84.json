@@ -1,0 +1,66 @@
+{
+ "type": "player",
+ "id": 84,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Los Angeles Lakers",
+    "Boston Celtics",
+    "San Diego Clippers",
+    "Portland Trail Blazers",
+    "Golden State Warriors"
+   ],
+   "quote": "He played for the Lakers, Boston Celtics, San Diego Clippers, Portland Trail Blazers and Golden State Warriors.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 5,
+   "quote": "He played for the Lakers, Boston Celtics, San Diego Clippers, Portland Trail Blazers and Golden State Warriors.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1973,
+   "quote": "Washington was drafted by the Los Angeles Lakers with the fifth overall pick in the 1973 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 5,
+   "quote": "Washington was drafted by the Los Angeles Lakers with the fifth overall pick in the 1973 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Los Angeles Lakers",
+   "quote": "Washington was drafted by the Los Angeles Lakers with the fifth overall pick in the 1973 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "He had a difficult time making the transition from college center to NBA power forward.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "1987",
+   "quote": "Golden State Warriors (1987)",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 6926,
+  "output": 407
+ }
+}

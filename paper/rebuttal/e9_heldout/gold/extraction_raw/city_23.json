@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 23,
+ "facts": {
+  "state_or_province": {
+   "value": "Michigan",
+   "quote": "Detroit (/dɪˈtrɔɪt/, dih-TROYT; locally also /ˈdiːtrɔɪt/,  DEE-troyt) is the most populous city in the U.S. state of Michigan.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 639111,
+   "quote": "Detroit had a population of 639,111 at the 2020 census, making it the 26th-most populous city in the United States.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "Detroit had a population of 639,111 at the 2020 census, making it the 26th-most populous city in the United States.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Detroit Pistons"
+   ],
+   "quote": "Little Caesars Arena (home of the NHL's Detroit Red Wings and the NBA's Detroit Pistons).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 21125,
+  "output": 190
+ }
+}

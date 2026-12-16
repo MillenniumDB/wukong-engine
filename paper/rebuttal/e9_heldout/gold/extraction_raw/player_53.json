@@ -1,0 +1,70 @@
+{
+ "type": "player",
+ "id": 53,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Miami Heat",
+    "Dallas Mavericks",
+    "New York Knicks",
+    "Phoenix Suns",
+    "Seattle SuperSonics",
+    "San Antonio Spurs",
+    "Milwaukee Bucks",
+    "Chicago Bulls",
+    "Portland Trail Blazers"
+   ],
+   "quote": "Thomas began his NBA career with the Miami Heat from 1995 to 1997. ... During his rehab, Thomas, along with Sasha Danilović and Martin Müürsepp, were traded to the Dallas Mavericks for Jamal Mashburn. ... Thomas played seven seasons with the New York Knicks from 1999 to 2005, ... Thomas played two seasons with the Phoenix Suns from 2005 to 2007. ... Thomas, along with the Suns' first-round draft choices in 2008 and 2010 (which became Serge Ibaka and Quincy Pondexter), was traded by the Suns to the Seattle SuperSonics ... Thomas was traded by the Sonics to the San Antonio Spurs ... Thomas was traded along with Bruce Bowen and Fabricio Oberto to the Milwaukee Bucks ... the Chicago Bulls announced that they had signed Kurt Thomas. ... the Portland Trail Blazers signed Thomas for the shortened 2011-2012 season.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 9,
+   "quote": "Thomas began his NBA career with the Miami Heat from 1995 to 1997. ... were traded to the Dallas Mavericks for Jamal Mashburn. ... Thomas played seven seasons with the New York Knicks from 1999 to 2005 ... Thomas played two seasons with the Phoenix Suns from 2005 to 2007. ... was traded by the Suns to the Seattle SuperSonics ... traded by the Sonics to the San Antonio Spurs ... to the Milwaukee Bucks ... the Chicago Bulls announced that they had signed Kurt Thomas. ... the Portland Trail Blazers signed Thomas",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1995,
+   "quote": "he was drafted by the Miami Heat in 1995",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Miami Heat",
+   "quote": "he was drafted by the Miami Heat in 1995",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward-center",
+   "quote": "A 6'9\", 230 lb. power forward-center, Thomas was known for his hard-nosed playing style and tough defense during his eight year tenure with the New York Knicks.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": "2009–2010",
+   "quote": "Milwaukee Bucks (2009–2010)",
+   "quote_found": true
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1845,
+  "output": 627
+ }
+}

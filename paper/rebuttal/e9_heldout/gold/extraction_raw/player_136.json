@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 136,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Dallas Mavericks",
+    "New York Knicks"
+   ],
+   "quote": "He was drafted with the 33rd overall selection of the 2018 NBA draft by the Dallas Mavericks and played his first four seasons in the NBA with them.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "He was drafted with the 33rd overall selection of the 2018 NBA draft by the Dallas Mavericks and played his first four seasons in the NBA with them. After helping the Mavericks reach the Western Conference finals, he signed with the New York Knicks as a free agent in 2022.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2018,
+   "quote": "He was drafted with the 33rd overall selection of the 2018 NBA draft by the Dallas Mavericks",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 33,
+   "quote": "On June 21, 2018, the Dallas Mavericks drafted Brunson with the 33rd overall pick.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Dallas Mavericks",
+   "quote": "On June 21, 2018, the Dallas Mavericks drafted Brunson with the 33rd overall pick.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "On June 21, he announced the eight schools that he was considering playing college basketball for: UConn, Michigan State, Illinois, Kansas, Purdue, Villanova, Michigan and Temple. That summer he was the number one rated point guard according to ESPN",
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 18808,
+  "output": 419
+ }
+}

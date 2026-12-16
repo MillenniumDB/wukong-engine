@@ -19,14 +19,15 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | Label | What | Status | Files |
 |---|---|---|---|
 | E3 | QA counting only the first Cypher attempt, recounted from the stored traces | done | `e3_one_attempt/one_attempt.txt`, per-question scores `e3_one_attempt/*.json` |
-| E4 | NBA build with a smaller model, `gpt-4.1-mini`, schema and configuration of the paper (model is the only change) | three builds and their QA done; open-weight model pending (needs a GPU) | `e4_small_model/` (config, Table 3 rows `e4-mini-r{1,2,3}.quality.csv`, build logs, `qa/` answers and per-question scores of each build) |
+| E4 | NBA build with a smaller model, `gpt-4.1-mini` (model is the only change): Wukong, three builds, and the typed baseline Neo4j GraphRAG +guidance (E1), one build; Table 3 rows and QA | done with gpt-4.1-mini; open-weight model not run (no time) | `e4_small_model/` (Wukong: config, `e4-mini-r*.quality.csv`, `qa/`; baseline: `neo4j_guid_mini/README.md`) |
 | E6 | Error breakdown of the three ontology-only Text2KGBench builds | done | `e6_error_breakdown/e6_report_r{1,2,3}_primary.md` |
-| E7 | Query-usable recall of LightRAG and GraphRAG (three levels) | done; KGGen pending its graph | `e7_strict_recall/strict_recall.txt` |
-| E8 | Validation rejections by reason | Text2KGBench (9 builds) and the three NBA small-model builds done; the paper's three NBA builds need their staging DBs | `e8_rejections/` |
+| E7 | Query-usable recall of LightRAG, GraphRAG and KGGen (three levels) | done | `e7_strict_recall/README.md`, `strict_recall.txt`, `strict_recall_with_kggen.txt` |
+| E8 | Validation rejections by reason | done: Text2KGBench (9 builds), NBA small-model builds, and the paper's three NBA builds traced to the final graph | `e8_rejections/README.md` (paper builds), `e8_rejections/*.txt` |
 | E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
 | E1 | Neo4j GraphRAG and LlamaIndex given the XSchema's text (guidance, plus each chunk's article type), three builds each, with QA | done | `e1_guidance/README.md` (results by reviewer question), `e1_guidance/notes.md` (design, text-vs-execution matrix, incidents), `e1_guidance/results/` (Table 3 rows per build, QA per question and summary, paired-test inputs, costs), `e1_guidance/configs/` (effective prompts, frozen hashes) |
 | E2 | QA on the five ablation variants (s0–s3 new, s4 submitted), three builds each; same Cypher replayed on s3 and s4 graphs; reconciliation audit (effective policies, edges, splits, wrong values) | done | `e2_ablation/README.md`, `e2_ablation/notes.md`, `e2_ablation/results/` |
-| E9 | Held-out QA questions written without the gold tables, the benchmark's questions or the schema | 30 candidates written by gpt-5.6-luna from the article titles and six sample articles (`scripts/e9_generate.py`); proposed selection of 25 in `selected.md` with the protocol for the gold answers and the QA (to run on Juan's machine, which holds the paper's graphs) | `e9_heldout/selected.md`, `selected.json`, `candidates.md`, `candidates.json`, `generation_prompt.txt` |
+| E9 | Held-out QA questions written without the gold tables, the benchmark's questions or the schema | done: 25 questions (selection approved), gold extracted from the articles with verified quotes, QA on Wukong and five typed baselines × 3 builds; gold sample hand-check by the authors pending | `e9_heldout/results/README.md`, `e9_heldout/gold/`, `selected.md` |
+| E5 | The LLM's schema draft vs the paper's schema (draft not built: its examples leaked gold values) | done; author confirmed `workspace/` is the unedited LLM draft | `e5_schema_draft/README.md` |
 
 ## Scripts
 
@@ -36,7 +37,9 @@ Wukong build, reusing `paper/uda-nba/nba_quality.py`), `e7_strict_recall.py` (E7
 `run_e4_mini_r2r3.sh` (E4 builds and QA), `e1/` (E1: `guidance.py` renders the XSchema text, `neo4j_guided_build.py`
 and `llamaindex_guided_build.py` wrap the unchanged `paper/uda-nba/baselines/*_build.py`, `quality.py` runs
 `nba_quality.py` with the new builds, `run_e1.sh` / `recover_e1.sh` the builds and QA), `e2/` (E2: `qa_variant.py` wraps `m1/sys_wukong.py`, `run_e2.sh`,
-`quality.py`, `reconciliation_audit.py`, `replay.py`, `qa_analysis.py`). Environments: the engine venv for builds; the M1 harness environment
+`quality.py`, `reconciliation_audit.py`, `replay.py`, `qa_analysis.py`), `e8_paper_builds.py` (E8 on the paper's NBA builds, tracing
+every rejection to the final graph), `e4/` (E4 baseline: `run_e4_neo4j_guid_mini.sh`, `quality_mini.py`; the E1 builder
+takes `--model`), `e9/` (E9: `gold_extract.py`, `build_gold.py`, `run_e9.sh`, `analysis.py`, `injected.py`). Environments: the engine venv for builds; the M1 harness environment
 (`paper/uda-nba/m1/README.md`) for QA; pandas < 3 is required by UDA-Bench's evaluator.
 
 ## Not in git
@@ -45,3 +48,5 @@ The small-model builds (`runs/e4-mini-r{1,2,3}/`: staging DB with raw responses,
 Kùzu databases of the QA runs are kept outside the repository and shared as a zip on request. The same goes for E1's six builds
 (`paper/uda-nba/runs/{neo4j-graphrag,llamaindex}-guid-s5-r{1,2,3}/`, about 40 MB each, with every request logged) and their
 QA answers (`runs/m1-root/work/answers/*_guid_s5_r*`, up to 1.3 GB per Neo4j build).
+Also outside: the E4 baseline build (`runs/neo4j-graphrag-guid-mini-r1/`) and its answers, and E9's M1 root
+(`runs/e9/`: answers up to 65 MB in all, Kùzu loads; the gold and every final query are in `e9_heldout/`).

@@ -1,0 +1,280 @@
+[
+ {
+  "uid": "h01",
+  "type": "Select",
+  "question": "What are the home arena and conference of every NBA team? For each team, give its full name, home arena and conference.",
+  "meanings": [
+   "the team's full name",
+   "the team's home arena",
+   "the team's conference (Eastern or Western)"
+  ],
+  "sql": "SELECT team_name, home_arena, conference FROM team;"
+ },
+ {
+  "uid": "h02",
+  "type": "Select",
+  "question": "In which state or province is every city that hosts an NBA team, and which team plays there? For each city, give the city, the state or province and the NBA team.",
+  "meanings": [
+   "the city",
+   "the state or province the city is in",
+   "the NBA team based in the city (if several, separate them with \" || \")"
+  ],
+  "sql": "SELECT city_name, state_or_province, nba_teams FROM city;"
+ },
+ {
+  "uid": "h03",
+  "type": "Select",
+  "question": "What is the principal business of every NBA team owner? For each owner, give the owner's full name, the NBA team and the principal business as described in the article.",
+  "meanings": [
+   "the owner's full name",
+   "the NBA team the owner owns",
+   "the owner's principal business"
+  ],
+  "sql": "SELECT name, nba_team, principal_business FROM manager;"
+ },
+ {
+  "uid": "h04",
+  "type": "Filter",
+  "question": "Which players were selected in the first round of the NBA draft? For each, give the player's full name, draft year, draft position, and selecting team.",
+  "meanings": [
+   "the player's full name",
+   "the draft year",
+   "the overall draft position",
+   "the team that selected the player"
+  ],
+  "sql": "SELECT name, draft_year, draft_position, drafting_team FROM player WHERE draft_round = 1;"
+ },
+ {
+  "uid": "h05",
+  "type": "Filter",
+  "question": "Which NBA teams have won at least three championships? For each, give the team name, championship total, and championship years.",
+  "meanings": [
+   "the team's full name",
+   "the number of NBA championships",
+   "the championship years (if several, separate them with \" || \")"
+  ],
+  "sql": "SELECT team_name, nba_championships, championship_years FROM team WHERE nba_championships >= 3;"
+ },
+ {
+  "uid": "h06",
+  "type": "Filter",
+  "question": "Which host cities had a population of at least 500,000 in the census year stated in the article? For each, give the city, census year, and population.",
+  "meanings": [
+   "the city",
+   "the census year",
+   "the population in that census"
+  ],
+  "sql": "SELECT city_name, census_year, population FROM city WHERE population >= 500000;"
+ },
+ {
+  "uid": "h07",
+  "type": "Filter",
+  "question": "Which owners are described as billionaires or as having a net worth of at least one billion U.S. dollars? For each, give the owner's full name, NBA team, and stated net worth.",
+  "meanings": [
+   "the owner's full name",
+   "the NBA team the owner owns",
+   "the owner's stated net worth in billions of U.S. dollars"
+  ],
+  "sql": "SELECT name, nba_team, net_worth_billion_usd FROM manager WHERE billionaire = 'yes';"
+ },
+ {
+  "uid": "h08",
+  "type": "Filter",
+  "question": "Which players played for at least three NBA teams? For each, give the player's full name, number of NBA teams, and the teams named in the article.",
+  "meanings": [
+   "the player's full name",
+   "the number of NBA teams the player played for",
+   "the NBA teams (if several, separate them with \" || \")"
+  ],
+  "sql": "SELECT name, nba_team_count, nba_teams FROM player WHERE nba_team_count >= 3;"
+ },
+ {
+  "uid": "h09",
+  "type": "Filter",
+  "question": "Which NBA teams have won a championship in the 2020s? For each, give the team name and the championship year or years.",
+  "meanings": [
+   "the team's full name",
+   "the championship year or years in the 2020s (if several, separate them with \" || \")"
+  ],
+  "sql": "SELECT team_name, championships_2020s FROM team WHERE championships_2020s IS NOT NULL;"
+ },
+ {
+  "uid": "h10",
+  "type": "Agg",
+  "question": "How many NBA teams are in each conference? For each conference, give the conference name and team count.",
+  "meanings": [
+   "the conference (Eastern or Western)",
+   "the number of teams"
+  ],
+  "sql": "SELECT conference, COUNT(*) AS team_count FROM team GROUP BY conference;"
+ },
+ {
+  "uid": "h11",
+  "type": "Filter",
+  "question": "Which host city has the largest population in the census figures stated in the articles? Give the city, census year, and population.",
+  "meanings": [
+   "the city",
+   "the census year",
+   "the population in that census"
+  ],
+  "sql": "SELECT city_name, census_year, population FROM city WHERE population = (SELECT MAX(population) FROM city);"
+ },
+ {
+  "uid": "h12",
+  "type": "Agg",
+  "question": "What is the average founding year of NBA teams in each conference? For each conference, give the conference name and average founding year.",
+  "meanings": [
+   "the conference (Eastern or Western)",
+   "the average founding year of its teams"
+  ],
+  "sql": "SELECT conference, AVG(founded_year) AS avg_founded_year FROM team GROUP BY conference;"
+ },
+ {
+  "uid": "h13",
+  "type": "Agg",
+  "question": "How many NBA championships were won by teams in each conference, based on the championship totals stated in the team articles? For each conference, give the conference name and summed championships.",
+  "meanings": [
+   "the conference (Eastern or Western)",
+   "the summed NBA championships of its teams"
+  ],
+  "sql": "SELECT conference, SUM(nba_championships) AS sum_championships FROM team GROUP BY conference;"
+ },
+ {
+  "uid": "h14",
+  "type": "Filter",
+  "question": "Which player has the highest stated career NBA scoring total? Give the player's full name and career points.",
+  "meanings": [
+   "the player's full name",
+   "career NBA points"
+  ],
+  "sql": "SELECT name, career_points FROM player WHERE career_points = (SELECT MAX(career_points) FROM player);"
+ },
+ {
+  "uid": "h15",
+  "type": "Filter",
+  "question": "How many owners are described as owning a WNBA team in addition to an NBA team? Give the count and the owners identified.",
+  "meanings": [
+   "the owner's full name",
+   "the WNBA team the owner also owns"
+  ],
+  "sql": "SELECT name, wnba_team FROM manager WHERE wnba_team IS NOT NULL;"
+ },
+ {
+  "uid": "h16",
+  "type": "Join",
+  "question": "Which NBA teams play in each host city? For each team-city pair, give the team name, city, state or province, and home arena.",
+  "meanings": [
+   "the team's full name",
+   "the city",
+   "the state or province",
+   "the team's home arena"
+  ],
+  "sql": "SELECT team.team_name, city.city_name, city.state_or_province, team.home_arena FROM team JOIN city ON team.home_city = city.city_name;"
+ },
+ {
+  "uid": "h17",
+  "type": "Join",
+  "question": "Which owners are associated with which NBA teams? For each team-owner pair, give the team name, owner name, ownership start year if stated, and the owner's principal business.",
+  "meanings": [
+   "the team's full name",
+   "the owner's full name",
+   "the year the owner acquired the team",
+   "the owner's principal business"
+  ],
+  "sql": "SELECT team.team_name, manager.name, manager.acquisition_year, manager.principal_business FROM team JOIN manager ON manager.nba_team = team.team_name;"
+ },
+ {
+  "uid": "h18",
+  "type": "Filter",
+  "question": "Which players played for the Milwaukee Bucks? For each player named in the player articles, give the player's full name, Bucks tenure, and position.",
+  "meanings": [
+   "the player's full name",
+   "the years with the Milwaukee Bucks, first-last (e.g. 2014-2019)",
+   "the player's position"
+  ],
+  "sql": "SELECT name, bucks_tenure, position FROM player WHERE bucks_tenure IS NOT NULL;"
+ },
+ {
+  "uid": "h19",
+  "type": "Join",
+  "question": "Which NBA teams are associated with owners who also own professional sports teams outside the NBA? For each team-owner pair, give the NBA team, owner, and other professional team or teams.",
+  "meanings": [
+   "the NBA team",
+   "the owner's full name",
+   "the other professional teams the owner owns (if several, separate them with \" || \")"
+  ],
+  "sql": "SELECT team.team_name, manager.name, manager.other_professional_teams FROM team JOIN manager ON manager.nba_team = team.team_name WHERE manager.other_professional_teams IS NOT NULL;"
+ },
+ {
+  "uid": "h20",
+  "type": "Join",
+  "question": "Which host cities are home to teams that have won the NBA championship? For each city-team pair, give the city, state or province, team name, and championship years.",
+  "meanings": [
+   "the city",
+   "the state or province",
+   "the team's full name",
+   "the championship years (if several, separate them with \" || \")"
+  ],
+  "sql": "SELECT city.city_name, city.state_or_province, team.team_name, team.championship_years FROM team JOIN city ON team.home_city = city.city_name WHERE team.nba_championships >= 1;"
+ },
+ {
+  "uid": "h21",
+  "type": "Join",
+  "question": "Which teams with at least two NBA championships are located in cities with populations above 500,000 in the census figures stated in the articles? For each, give the team, city, championship total, and city population.",
+  "meanings": [
+   "the team's full name",
+   "the city",
+   "the number of NBA championships",
+   "the city's population"
+  ],
+  "sql": "SELECT team.team_name, city.city_name, team.nba_championships, city.population FROM team JOIN city ON team.home_city = city.city_name WHERE team.nba_championships >= 2 AND city.population > 500000;"
+ },
+ {
+  "uid": "h22",
+  "type": "Filter",
+  "question": "Which players selected in the first round later played for the Golden State Warriors? For each, give the player's full name, draft year, draft position, and Warriors tenure.",
+  "meanings": [
+   "the player's full name",
+   "the draft year",
+   "the overall draft position",
+   "the years with the Golden State Warriors, first-last (e.g. 2014-2019)"
+  ],
+  "sql": "SELECT name, draft_year, draft_position, warriors_tenure FROM player WHERE draft_round = 1 AND warriors_tenure IS NOT NULL;"
+ },
+ {
+  "uid": "h23",
+  "type": "Join",
+  "question": "Which NBA teams have won a championship since 2015 and are owned by owners described as billionaires? For each, give the team name, championship years since 2015, owner name, and stated net worth.",
+  "meanings": [
+   "the team's full name",
+   "the championship years since 2015 (if several, separate them with \" || \")",
+   "the owner's full name",
+   "the owner's stated net worth in billions of U.S. dollars"
+  ],
+  "sql": "SELECT team.team_name, team.championships_since_2015, manager.name, manager.net_worth_billion_usd FROM team JOIN manager ON manager.nba_team = team.team_name WHERE team.championships_since_2015 IS NOT NULL AND manager.billionaire = 'yes';"
+ },
+ {
+  "uid": "h24",
+  "type": "Join",
+  "question": "Among cities with populations above one million in the census figures stated in the articles, which host the NBA teams with the most championships? For each, give the city, population, team name, and championship total.",
+  "meanings": [
+   "the city",
+   "the city's population",
+   "the team's full name",
+   "the number of NBA championships"
+  ],
+  "sql": "SELECT city.city_name, city.population, team.team_name, team.nba_championships FROM team JOIN city ON team.home_city = city.city_name WHERE city.population > 1000000 AND team.nba_championships = (SELECT MAX(t.nba_championships) FROM team t JOIN city c ON t.home_city = c.city_name WHERE c.population > 1000000);"
+ },
+ {
+  "uid": "h25",
+  "type": "Filter",
+  "question": "Which owners acquired their NBA teams before 2000 and are described as real estate developers or investment executives? For each, give the owner's full name, NBA team, acquisition year, and business description.",
+  "meanings": [
+   "the owner's full name",
+   "the NBA team the owner owns",
+   "the year the owner acquired the team",
+   "the owner's business"
+  ],
+  "sql": "SELECT name, nba_team, acquisition_year, principal_business FROM manager WHERE acquisition_year < 2000 AND real_estate_or_investment = 'yes';"
+ }
+]

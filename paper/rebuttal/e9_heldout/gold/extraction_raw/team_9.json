@@ -1,0 +1,51 @@
+{
+ "type": "team",
+ "id": 9,
+ "facts": {
+  "home_arena": {
+   "value": "Little Caesars Arena",
+   "quote": "The team plays its home games at Little Caesars Arena, located in Midtown Detroit.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Pistons compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Detroit",
+   "quote": "The Detroit Pistons are an American professional basketball team based in Detroit.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1937,
+   "quote": "The team was founded as the Fort Wayne Zollner Pistons, a semi-professional company basketball team based in Fort Wayne, Indiana, in 1937.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 3,
+   "quote": "The Pistons have won three NBA championships: in 1989, 1990 and 2004.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1989",
+    "1990",
+    "2004"
+   ],
+   "quote": "The Pistons have won three NBA championships: in 1989, 1990 and 2004.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Tom Gores"
+   ],
+   "quote": "On April 7, 2011, Karen Davidson, the widow of the late Bill Davidson, reached a long-awaited agreement to sell the franchise to billionaire Tom Gores, which was approved by the NBA Board of Governors in May.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 10387,
+  "output": 353
+ }
+}

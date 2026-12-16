@@ -1,0 +1,66 @@
+{
+ "type": "player",
+ "id": 100,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New Orleans Pelicans",
+    "Sacramento Kings",
+    "Indiana Pacers",
+    "Philadelphia 76ers",
+    "Golden State Warriors"
+   ],
+   "quote": "Hield was selected with the sixth overall pick in the 2016 NBA draft by the New Orleans Pelicans and was traded to the Sacramento Kings for DeMarcus Cousins in 2017. He was dealt to the Indiana Pacers in a package for Domantas Sabonis in 2022. In February 2024, he was traded to the Philadelphia 76ers. In July 2024, Hield was involved in a 6-team trade that involved him getting traded to the Golden State Warriors.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 5,
+   "quote": "Hield was selected with the sixth overall pick in the 2016 NBA draft by the New Orleans Pelicans and was traded to the Sacramento Kings for DeMarcus Cousins in 2017. He was dealt to the Indiana Pacers in a package for Domantas Sabonis in 2022. In February 2024, he was traded to the Philadelphia 76ers. In July 2024, Hield was involved in a 6-team trade that involved him getting traded to the Golden State Warriors.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Hield was selected with the sixth overall pick in the 2016 NBA draft by the New Orleans Pelicans",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2016,
+   "quote": "Hield was selected with the sixth overall pick in the 2016 NBA draft by the New Orleans Pelicans",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 6,
+   "quote": "Hield was selected with the sixth overall pick in the 2016 NBA draft by the New Orleans Pelicans",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New Orleans Pelicans",
+   "quote": "Hield was selected with the sixth overall pick in the 2016 NBA draft by the New Orleans Pelicans",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "guard",
+   "quote": "Former Wichita State assistant and then-Sunrise coach Kyle Lindsted recruited the 6-foot 4-inch (1.93 m) guard.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2024–present",
+   "quote": "Buddy Hield is a Bahamian professional basketball player for the Golden State Warriors of the National Basketball Association (NBA). On July 6, 2024, Hield was traded to the Golden State Warriors",
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 6117,
+  "output": 711
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "type": "team",
+ "id": 23,
+ "facts": {
+  "home_arena": {
+   "value": "Wells Fargo Center",
+   "quote": "The team plays its home games at the Wells Fargo Center located in the South Philadelphia Sports Complex.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The 76ers compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Philadelphia",
+   "quote": "The Philadelphia 76ers, also known colloquially as the Sixers, are an American professional basketball team based in the Philadelphia metropolitan area.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1946,
+   "quote": "Founded in 1946 and originally known as the Syracuse Nationals, they are one of the oldest franchises in the NBA and one of only 8 out of 23 to survive the league's first decade.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 3,
+   "quote": "The 76ers have won three NBA championships.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1955",
+    "1967",
+    "1983"
+   ],
+   "quote": "Their first came under their previous name, the Syracuse Nationals, in 1955. The second title came in 1967, a team which was led by Chamberlain. The third title came in 1983, won by a team led by Erving and Malone.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Josh Harris",
+    "David Blitzer"
+   ],
+   "quote": "The team is owned and managed by Harris Blitzer Sports & Entertainment (HBSE), with founders Josh Harris and David Blitzer acquiring the team in 2011.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 19398,
+  "output": 314
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 59,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Miami Heat",
+    "Atlanta Hawks",
+    "Portland Trail Blazers",
+    "San Antonio Spurs",
+    "New Orleans Hornets",
+    "Charlotte Bobcats"
+   ],
+   "quote": "After a collegiate career with Michigan State, he played with several teams in his 14-season National Basketball Association career, including the Miami Heat, the Portland Trail Blazers and the San Antonio Spurs",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "Smith signed with the New Orleans Hornets.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Smith was selected fifth overall in the 1991 NBA draft by the Miami Heat",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1991,
+   "quote": "Smith was selected fifth overall in the 1991 NBA draft by the Miami Heat",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 5,
+   "quote": "Smith was selected fifth overall in the 1991 NBA draft by the Miami Heat",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Miami Heat",
+   "quote": "Smith was selected fifth overall in the 1991 NBA draft by the Miami Heat",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "shooting guard",
+   "quote": "Smith would be utilized as the team's starting shooting guard",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 3068,
+  "output": 477
+ }
+}

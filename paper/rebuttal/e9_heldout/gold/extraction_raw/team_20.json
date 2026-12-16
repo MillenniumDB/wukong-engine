@@ -1,0 +1,48 @@
+{
+ "type": "team",
+ "id": 20,
+ "facts": {
+  "home_arena": {
+   "value": "Madison Square Garden",
+   "quote": "The team plays its home games at Madison Square Garden, an arena they share with the New York Rangers of the National Hockey League (NHL).",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Knicks compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "New York City",
+   "quote": "The New York Knickerbockers, shortened and more commonly referred to as the New York Knicks, are an American professional basketball team based in the New York City borough of Manhattan.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1946,
+   "quote": "The team, established by Ned Irish in 1946, was one of the founding members of the Basketball Association of America (BAA), which became the NBA after merging with the rival National Basketball League (NBL) in 1949.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 2,
+   "quote": "Holzman successfully guided the Knicks to two NBA championships, in 1970 and 1973.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1970",
+    "1973"
+   ],
+   "quote": "Holzman successfully guided the Knicks to two NBA championships, in 1970 and 1973.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 30013,
+  "output": 376
+ }
+}

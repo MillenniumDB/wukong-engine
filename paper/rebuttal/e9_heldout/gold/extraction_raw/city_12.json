@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 12,
+ "facts": {
+  "state_or_province": {
+   "value": "Pennsylvania",
+   "quote": "Philadelphia, colloquially referred to as Philly, is the most populous city in the U.S. state of Pennsylvania",
+   "quote_found": true
+  },
+  "population": {
+   "value": 1603797,
+   "quote": "with a population of 1,603,797 in the 2020 census",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "with a population of 1,603,797 in the 2020 census",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Philadelphia 76ers"
+   ],
+   "quote": "the Philadelphia 76ers of the National Basketball Association (NBA)",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 20540,
+  "output": 131
+ }
+}

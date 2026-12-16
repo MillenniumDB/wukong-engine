@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 31,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Portland Trail Blazers"
+   ],
+   "quote": "His brief NBA career spanned from 1974 to 1976 with the Blazers, averaging 3.7 points in 95 total games.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "His brief NBA career spanned from 1974 to 1976 with the Blazers, averaging 3.7 points in 95 total games.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 6,
+   "quote": "Anderson was selected with the 2nd pick of the sixth round of the 1974 NBA draft by the Portland Trail Blazers.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1974,
+   "quote": "Anderson was selected with the 2nd pick of the sixth round of the 1974 NBA draft by the Portland Trail Blazers.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Portland Trail Blazers",
+   "quote": "Anderson was selected with the 2nd pick of the sixth round of the 1974 NBA draft by the Portland Trail Blazers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 842,
+  "output": 370
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 32,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia 76ers",
+    "Brooklyn Nets",
+    "New Orleans Pelicans",
+    "Detroit Pistons"
+   ],
+   "quote": "On December 7, 2017, Okafor was traded, along with Nik Stauskas and a 2019 second round draft pick, to the Brooklyn Nets in exchange for Trevor Booker.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "Philadelphia 76ers (2015–2017)\n\nBrooklyn Nets (2017–2018)\n\nNew Orleans Pelicans (2018–2020)\n\nDetroit Pistons (2020–2021)",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "He was selected with the third overall pick in the 2015 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2015,
+   "quote": "He was selected with the third overall pick in the 2015 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 3,
+   "quote": "He was selected with the third overall pick in the 2015 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Philadelphia 76ers",
+   "quote": "He was selected with the third overall pick in the 2015 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "In February, the 76ers had Okafor and Nerlens Noel swap positions as Okafor moved from center to power forward.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 7654,
+  "output": 567
+ }
+}

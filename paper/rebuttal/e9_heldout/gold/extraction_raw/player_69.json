@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 69,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Phoenix Suns",
+    "Cleveland Cavaliers",
+    "Orlando Magic",
+    "Chicago Bulls",
+    "San Antonio Spurs",
+    "Portland Trail Blazers"
+   ],
+   "quote": "Phoenix Suns (1988–1989)\n\nCleveland Cavaliers (1989–1992)\n\nOrlando Magic (1992–1993)\n\nChicago Bulls (1993–1998)\n\nSan Antonio Spurs (1999–2001)\n\nPortland Trail Blazers (2001–2002)\n\nReturn to San Antonio (2002–2003)",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "Phoenix Suns (1988–1989)\n\nCleveland Cavaliers (1989–1992)\n\nOrlando Magic (1992–1993)\n\nChicago Bulls (1993–1998)\n\nSan Antonio Spurs (1999–2001)\n\nPortland Trail Blazers (2001–2002)\n\nReturn to San Antonio (2002–2003)",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "Selected by the Phoenix Suns in the second round of the 1988 NBA draft, Kerr played 15 seasons in the NBA.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1988,
+   "quote": "Kerr was selected by the Phoenix Suns in the second round of the 1988 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 50,
+   "quote": "He was chosen as the 50th overall pick.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Phoenix Suns",
+   "quote": "Kerr was selected by the Phoenix Suns in the second round of the 1988 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 5891,
+  "output": 529
+ }
+}

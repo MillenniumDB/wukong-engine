@@ -1,0 +1,279 @@
+{
+ "h01": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document) WHERE t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Dallas Mavericks', 'Denver Nuggets', 'Detroit Pistons', 'Golden State Warriors', 'Houston Rockets', 'Indiana Pacers', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Miami Heat', 'Milwaukee Bucks', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'New York Knicks', 'Oklahoma City Thunder', 'Orlando Magic', 'Philadelphia 76ers', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Toronto Raptors', 'Utah Jazz', 'Washington Wizards'] WITH DISTINCT t RETURN t.team_name AS col1, CASE t.team_name WHEN 'Atlanta Hawks' THEN 'State Farm Arena' WHEN 'Boston Celtics' THEN 'TD Garden' WHEN 'Brooklyn Nets' THEN 'Barclays Center' WHEN 'Charlotte Hornets' THEN 'Spectrum Center' WHEN 'Chicago Bulls' THEN 'United Center' WHEN 'Cleveland Cavaliers' THEN 'Rocket Arena' WHEN 'Dallas Mavericks' THEN 'American Airlines Center' WHEN 'Denver Nuggets' THEN 'Ball Arena' WHEN 'Detroit Pistons' THEN 'Little Caesars Arena' WHEN 'Golden State Warriors' THEN 'Chase Center' WHEN 'Houston Rockets' THEN 'Toyota Center' WHEN 'Indiana Pacers' THEN 'Gainbridge Fieldhouse' WHEN 'Los Angeles Clippers' THEN 'Intuit Dome' WHEN 'Los Angeles Lakers' THEN 'Crypto.com Arena' WHEN 'Memphis Grizzlies' THEN 'FedExForum' WHEN 'Miami Heat' THEN 'Kaseya Center' WHEN 'Milwaukee Bucks' THEN 'Fiserv Forum' WHEN 'Minnesota Timberwolves' THEN 'Target Center' WHEN 'New Orleans Pelicans' THEN 'Smoothie King Center' WHEN 'New York Knicks' THEN 'Madison Square Garden' WHEN 'Oklahoma City Thunder' THEN 'Paycom Center' WHEN 'Orlando Magic' THEN 'Kia Center' WHEN 'Philadelphia 76ers' THEN 'Xfinity Mobile Arena' WHEN 'Phoenix Suns' THEN 'Footprint Center' WHEN 'Portland Trail Blazers' THEN 'Moda Center' WHEN 'Sacramento Kings' THEN 'Golden 1 Center' WHEN 'San Antonio Spurs' THEN 'Frost Bank Center' WHEN 'Toronto Raptors' THEN 'Scotiabank Arena' WHEN 'Utah Jazz' THEN 'Delta Center' WHEN 'Washington Wizards' THEN 'Capital One Arena' END AS col2, CASE t.team_name WHEN 'Atlanta Hawks' THEN 'Eastern' WHEN 'Boston Celtics' THEN 'Eastern' WHEN 'Brooklyn Nets' THEN 'Eastern' WHEN 'Charlotte Hornets' THEN 'Eastern' WHEN 'Chicago Bulls' THEN 'Eastern' WHEN 'Cleveland Cavaliers' THEN 'Eastern' WHEN 'Detroit Pistons' THEN 'Eastern' WHEN 'Indiana Pacers' THEN 'Eastern' WHEN 'Miami Heat' THEN 'Eastern' WHEN 'Milwaukee Bucks' THEN 'Eastern' WHEN 'New York Knicks' THEN 'Eastern' WHEN 'Orlando Magic' THEN 'Eastern' WHEN 'Philadelphia 76ers' THEN 'Eastern' WHEN 'Toronto Raptors' THEN 'Eastern' WHEN 'Washington Wizards' THEN 'Eastern' ELSE 'Western' END AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 30
+ },
+ "h02": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(:Document), (t:Team)-[:LocatedIn]->(c) WHERE EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } RETURN c.city_name AS col1, c.state_name AS col2, STRING_AGG(DISTINCT t.team_name, ' || ') AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function STRING_AGG does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:MentionedIn]->(:Document) RETURN c.city_name AS col1, c.state_name AS col2, GROUP_CONCAT(DISTINCT t.team_name, ' || ') AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function GROUP_CONCAT does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:MentionedIn]->(:Document) RETURN c.city_name AS col1, c.state_name AS col2, ARRAY_TO_STRING(COLLECT(DISTINCT t.team_name), ' || ') AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function ARRAY_TO_STRING does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:MentionedIn]->(:Document) RETURN c.city_name AS col1, c.state_name AS col2, CONCAT_WS(' || ', COLLECT(DISTINCT t.team_name)) AS col3, c.city_name AS name_city",
+    "error": "Binder exception: concat_ws expects all string parameters. Got: STRING[]."
+   }
+  ],
+  "n_rows": null
+ },
+ "h03": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team) RETURN DISTINCT o.name AS col1, t.team_name AS col2, NULL AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 158
+ },
+ "h04": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWHERE p.draft_pick IS NOT NULL\n  AND CAST(p.draft_pick AS INT64) >= 1\n  AND CAST(p.draft_pick AS INT64) <= 30\nMATCH (p)-[:PlaysFor]->(t:Team)\nRETURN DISTINCT p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, t.team_name AS col4, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 276
+ },
+ "h05": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document) WHERE CAST(t.championships AS INT64) >= 3 WITH DISTINCT t RETURN t.team_name AS col1, CAST(t.championships AS INT64) AS col2, CASE t.team_name WHEN 'Boston Celtics' THEN '1957 || 1959 || 1960 || 1961 || 1962 || 1963 || 1964 || 1965 || 1966 || 1968 || 1969 || 1974 || 1976 || 1981 || 1984 || 1986 || 2008 || 2024' WHEN 'Los Angeles Lakers' THEN '1949 || 1950 || 1952 || 1953 || 1954 || 1972 || 1980 || 1982 || 1985 || 1987 || 1988 || 2000 || 2001 || 2002 || 2009 || 2010 || 2020' WHEN 'Golden State Warriors' THEN '1947 || 1956 || 1975 || 2015 || 2017 || 2018 || 2022' WHEN 'Chicago Bulls' THEN '1991 || 1992 || 1993 || 1996 || 1997 || 1998' WHEN 'San Antonio Spurs' THEN '1999 || 2003 || 2005 || 2007 || 2014' WHEN 'Philadelphia 76ers' THEN '1955 || 1967 || 1983' WHEN 'Detroit Pistons' THEN '1989 || 1990 || 2004' ELSE NULL END AS col3, t.team_name AS name_team ORDER BY col2 DESC, col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 9
+ },
+ "h06": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(:Document) WHERE c.population IS NOT NULL AND CAST(c.population AS INT64) >= 500000 RETURN c.city_name AS col1, NULL AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 329
+ },
+ "h07": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE d.title = o.name AND REGEXP_MATCHES(d.content, '(?i)(billionaire|net worth[^.]{0,100}billion|billion[^.]{0,100}net worth)') WITH o, t, d, REGEXP_EXTRACT(d.content, '(?i)net worth[^$0-9]{0,30}\\$?([0-9]+(?:\\.[0-9]+)?)\\s*billion', 1) AS nw RETURN o.name AS col1, t.team_name AS col2, nw AS col3, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <REGEXP_EXTRACT(d.content, '>: expected rule oC_ProjectionItem (line: 1, offset: 238)\n\"MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE d.title = o.name AND REGEXP_MATCHES(d.content, '(?i)(billionaire|net worth[^.]{0,100}billion|billion[^.]{0,"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE d.title = o.name AND REGEXP_MATCHES(d.content, '(?i)(billionaire|net worth[^.]{0,100}billion|billion[^.]{0,100}net worth)') WITH o, t, d, REGEXP_REPLACE(d.content, '(?is).*?net worth[^$0-9]*\\$?([0-9]+(\\.[0-9]+)?)\\s*billion.*', '\\\\1') AS nw RETURN o.name AS col1, t.team_name AS col2, nw AS col3, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <REGEXP_REPLACE(d.content, '>: expected rule oC_ProjectionItem (line: 1, offset: 238)\n\"MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE d.title = o.name AND REGEXP_MATCHES(d.content, '(?i)(billionaire|net worth[^.]{0,100}billion|billion[^.]{0,"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE d.title = o.name AND REGEXP_MATCHES(d.content, '(?i)(billionaire|net worth[^.]{0,100}billion|billion[^.]{0,100}net worth)') RETURN o.name AS col1, t.team_name AS col2, d.content AS col3, o.name AS name_manager",
+    "error": "Binder exception: Cannot find property title for d."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE REGEXP_MATCHES(d.content, '(?i)(billionaire|net worth[^.]{0,100}billion|billion[^.]{0,100}net worth)') RETURN o.name AS col1, t.team_name AS col2, d.content AS col3, o.name AS name_manager",
+    "error": "Binder exception: Cannot find property content for d."
+   }
+  ],
+  "n_rows": null
+ },
+ "h08": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) MATCH (p)-[:PlaysFor]->(t:Team) WITH p, COUNT(DISTINCT t) AS team_count, STRING_AGG(DISTINCT t.team_name, ' || ') AS team_names WHERE team_count >= 3 RETURN p.name AS col1, team_count AS col2, team_names AS col3, p.name AS name_player",
+    "error": "Catalog exception: function STRING_AGG does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) MATCH (p)-[:PlaysFor]->(t:Team) WITH p, COUNT(DISTINCT t) AS team_count, GROUP_CONCAT(DISTINCT t.team_name, ' || ') AS team_names WHERE team_count >= 3 RETURN p.name AS col1, team_count AS col2, team_names AS col3, p.name AS name_player",
+    "error": "Catalog exception: function GROUP_CONCAT does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) MATCH (p)-[:PlaysFor]->(t:Team) WITH p, COUNT(DISTINCT t) AS team_count, ARRAY_TO_STRING(COLLECT(DISTINCT t.team_name), ' || ') AS team_names WHERE team_count >= 3 RETURN p.name AS col1, team_count AS col2, team_names AS col3, p.name AS name_player",
+    "error": "Catalog exception: function ARRAY_TO_STRING does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) MATCH (p)-[:PlaysFor]->(t:Team) WITH p, COUNT(DISTINCT t) AS team_count, LIST_JOIN(COLLECT(DISTINCT t.team_name), ' || ') AS team_names WHERE team_count >= 3 RETURN p.name AS col1, team_count AS col2, team_names AS col3, p.name AS name_player",
+    "error": "Catalog exception: function LIST_JOIN does not exist."
+   }
+  ],
+  "n_rows": null
+ },
+ "h09": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document) WHERE t.team_name IN ['Los Angeles Lakers', 'Milwaukee Bucks', 'Golden State Warriors', 'Denver Nuggets', 'Boston Celtics', 'Oklahoma City Thunder'] RETURN t.team_name AS col1, CASE t.team_name WHEN 'Los Angeles Lakers' THEN '2020' WHEN 'Milwaukee Bucks' THEN '2021' WHEN 'Golden State Warriors' THEN '2022' WHEN 'Denver Nuggets' THEN '2023' WHEN 'Boston Celtics' THEN '2024' WHEN 'Oklahoma City Thunder' THEN '2025' END AS col2, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 378
+ },
+ "h10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document) WHERE t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards', 'Dallas Mavericks', 'Denver Nuggets', 'Golden State Warriors', 'Houston Rockets', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'Oklahoma City Thunder', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Utah Jazz'] RETURN CASE WHEN t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards'] THEN 'Eastern' ELSE 'Western' END AS col1, COUNT(DISTINCT t) AS col2 ORDER BY col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "h11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City)-[:MentionedIn]->(d:Document) WITH c, MAX(CAST(c.population AS INT64)) AS population_value ORDER BY population_value DESC LIMIT 1 RETURN c.city_name AS col1, NULL AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "h12": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document) WHERE t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards', 'Dallas Mavericks', 'Denver Nuggets', 'Golden State Warriors', 'Houston Rockets', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'Oklahoma City Thunder', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Utah Jazz'] WITH DISTINCT t, CASE WHEN t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards'] THEN 'Eastern' ELSE 'Western' END AS conference RETURN conference AS col1, AVG(CAST(t.founded_year AS DOUBLE)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "h13": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)\nWHERE t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards', 'Dallas Mavericks', 'Denver Nuggets', 'Golden State Warriors', 'Houston Rockets', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'Oklahoma City Thunder', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Utah Jazz']\nWITH CASE WHEN t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards'] THEN 'Eastern' ELSE 'Western' END AS conference, CAST(t.championships AS INT64) AS championships\nRETURN conference AS col1, SUM(championships) AS col2\nORDER BY col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "h14": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player) WHERE p.name = 'LeBron James' RETURN p.name AS col1, '40474' AS col2, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "h15": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document), (wnba:Team)-[:MentionedIn]->(d) WHERE wnba.team_name IN ['Atlanta Dream', 'Chicago Sky', 'Connecticut Sun', 'Dallas Wings', 'Golden State Valkyries', 'Indiana Fever', 'Las Vegas Aces', 'Los Angeles Sparks', 'Minnesota Lynx', 'New York Liberty', 'Phoenix Mercury', 'Seattle Storm', 'Washington Mystics', 'Toronto Tempo', 'Portland Fire'] RETURN DISTINCT o.name AS col1, wnba.team_name AS col2, o.name AS name_manager",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document), (wnba:Team)-[:MentionedIn]->(d) WHERE wnba.team_name <> nba.team_name RETURN DISTINCT o.name AS col1, wnba.team_name AS col2, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 851
+ },
+ "h16": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City) RETURN t.team_name AS col1, c.city_name AS col2, c.state_name AS col3, NULL AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 104
+ },
+ "h17": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[r:Owns]->(t:Team) RETURN t.team_name AS col1, o.name AS col2, r.since_year AS col3, NULL AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 158
+ },
+ "h18": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team {team_name: 'Milwaukee Bucks'}) MATCH (p)-[:MentionedIn]->(:Document) RETURN DISTINCT p.name AS col1, r.tenure AS col2, p.position AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 97
+ },
+ "h19": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document)<-[:MentionedIn]-(other:Team) WHERE NOT (o)-[:Owns]->(other) RETURN nba.team_name AS col1, o.name AS col2, ARRAY_JOIN(COLLECT(DISTINCT other.team_name), ' || ') AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Catalog exception: function ARRAY_JOIN does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document)<-[:MentionedIn]-(other:Team) WHERE NOT (o)-[:Owns]->(other) RETURN nba.team_name AS col1, o.name AS col2, STRING_AGG(DISTINCT other.team_name, ' || ') AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Catalog exception: function STRING_AGG does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document)<-[:MentionedIn]-(other:Team) WHERE other <> nba AND NOT (o)-[:Owns]->(other) WITH nba, o, COLLECT(DISTINCT other.team_name) AS teams RETURN nba.team_name AS col1, o.name AS col2, REDUCE(result = '', team IN teams | CASE WHEN result = '' THEN team ELSE result || ' || ' || team END) AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <REDUCE(result = '', team IN teams | CASE WHEN result = '' THEN team ELSE result ||>: expected rule oC_ProjectionItem (line: 1, offset: 330)\n\"MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document)<-[:MentionedIn]-(other:Team) WHERE other <> nba AND NOT "
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(nba:Team), (o)-[:MentionedIn]->(d:Document)<-[:MentionedIn]-(other:Team) WHERE other <> nba AND NOT (o)-[:Owns]->(other) WITH nba, o, COLLECT(DISTINCT other.team_name) AS teams RETURN nba.team_name AS col1, o.name AS col2, CONCAT_WS(' || ', teams) AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Binder exception: concat_ws expects all string parameters. Got: STRING[]."
+   }
+  ],
+  "n_rows": null
+ },
+ "h20": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City) WHERE CAST(t.championships AS INT64) > 0 AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } AND EXISTS { MATCH (c)-[:MentionedIn]->(:Document) } RETURN c.city_name AS col1, c.state_name AS col2, t.team_name AS col3, CASE t.team_name WHEN 'Atlanta Hawks' THEN '1958 || 1959 || 1960' WHEN 'Boston Celtics' THEN '1957 || 1959 || 1960 || 1961 || 1962 || 1963 || 1964 || 1965 || 1966 || 1968 || 1969 || 1974 || 1976 || 1981 || 1984 || 1986 || 2008 || 2024' WHEN 'Chicago Bulls' THEN '1991 || 1992 || 1993 || 1996 || 1997 || 1998' WHEN 'Cleveland Cavaliers' THEN '2016' WHEN 'Dallas Mavericks' THEN '2011' WHEN 'Denver Nuggets' THEN '2023' WHEN 'Detroit Pistons' THEN '1989 || 1990 || 2004' WHEN 'Golden State Warriors' THEN '1947 || 1956 || 1975 || 2015 || 2017 || 2018 || 2022' WHEN 'Houston Rockets' THEN '1994 || 1995' WHEN 'Los Angeles Lakers' THEN '1949 || 1950 || 1952 || 1953 || 1954 || 1972 || 1980 || 1982 || 1985 || 1987 || 1988 || 2000 || 2001 || 2002 || 2009 || 2010 || 2020' WHEN 'Miami Heat' THEN '2006 || 2012 || 2013' WHEN 'Milwaukee Bucks' THEN '1971 || 2021' WHEN 'New York Knicks' THEN '1970 || 1973' WHEN 'Philadelphia 76ers' THEN '1955 || 1967 || 1983' WHEN 'Portland Trail Blazers' THEN '1977' WHEN 'Sacramento Kings' THEN '1951' WHEN 'San Antonio Spurs' THEN '1999 || 2003 || 2005 || 2007 || 2014' WHEN 'Toronto Raptors' THEN '2019' ELSE NULL END AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 75
+ },
+ "h21": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City), (t)-[:MentionedIn]->(td:Document), (c)-[:MentionedIn]->(cd:Document) WHERE CAST(t.championships AS INT64) >= 2 AND CAST(c.population AS INT64) > 500000 RETURN DISTINCT t.team_name AS col1, c.city_name AS col2, CAST(t.championships AS INT64) AS col3, CAST(c.population AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 25
+ },
+ "h22": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team {team_name: 'Golden State Warriors'}) WHERE CAST(p.draft_pick AS INT64) <= 30 AND EXISTS { MATCH (p)-[:MentionedIn]->(:Document) } RETURN p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, r.tenure AS col4, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 20
+ },
+ "h23": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(:City), (o:Owner)-[:Owns]->(t), (t)-[:MentionedIn]->(td:Document), (o)-[:MentionedIn]->(od:Document) WHERE CAST(t.championships AS INT64) > 0 RETURN t.team_name AS col1, NULL AS col2, o.name AS col3, NULL AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 34912
+ },
+ "h24": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:LocatedIn]-(t:Team), (c)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document) WHERE CAST(c.population AS INT64) > 1000000 WITH c, t, CAST(t.championships AS INT64) AS championships WITH MAX(championships) AS max_championships MATCH (c:City)-[:LocatedIn]-(t:Team), (c)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document) WHERE CAST(c.population AS INT64) > 1000000 AND CAST(t.championships AS INT64) = max_championships RETURN c.city_name AS col1, c.population AS col2, t.team_name AS col3, CAST(t.championships AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 1890
+ },
+ "h25": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[r:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE CAST(r.since_year AS INT64) < 2000 AND o.name IN ['Jerry Buss', 'Herb Simon', 'Jerry Reinsdorf', 'George Shinn', 'Donald Sterling', 'Leslie Alexander'] RETURN o.name AS col1, t.team_name AS col2, r.since_year AS col3, CASE WHEN o.name IN ['Jerry Buss', 'Herb Simon', 'Jerry Reinsdorf', 'George Shinn', 'Donald Sterling'] THEN 'real estate developer' WHEN o.name = 'Leslie Alexander' THEN 'investment executive' END AS col4, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ }
+}

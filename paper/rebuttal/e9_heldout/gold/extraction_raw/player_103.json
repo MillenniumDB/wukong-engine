@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 103,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Indiana Pacers",
+    "Oklahoma City Thunder",
+    "Los Angeles Clippers",
+    "Philadelphia 76ers"
+   ],
+   "quote": "He was selected by the Indiana Pacers with the 10th overall pick of the 2010 NBA draft... He was traded to the Oklahoma City Thunder in 2017, and played two seasons for the Thunder before he was traded to the Los Angeles Clippers in 2019.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "He was selected by the Indiana Pacers with the 10th overall pick of the 2010 NBA draft... He was traded to the Oklahoma City Thunder in 2017, and played two seasons for the Thunder before he was traded to the Los Angeles Clippers in 2019.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2010,
+   "quote": "He was selected by the Indiana Pacers with the 10th overall pick of the 2010 NBA draft",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 10,
+   "quote": "He was selected by the Indiana Pacers with the 10th overall pick of the 2010 NBA draft",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Indiana Pacers",
+   "quote": "He was selected by the Indiana Pacers with the 10th overall pick of the 2010 NBA draft",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "shooting guard",
+   "quote": "He entered the league as a shooting guard but was later moved to the small forward position",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 16655,
+  "output": 470
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "h01": {
+  "type": "Select",
+  "parsed": true,
+  "rows": 175,
+  "unmatched_names": 126,
+  "macro_f1": 0.07479674796747966,
+  "eval_error": null
+ },
+ "h02": {
+  "type": "Select",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h03": {
+  "type": "Select",
+  "parsed": true,
+  "rows": 327,
+  "unmatched_names": 301,
+  "macro_f1": 0.04081632653061224,
+  "eval_error": null
+ },
+ "h04": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 1040,
+  "unmatched_names": 631,
+  "macro_f1": 0.06797445255474452,
+  "eval_error": null
+ },
+ "h05": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 415,
+  "unmatched_names": 0,
+  "macro_f1": 0.02206461780929866,
+  "eval_error": null
+ },
+ "h06": {
+  "type": "Filter",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h07": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 436,
+  "unmatched_names": 378,
+  "macro_f1": 0.022321428571428572,
+  "eval_error": null
+ },
+ "h08": {
+  "type": "Filter",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h09": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 6,
+  "unmatched_names": 0,
+  "macro_f1": 0.45454545454545453,
+  "eval_error": null
+ },
+ "h10": {
+  "type": "Agg",
+  "parsed": true,
+  "rows": 2,
+  "unmatched_names": 0,
+  "macro_f1": 1.0,
+  "eval_error": null
+ },
+ "h11": {
+  "type": "Filter",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h12": {
+  "type": "Agg",
+  "parsed": true,
+  "rows": 2,
+  "unmatched_names": 0,
+  "macro_f1": 0.9999842799998064,
+  "eval_error": null
+ },
+ "h13": {
+  "type": "Agg",
+  "parsed": true,
+  "rows": 2,
+  "unmatched_names": 0,
+  "macro_f1": 0.947289972899729,
+  "eval_error": null
+ },
+ "h14": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 52,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h15": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 13660,
+  "unmatched_names": 12745,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h16": {
+  "type": "Join",
+  "parsed": true,
+  "rows": 142,
+  "unmatched_names": 100,
+  "macro_f1": 0.24561403508771928,
+  "eval_error": null
+ },
+ "h17": {
+  "type": "Join",
+  "parsed": true,
+  "rows": 327,
+  "unmatched_names": 349,
+  "macro_f1": 0.04956268221574344,
+  "eval_error": null
+ },
+ "h18": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 123,
+  "unmatched_names": 106,
+  "macro_f1": 0.036458333333333336,
+  "eval_error": null
+ },
+ "h19": {
+  "type": "Join",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h20": {
+  "type": "Join",
+  "parsed": true,
+  "rows": 67,
+  "unmatched_names": 21,
+  "macro_f1": 0.3275862068965517,
+  "eval_error": null
+ },
+ "h21": {
+  "type": "Join",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h22": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 46,
+  "unmatched_names": 17,
+  "macro_f1": 0.1964285714285714,
+  "eval_error": null
+ },
+ "h23": {
+  "type": "Join",
+  "parsed": true,
+  "rows": 805,
+  "unmatched_names": 79,
+  "macro_f1": 0.0037128712871287127,
+  "eval_error": null
+ },
+ "h24": {
+  "type": "Join",
+  "parsed": false,
+  "rows": 0,
+  "unmatched_names": 0,
+  "macro_f1": 0.0,
+  "eval_error": null
+ },
+ "h25": {
+  "type": "Filter",
+  "parsed": true,
+  "rows": 1,
+  "unmatched_names": 1,
+  "macro_f1": 0.0,
+  "eval_error": null
+ }
+}

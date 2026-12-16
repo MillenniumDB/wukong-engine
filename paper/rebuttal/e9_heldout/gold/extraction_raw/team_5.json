@@ -1,0 +1,52 @@
+{
+ "type": "team",
+ "id": 5,
+ "facts": {
+  "home_arena": {
+   "value": "United Center",
+   "quote": "The Bulls play their home games at the United Center, an arena on Chicago's West Side.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Bulls compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Chicago",
+   "quote": "The Chicago Bulls are an American professional basketball team based in Chicago.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1966,
+   "quote": "The team was founded on January 16, 1966, and played its first game during the 1966–67 NBA season.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 6,
+   "quote": "They are known for having one of the NBA's greatest dynasties, winning six NBA championships between 1991 and 1998 with two three-peats.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1991",
+    "1992",
+    "1993",
+    "1996",
+    "1997",
+    "1998"
+   ],
+   "quote": "The Bulls won their second straight title in 1992 after racking up another franchise record for wins with 67.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 17819,
+  "output": 527
+ }
+}

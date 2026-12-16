@@ -1,0 +1,66 @@
+{
+ "type": "player",
+ "id": 82,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Atlanta Hawks",
+    "Washington Wizards",
+    "Boston Celtics",
+    "Golden State Warriors",
+    "New Orleans Pelicans"
+   ],
+   "quote": "His rights were later traded to the Atlanta Hawks and he joined the team for the 2010 NBA Summer League.\n\nWashington Wizards (2011–2013)\n\nOn February 23, 2011, Crawford was traded to the Washington Wizards along with Maurice Evans and Mike Bibby for Kirk Hinrich and Hilton Armstrong.\n\nBoston Celtics (2013–2014)\n\nOn February 21, 2013, Crawford was traded to the Boston Celtics for Leandro Barbosa and Jason Collins.\n\nGolden State Warriors (2014)\n\nOn January 15, 2014, a three-team trade was completed involving the Boston Celtics, the Golden State Warriors, and the Miami Heat.  The Celtics sent Crawford and MarShon Brooks to the Warriors.\n\nNew Orleans Pelicans (2017–2018)\n\nOn March 6, 2017, Crawford signed a 10-day contract with the New Orleans Pelicans.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 5,
+   "quote": "Washington Wizards (2011–2013)\n\nBoston Celtics (2013–2014)\n\nGolden State Warriors (2014)\n\nNew Orleans Pelicans (2017–2018)",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Crawford was selected by the New Jersey Nets with the 27th overall pick in the 2010 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2010,
+   "quote": "Crawford was selected by the New Jersey Nets with the 27th overall pick in the 2010 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 27,
+   "quote": "Crawford was selected by the New Jersey Nets with the 27th overall pick in the 2010 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New Jersey Nets",
+   "quote": "Crawford was selected by the New Jersey Nets with the 27th overall pick in the 2010 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "In the 2012–13 season, he was moved to point guard when John Wall missed time due to injury.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2014",
+   "quote": "Golden State Warriors (2014)",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 3117,
+  "output": 1020
+ }
+}

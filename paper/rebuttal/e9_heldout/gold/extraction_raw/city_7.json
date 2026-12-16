@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 7,
+ "facts": {
+  "state_or_province": {
+   "value": "Minnesota",
+   "quote": "Minneapolis[a] is a city in and the county seat of Hennepin County, Minnesota, United States.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 429954,
+   "quote": "According to the 2020 US Census, Minneapolis had a population of 429,954.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "According to the 2020 US Census, Minneapolis had a population of 429,954.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Minnesota Timberwolves"
+   ],
+   "quote": "The basketball team Minnesota Timberwolves returned National Basketball Association (NBA) basketball to Minneapolis in 1989, and were followed by Minnesota Lynx in 1999.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 14406,
+  "output": 198
+ }
+}

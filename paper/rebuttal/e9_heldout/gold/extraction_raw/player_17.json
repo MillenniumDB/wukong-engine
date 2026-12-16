@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 17,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Los Angeles Lakers"
+   ],
+   "quote": "As a result, Roberts ended up with the Los Angeles Lakers for the 1976–77 season.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "As a result, Roberts ended up with the Los Angeles Lakers for the 1976–77 season.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 3,
+   "quote": "Roberts was drafted by the Detroit Pistons in the third round of the 1971 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1971,
+   "quote": "Roberts was drafted by the Detroit Pistons in the third round of the 1971 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Detroit Pistons",
+   "quote": "Roberts was drafted by the Detroit Pistons in the third round of the 1971 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1405,
+  "output": 310
+ }
+}

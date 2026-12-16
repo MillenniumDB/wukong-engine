@@ -1,0 +1,12 @@
+llamaindex_s5_r1           6/101 answers inject values: agg_queries_1 agg_queries_3 filter_queries_player_2 join_queries_4 mixed_queries_filter_agg_join_3 mixed_queries_filter_agg_player_4
+llamaindex_s5_r2           8/101 answers inject values: agg_queries_1 agg_queries_8 filter_queries_manager_2 filter_queries_manager_3 filter_queries_player_4 join_queries_4 mixed_queries_filter_agg_join_6 mixed_queries_filter_agg_player_4
+llamaindex_s5_r3          11/101 answers inject values: agg_queries_1 agg_queries_6 filter_queries_manager_3 filter_queries_player_18 filter_queries_player_25 filter_queries_player_26 filter_queries_player_29 filter_queries_player_4 mixed_queries_filter_ag
+neo4j_s5_r1                5/101 answers inject values: agg_queries_1 filter_queries_manager_6 filter_queries_player_18 join_queries_4 mixed_queries_filter_agg_player_4
+neo4j_s5_r2                6/101 answers inject values: agg_queries_1 agg_queries_4 filter_queries_player_12 filter_queries_player_29 mixed_queries_filter_agg_join_9 mixed_queries_filter_agg_player_4
+neo4j_s5_r3                6/101 answers inject values: agg_queries_1 agg_queries_10 agg_queries_4 filter_queries_manager_6 mixed_queries_filter_agg_join_5 mixed_queries_filter_agg_player_4
+ontogpt_s5_r1              1/101 answers inject values: mixed_queries_filter_agg_join_3
+ontogpt_s5_r2              2/101 answers inject values: filter_queries_team_11 mixed_queries_filter_join_10
+ontogpt_s5_r3              1/101 answers inject values: filter_queries_player_4
+wukong_s5_r1               1/101 answers inject values: join_queries_4
+wukong_s5_r2               3/101 answers inject values: filter_queries_manager_5 filter_queries_player_26 mixed_queries_filter_agg_join_6
+wukong_s5_r3               2/101 answers inject values: agg_queries_4 select_queries_city_1

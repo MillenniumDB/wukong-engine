@@ -1,0 +1,60 @@
+
+== LightRAG: 34162 nodes, 44040 edges; typed fields per node: 0 (level 1 = 0 by construction)
+field                   gold  any form  gold form
+nationality              155       151        151
+birth_date               141        81          0
+college                  123       111        111
+draft_year               114       110        110
+draft_pick               107        52          7
+position                  76        56          4
+nba_championships         33        22          9
+founded_year              30        23         23
+population                29        22          0
+state_name                28        28         28
+olympic_gold_medals       26         8          2
+area                      23         2          2
+championships             20        16          7
+fiba_world_cup            19         4          1
+mvp_awards                17        14          0
+own_year                  14        14         14
+TOTAL                    955       714        469   recall any 0.75  gold form 0.49
+
+== GraphRAG: 37917 nodes, 53891 edges; typed fields per node: 0 (level 1 = 0 by construction)
+field                   gold  any form  gold form
+nationality              155       150        150
+birth_date               141        99          0
+college                  123       105        105
+draft_year               114       110        110
+draft_pick               107        51          7
+position                  76        61          9
+nba_championships         33        25         17
+founded_year              30        25         25
+population                29        16          0
+state_name                28        28         28
+olympic_gold_medals       26         8          2
+area                      23         1          1
+championships             20        19          7
+fiba_world_cup            19         3          0
+mvp_awards                17        15          3
+own_year                  14        13         13
+TOTAL                    955       729        477   recall any 0.76  gold form 0.50
+
+== KGGen: 21429 nodes, 20475 edges; typed fields per node: 0 (level 1 = 0 by construction)
+field                   gold  any form  gold form
+nationality              155       100        100
+birth_date               141        54          0
+college                  123       104        104
+draft_year               114        80         80
+draft_pick               107        38          1
+position                  76        39          3
+nba_championships         33         6          0
+founded_year              30        19         19
+population                29         1          0
+state_name                28        28         28
+olympic_gold_medals       26         1          1
+area                      23         0          0
+championships             20         5          2
+fiba_world_cup            19         2          0
+mvp_awards                17         7          0
+own_year                  14         4          4
+TOTAL                    955       488        342   recall any 0.51  gold form 0.36

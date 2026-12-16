@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 8,
+ "facts": {
+  "state_or_province": {
+   "value": "Florida",
+   "quote": "Miami,[b] officially the City of Miami, is a coastal city in the U.S. state of Florida and the county seat of Miami-Dade County in South Florida.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 442241,
+   "quote": "With a population of 442,241 as of the 2020 census, Miami is the second-most populous city in Florida after Jacksonville.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "With a population of 442,241 as of the 2020 census, Miami is the second-most populous city in Florida after Jacksonville.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Miami Heat"
+   ],
+   "quote": "Miami's main five sports teams are Inter Miami CF of Major League Soccer (MLS), the Miami Dolphins of the National Football League (NFL), the Miami Heat of the National Basketball Association (NBA), the Miami Marlins of Major League Baseball (MLB), and the Florida Panthers of the National Hockey League (NHL).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 13536,
+  "output": 211
+ }
+}

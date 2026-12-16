@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 2,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Dallas Mavericks",
+    "Washington Bullets",
+    "Denver Nuggets",
+    "San Antonio Spurs",
+    "Philadelphia 76ers",
+    "Los Angeles Lakers"
+   ],
+   "quote": "he went on to have a productive 9-year NBA career, playing for the Mavericks (1981–86), Washington Bullets (1986–87), Denver Nuggets (1987–89), San Antonio Spurs (1989), Philadelphia 76ers (1989–1990) and Los Angeles Lakers (1990).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "he went on to have a productive 9-year NBA career, playing for the Mavericks (1981–86), Washington Bullets (1986–87), Denver Nuggets (1987–89), San Antonio Spurs (1989), Philadelphia 76ers (1989–1990) and Los Angeles Lakers (1990).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "He was then selected by the Dallas Mavericks in the second round of the 1981 NBA draft (24th overall pick)",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1981,
+   "quote": "He was then selected by the Dallas Mavericks in the second round of the 1981 NBA draft (24th overall pick)",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 24,
+   "quote": "He was then selected by the Dallas Mavericks in the second round of the 1981 NBA draft (24th overall pick)",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Dallas Mavericks",
+   "quote": "He was then selected by the Dallas Mavericks in the second round of the 1981 NBA draft (24th overall pick)",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 8729,
+   "quote": "He concluded his NBA career in 1990 with 8,729 career points, 3,167 career rebounds, and 1,124 career assists.",
+   "quote_found": true
+  },
+  "position": {
+   "value": "forward",
+   "quote": "A 6'7\" forward, Vincent played at Michigan State University under coach, Jud Heathcote",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1107,
+  "output": 494
+ }
+}

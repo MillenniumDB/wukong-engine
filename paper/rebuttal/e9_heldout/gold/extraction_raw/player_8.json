@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 8,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Dallas Mavericks",
+    "New York Knicks",
+    "Vancouver Grizzlies",
+    "Boston Celtics",
+    "Indiana Pacers",
+    "Milwaukee Bucks"
+   ],
+   "quote": "He was undrafted in the 1996 NBA draft, but caught on as a free agent with the Dallas Mavericks, where he spent four seasons and averaged a career-high 12.8 points per game in 1999–2000. He later played for the New York Knicks, Vancouver Grizzlies, Boston Celtics, Indiana Pacers and Milwaukee Bucks, averaging 7.5 points per game throughout his nine-year NBA career.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "He was undrafted in the 1996 NBA draft, but caught on as a free agent with the Dallas Mavericks, where he spent four seasons and averaged a career-high 12.8 points per game in 1999–2000. He later played for the New York Knicks, Vancouver Grizzlies, Boston Celtics, Indiana Pacers and Milwaukee Bucks, averaging 7.5 points per game throughout his nine-year NBA career.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 917,
+  "output": 500
+ }
+}

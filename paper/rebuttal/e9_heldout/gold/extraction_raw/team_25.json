@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 25,
+ "facts": {
+  "home_arena": {
+   "value": "Moda Center",
+   "quote": "The Trail Blazers play their home games in the Moda Center, a multipurpose arena which is located in Portland's Rose Quarter, northeast of downtown.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Trail Blazers compete in the National Basketball Association (NBA) as a member of the Northwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Portland",
+   "quote": "The Portland Trail Blazers (colloquially known as the Blazers) are an American professional basketball team based in Portland, Oregon.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1970,
+   "quote": "The franchise entered the league as an expansion team in 1970",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "The team has advanced to the NBA Finals three times, winning the NBA championship once in 1977.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1977"
+   ],
+   "quote": "The team has advanced to the NBA Finals three times, winning the NBA championship once in 1977.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Jody Allen"
+   ],
+   "quote": "Jody Allen as head of estate serves as the team's chairman",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 14778,
+  "output": 359
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 68,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Oklahoma City Thunder",
+    "Charlotte Bobcats",
+    "Boston Celtics"
+   ],
+   "quote": "After that short stint, he was recalled by the Oklahoma City Thunder and made his NBA debut on April 5, 2009, against the Indiana Pacers. ... On February 24, 2011, White and Morris Peterson were traded to the Charlotte Bobcats for Nazr Mohammed. ... On February 28, 2013, White signed a 10-day contract with the Boston Celtics.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "After that short stint, he was recalled by the Oklahoma City Thunder and made his NBA debut on April 5, 2009, against the Indiana Pacers. ... On February 24, 2011, White and Morris Peterson were traded to the Charlotte Bobcats for Nazr Mohammed. ... On February 28, 2013, White signed a 10-day contract with the Boston Celtics.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "he was selected in the first round of the 2008 NBA draft.",
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2008,
+   "quote": "he was selected in the first round of the 2008 NBA draft.",
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": 29,
+   "quote": "White was drafted with the 29th pick of the 2008 NBA draft by the Detroit Pistons",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Detroit Pistons",
+   "quote": "White was drafted with the 29th pick of the 2008 NBA draft by the Detroit Pistons",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "he played the power forward position.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1908,
+  "output": 731
+ }
+}

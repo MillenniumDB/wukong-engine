@@ -1,0 +1,56 @@
+{
+ "type": "team",
+ "id": 10,
+ "facts": {
+  "home_arena": {
+   "value": "Chase Center",
+   "quote": "The club plays its home games at the Chase Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Warriors compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "San Francisco",
+   "quote": "The Golden State Warriors are an American professional basketball team based in San Francisco.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1946,
+   "quote": "Founded in 1946 in Philadelphia, the Warriors moved to the San Francisco Bay Area in 1962 and took the city's name before changing its geographic moniker to Golden State in 1971.[a][b]",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 7,
+   "quote": "On June 16, 2022, the team won their seventh NBA title, beating the Boston Celtics 4–2.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1947",
+    "1956",
+    "1975",
+    "2015",
+    "2017",
+    "2018",
+    "2022"
+   ],
+   "quote": "The Warriors won the inaugural Basketball Association of America (BAA) championship in 1947,[c] and won again in 1956, led by Hall of Fame trio Paul Arizin, Tom Gola, and Neil Johnston. ... In 1975, star players Barry and Jamaal Wilkes powered the Warriors to their third championship, widely considered one of the biggest upsets in NBA history. ... the team returned to championship glory in 2015 ... the team won back-to-back championships in 2017 and 2018 ... they defeated the Boston Celtics in the 2022 Finals.",
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Joe Lacob",
+    "Peter Guber"
+   ],
+   "quote": "On July 15, 2010, owner Chris Cohan sold the Warriors to Peter Guber of Mandalay Entertainment and his partner Joe Lacob for a then-record $450 million.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15312,
+  "output": 394
+ }
+}

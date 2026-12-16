@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 10,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Boston Celtics",
+    "San Diego Rockets",
+    "Milwaukee Bucks",
+    "Kansas City Kings",
+    "Philadelphia 76ers",
+    "New Orleans Jazz"
+   ],
+   "quote": "He played in the NBA from 1966 to 1975 as a member of the Boston Celtics, San Diego Rockets, Milwaukee Bucks, Kansas City Kings, Philadelphia 76ers and New Orleans Jazz.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "He played in the NBA from 1966 to 1975 as a member of the Boston Celtics, San Diego Rockets, Milwaukee Bucks, Kansas City Kings, Philadelphia 76ers and New Orleans Jazz.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward/center",
+   "quote": "As 6'8\" power forward/center at the University of Connecticut, Kimball averaged 18.4 points and 17.9 rebounds over three seasons.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 845,
+  "output": 354
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 36,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia Warriors",
+    "Chicago Bulls",
+    "Cincinnati Royals",
+    "Milwaukee Bucks"
+   ],
+   "quote": "Rodgers was a territorial pick of the Philadelphia Warriors in the 1958 NBA draft.\n\nRodgers was traded on September 7, 1966, to the expansion Chicago Bulls for Jim King, Jeff Mullins and cash.\n\nFour games into the 1967–68 season, Rodgers was traded to the Cincinnati Royals, joining Oscar Robertson in the backcourt.\n\nThe next season, Rodgers was left unprotected by the Royals in the NBA expansion draft, and he was selected by new Milwaukee Bucks.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "Rodgers was a territorial pick of the Philadelphia Warriors in the 1958 NBA draft.\n\nRodgers was traded on September 7, 1966, to the expansion Chicago Bulls for Jim King, Jeff Mullins and cash.\n\nFour games into the 1967–68 season, Rodgers was traded to the Cincinnati Royals, joining Oscar Robertson in the backcourt.\n\nThe next season, Rodgers was left unprotected by the Royals in the NBA expansion draft, and he was selected by new Milwaukee Bucks.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1958,
+   "quote": "Rodgers was a territorial pick of the Philadelphia Warriors in the 1958 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Philadelphia Warriors",
+   "quote": "Rodgers was a territorial pick of the Philadelphia Warriors in the 1958 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": "1968–1970",
+   "quote": "The next season, Rodgers was left unprotected by the Royals in the NBA expansion draft, and he was selected by new Milwaukee Bucks. Rodgers joined the Bucks for his two final NBA seasons, playing alongside rookie Kareem Abdul-Jabbar and helping the Bucks to their first playoff berth and first playoff series victory during the 1970 NBA playoffs.",
+   "quote_found": true
+  },
+  "warriors_tenure": {
+   "value": "1959–1965",
+   "quote": "Rodgers played alongside Chamberlain with the Warriors from 1959 through 1964, and parts of the 1964–65 season.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 1480,
+  "output": 893
+ }
+}

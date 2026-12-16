@@ -1,0 +1,47 @@
+{
+ "type": "team",
+ "id": 13,
+ "facts": {
+  "home_arena": {
+   "value": "Intuit Dome",
+   "quote": "The team will play at Intuit Dome beginning with the 2024–25 NBA season.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Clippers compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Los Angeles",
+   "quote": "The deal also included a stipulation that Steve Ballmer would keep the Clippers in Los Angeles.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1970,
+   "quote": "The franchise was founded as the Buffalo Braves in 1970 as an expansion team.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 0,
+   "quote": "To date, they are the oldest franchise in North American professional sports to have never played in a championship game.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Steve Ballmer"
+   ],
+   "quote": "The NBA installed former Citigroup and Time Warner chairman Richard Parsons as the interim CEO of the team on May 9, prior to allowing Steve Ballmer, a former CEO of Microsoft, to purchase the team for $2 billion.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15010,
+  "output": 384
+ }
+}

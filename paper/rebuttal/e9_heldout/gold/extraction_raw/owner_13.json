@@ -1,0 +1,57 @@
+{
+ "type": "owner",
+ "id": 13,
+ "facts": {
+  "nba_team": {
+   "value": "Philadelphia 76ers",
+   "quote": "Joshua Jordan Harris (born December 1964) is an American investor, sports team owner, and philanthropist. He is a co-founder of the private equity firm Apollo Global Management and managing partner of the NBA's Philadelphia 76ers, the NHL's New Jersey Devils, and the NFL's Washington Commanders.",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "private equity and finance",
+   "quote": "He is a co-founder of the private equity firm Apollo Global Management",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 9,
+   "quote": "He has an estimated net worth of around US$9 billion.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "He has an estimated net worth of around US$9 billion.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [
+    "New Jersey Devils",
+    "Washington Commanders",
+    "Crystal Palace",
+    "Joe Gibbs Racing",
+    "Delaware Blue Coats",
+    "Utica Comets"
+   ],
+   "quote": "He is a co-founder of the private equity firm Apollo Global Management and managing partner of the NBA's Philadelphia 76ers, the NHL's New Jersey Devils, and the NFL's Washington Commanders. Harris is also a general partner of the English football club Crystal Palace and holds a minority stake in Joe Gibbs Racing.",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 2011,
+   "quote": "Those talks led to the pair forming an investment group that, in 2011, bought the Philadelphia 76ers of the National Basketball Association (NBA) from Comcast Spectacor for $280 million.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "Joshua Jordan Harris (born December 1964) is an American investor, sports team owner, and philanthropist.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 4071,
+  "output": 563
+ }
+}

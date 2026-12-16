@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 4,
+ "facts": {
+  "state_or_province": {
+   "value": "Texas",
+   "quote": "Dallas (/ˈdæləs/) is a city in the U.S. state of Texas",
+   "quote_found": true
+  },
+  "population": {
+   "value": 1304379,
+   "quote": "With a 2020 census population of 1,304,379",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "With a 2020 census population of 1,304,379",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Dallas Mavericks"
+   ],
+   "quote": "Downtown Dallas is home to two major league sports teams that play at the American Airlines Center: the Dallas Mavericks (NBA), who won the NBA Championship in 2011",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 18610,
+  "output": 142
+ }
+}

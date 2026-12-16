@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 113,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Los Angeles Lakers"
+   ],
+   "quote": "Austin Tyler Reaves (born May 29, 1998) is an American professional basketball player for the Los Angeles Lakers of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "Austin Tyler Reaves (born May 29, 1998) is an American professional basketball player for the Los Angeles Lakers of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 4039,
+  "output": 365
+ }
+}

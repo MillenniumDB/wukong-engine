@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 43,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Milwaukee Hawks"
+   ],
+   "quote": "He was drafted by the Milwaukee Hawks in the 1953 NBA draft and played with the team that season.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He was drafted by the Milwaukee Hawks in the 1953 NBA draft and played with the team that season.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1953,
+   "quote": "He was drafted by the Milwaukee Hawks in the 1953 NBA draft and played with the team that season.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Milwaukee Hawks",
+   "quote": "He was drafted by the Milwaukee Hawks in the 1953 NBA draft and played with the team that season.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "forward",
+   "quote": "Eugene Walter Dyker (February 17, 1930 – January 24, 1966) was an American basketball forward in the National Basketball Association.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 700,
+  "output": 354
+ }
+}

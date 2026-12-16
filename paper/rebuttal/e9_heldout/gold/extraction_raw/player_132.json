@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 132,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Golden State Warriors"
+   ],
+   "quote": "Jonathan Malangu Kuminga (born October 6, 2002) is a Congolese professional basketball player for the Golden State Warriors of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "Jonathan Malangu Kuminga (born October 6, 2002) is a Congolese professional basketball player for the Golden State Warriors of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2021,
+   "quote": "The Warriors selected Kuminga with the seventh overall pick in the 2021 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 7,
+   "quote": "The Golden State Warriors drafted Kuminga as the 7th pick in the 2021 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Golden State Warriors",
+   "quote": "The Golden State Warriors drafted Kuminga as the 7th pick in the 2021 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "small forward",
+   "quote": "A consensus five-star recruit and the top small forward in the 2021 class, he chose to forgo his college eligibility and reclassify to the 2020 class to join the NBA G League Ignite.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2021–present",
+   "quote": "On August 3, 2021, he signed with the Warriors.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 3112,
+  "output": 537
+ }
+}

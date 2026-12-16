@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 111,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "San Antonio Spurs"
+   ],
+   "quote": "Victor Wembanyama ... is a French professional basketball player for the San Antonio Spurs of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "Victor Wembanyama ... is a French professional basketball player for the San Antonio Spurs of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2023,
+   "quote": "On 22 June 2023, Wembanyama was selected by the San Antonio Spurs with the first overall pick in the 2023 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "On 22 June 2023, Wembanyama was selected by the San Antonio Spurs with the first overall pick in the 2023 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "San Antonio Spurs",
+   "quote": "On 22 June 2023, Wembanyama was selected by the San Antonio Spurs with the first overall pick in the 2023 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 13458,
+  "output": 374
+ }
+}

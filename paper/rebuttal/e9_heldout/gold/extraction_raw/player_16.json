@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 16,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers"
+   ],
+   "quote": "On December 9, 2011, Thompson signed with the Cleveland Cavaliers. On February 6, 2012, he was waived by the Cavaliers after just five games.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "On December 9, 2011, Thompson signed with the Cleveland Cavaliers. On February 6, 2012, he was waived by the Cavaliers after just five games.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 2129,
+  "output": 348
+ }
+}

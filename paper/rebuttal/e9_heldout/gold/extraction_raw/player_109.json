@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 109,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Toronto Raptors",
+    "New York Knicks"
+   ],
+   "quote": "On 22 June 2017, he was selected with the 23rd overall pick in the 2017 NBA draft by the Toronto Raptors.\n\nOn 30 December 2023, Anunoby, along with Precious Achiuwa and Malachi Flynn were traded to the New York Knicks in exchange for RJ Barrett, Immanuel Quickley and a second-round pick.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "On 22 June 2017, he was selected with the 23rd overall pick in the 2017 NBA draft by the Toronto Raptors.\n\nOn 30 December 2023, Anunoby, along with Precious Achiuwa and Malachi Flynn were traded to the New York Knicks in exchange for RJ Barrett, Immanuel Quickley and a second-round pick.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2017,
+   "quote": "On 22 June 2017, he was selected with the 23rd overall pick in the 2017 NBA draft by the Toronto Raptors.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 23,
+   "quote": "On 22 June 2017, he was selected with the 23rd overall pick in the 2017 NBA draft by the Toronto Raptors.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Toronto Raptors",
+   "quote": "On 22 June 2017, he was selected with the 23rd overall pick in the 2017 NBA draft by the Toronto Raptors.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 3125,
+  "output": 473
+ }
+}

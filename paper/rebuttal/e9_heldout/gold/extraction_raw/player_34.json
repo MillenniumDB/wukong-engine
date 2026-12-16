@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 34,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "San Antonio Spurs",
+    "Sacramento Kings",
+    "New Jersey Nets",
+    "Indiana Pacers",
+    "Los Angeles Clippers",
+    "Boston Celtics"
+   ],
+   "quote": "Schintzius was selected in the first round of the 1990 NBA draft (24th overall) by the San Antonio Spurs, but chronic back problems reduced his effectiveness, and he played for six different NBA teams over ten seasons in the league, mainly as a reserve player.\n\nThe San Antonio Spurs selected him in the first round (twenty-fourth pick overall) of the 1990 NBA draft. He injured his back during his rookie season and was traded to the Sacramento Kings for Antoine Carr on September 23, 1991. The Kings waived Schintzius during the 1991–92 season, and the New Jersey Nets signed him on October 1, 1992.\n\nHe spent three seasons with the New Jersey Nets, a year with the Indiana Pacers, and then a year with the Los Angeles Clippers. Schintzius only played 15 games with the Clippers but did post 15 points in a loss against the Bullets on January 10, 1997. This game also featured the only three point make of Schintzius' NBA career.  After missing the entire 1997–98 season due to injury, he played 16 games with the Boston Celtics in 1998–99 before retiring from the NBA.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "Schintzius was selected in the first round of the 1990 NBA draft (24th overall) by the San Antonio Spurs, but chronic back problems reduced his effectiveness, and he played for six different NBA teams over ten seasons in the league, mainly as a reserve player.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "The San Antonio Spurs selected him in the first round (twenty-fourth pick overall) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1990,
+   "quote": "The San Antonio Spurs selected him in the first round (twenty-fourth pick overall) of the 1990 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 24,
+   "quote": "Schintzius was selected in the first round of the 1990 NBA draft (24th overall) by the San Antonio Spurs",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "San Antonio Spurs",
+   "quote": "Schintzius was selected in the first round of the 1990 NBA draft (24th overall) by the San Antonio Spurs",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "He was born in Brandon, Florida and attended the University of Florida, where he helped lead the Florida Gators men's basketball program to its first three NCAA tournament appearances as an all-conference center.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 2676,
+  "output": 708
+ }
+}

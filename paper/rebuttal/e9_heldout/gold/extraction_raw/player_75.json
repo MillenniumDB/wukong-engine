@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 75,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Houston Rockets",
+    "Denver Nuggets"
+   ],
+   "quote": "On 23 September 2014, Papanikolaou signed with the Houston Rockets. On 20 July 2015, the Rockets traded Papanikolaou, Joey Dorsey, Nick Johnson, Pablo Prigioni, a 2016 first-round draft pick, and cash considerations to the Denver Nuggets, in exchange for Ty Lawson and a 2017 second-round draft pick.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "On 23 September 2014, Papanikolaou signed with the Houston Rockets. On 20 July 2015, the Rockets traded Papanikolaou, Joey Dorsey, Nick Johnson, Pablo Prigioni, a 2016 first-round draft pick, and cash considerations to the Denver Nuggets, in exchange for Ty Lawson and a 2017 second-round draft pick.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "On 28 June 2012, Papanikolaou was selected with the 48th overall pick in the 2012 NBA draft by the New York Knicks.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2012,
+   "quote": "On 28 June 2012, Papanikolaou was selected with the 48th overall pick in the 2012 NBA draft by the New York Knicks.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 48,
+   "quote": "On 28 June 2012, Papanikolaou was selected with the 48th overall pick in the 2012 NBA draft by the New York Knicks.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "On 28 June 2012, Papanikolaou was selected with the 48th overall pick in the 2012 NBA draft by the New York Knicks.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "small forward",
+   "quote": "Standing at 2.04 m (6'8 1⁄2\"), he plays at the small forward position.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 2230,
+  "output": 530
+ }
+}

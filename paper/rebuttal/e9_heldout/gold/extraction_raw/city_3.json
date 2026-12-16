@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 3,
+ "facts": {
+  "state_or_province": {
+   "value": "Indiana",
+   "quote": "Indianapolis is the capital and most populous city of the U.S. state of Indiana",
+   "quote_found": false
+  },
+  "population": {
+   "value": 887642,
+   "quote": "At the 2020 census, Indianapolis had a population of 887,642 and a population density of 2,455 people per square mile (948/km2).",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "At the 2020 census, Indianapolis had a population of 887,642 and a population density of 2,455 people per square mile (948/km2).",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Indiana Pacers"
+   ],
+   "quote": "Founded in 1967, the Indiana Pacers began in the American Basketball Association (ABA), joining the National Basketball Association (NBA) when the leagues merged in 1976.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 18028,
+  "output": 181
+ }
+}

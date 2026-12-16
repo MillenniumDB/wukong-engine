@@ -1,0 +1,65 @@
+{
+ "type": "team",
+ "id": 14,
+ "facts": {
+  "home_arena": {
+   "value": "Crypto.com Arena",
+   "quote": "The Lakers play their home games at Crypto.com Arena, an arena they share with the Los Angeles Sparks of the Women's National Basketball Association, and the Los Angeles Kings of the National Hockey League.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Lakers compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Los Angeles",
+   "quote": "The Los Angeles Lakers are an American professional basketball team based in Los Angeles.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1946,
+   "quote": "The franchise began in 1946 as the Detroit Gems of the National Basketball League (NBL).",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 17,
+   "quote": "The Lakers are one of the most successful teams in the history of the NBA with 17 championships, the second most in the league behind the Boston Celtics.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1949",
+    "1950",
+    "1952",
+    "1953",
+    "1954",
+    "1972",
+    "1980",
+    "1982",
+    "1985",
+    "1987",
+    "1988",
+    "2000",
+    "2001",
+    "2002",
+    "2009",
+    "2010",
+    "2020"
+   ],
+   "quote": "The Lakers have won 17 NBA titles and have appeared in the NBA Finals 15 other times.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Jeanie Buss"
+   ],
+   "quote": "His controlling ownership of the team passed to his six children via a trust, with each child receiving an equal vote. Buss' succession plan had daughter Jeanie Buss assume his title as the Lakers' governor as well as its team representative at NBA Board of Governors meetings.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16434,
+  "output": 693
+ }
+}

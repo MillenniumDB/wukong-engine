@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 40,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia Warriors"
+   ],
+   "quote": "He then played one season (1957–1958) in the National Basketball Association as a member of the Philadelphia Warriors, averaging 2.0 points per game.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He then played one season (1957–1958) in the National Basketball Association as a member of the Philadelphia Warriors, averaging 2.0 points per game.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "forward",
+   "quote": "A 6'4\" forward from Stanford University, Walsh competed at the 1956 Summer Olympics, where he won a gold medal with the United States national basketball team.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "1957–1958",
+   "quote": "He then played one season (1957–1958) in the National Basketball Association as a member of the Philadelphia Warriors, averaging 2.0 points per game.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 757,
+  "output": 339
+ }
+}

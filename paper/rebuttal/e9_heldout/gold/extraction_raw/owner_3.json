@@ -1,0 +1,50 @@
+{
+ "type": "owner",
+ "id": 3,
+ "facts": {
+  "nba_team": {
+   "value": "Los Angeles Clippers",
+   "quote": "He is the owner of the Los Angeles Clippers of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "net_worth_billion_usd": {
+   "value": 157.2,
+   "quote": "Ballmer's $157.2 billion net worth, mostly in Microsoft stock, exceeded Gates's $156.7 billion, which is diversified and heavily donated to philanthropy.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "Ballmer's $157.2 billion net worth, mostly in Microsoft stock, exceeded Gates's $156.7 billion, which is diversified and heavily donated to philanthropy.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "acquisition_year": {
+   "value": 2014,
+   "quote": "After a California court confirmed the authority of Shelly Sterling to sell the team, it was announced on August 12, 2014, that Ballmer would become the Los Angeles Clippers owner.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "Steven Anthony Ballmer (/ˈbɔːlmər/; March 24, 1956) is an American businessman and investor who was the chief executive officer of Microsoft from 2000 to 2014.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 5661,
+  "output": 499
+ }
+}

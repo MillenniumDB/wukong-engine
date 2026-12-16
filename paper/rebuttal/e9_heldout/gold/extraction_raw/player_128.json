@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 128,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Chicago Bulls",
+    "Washington Wizards"
+   ],
+   "quote": "Jordan joined the Bulls in 1984 as the third overall draft pick ... Jordan retired for the second time in January 1999, returning for two more NBA seasons from 2001 to 2003 as a member of the Washington Wizards.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "Jordan joined the Bulls in 1984 as the third overall draft pick ... Jordan retired for the second time in January 1999, returning for two more NBA seasons from 2001 to 2003 as a member of the Washington Wizards.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1984,
+   "quote": "The Chicago Bulls selected Jordan with the third overall pick of the 1984 NBA draft after Hakeem Olajuwon (Houston Rockets) and Sam Bowie (Portland Trail Blazers).",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 3,
+   "quote": "The Chicago Bulls selected Jordan with the third overall pick of the 1984 NBA draft after Hakeem Olajuwon (Houston Rockets) and Sam Bowie (Portland Trail Blazers).",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Chicago Bulls",
+   "quote": "The Chicago Bulls selected Jordan with the third overall pick of the 1984 NBA draft after Hakeem Olajuwon (Houston Rockets) and Sam Bowie (Portland Trail Blazers).",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 32292,
+   "quote": "He scored 32,292 points in the regular season, placing him fifth on the NBA all-time scoring list behind LeBron James, Kareem Abdul-Jabbar, Karl Malone, and Bryant.",
+   "quote_found": true
+  },
+  "position": {
+   "value": "shooting guard",
+   "quote": "Jordan was a shooting guard who could also play as a small forward, the position he would primarily play during his second return to professional basketball with the Washington Wizards, and as a point guard.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 21187,
+  "output": 885
+ }
+}

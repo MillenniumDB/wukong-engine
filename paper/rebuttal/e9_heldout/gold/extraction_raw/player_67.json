@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 67,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Oklahoma City Thunder",
+    "Detroit Pistons"
+   ],
+   "quote": "Oklahoma City Thunder (2018–2021)\n\nDiallo at the 2018 NBA Summer League On June 21, 2018, Diallo was selected with the 45th pick in the 2018 NBA draft by the Brooklyn Nets. His draft rights were subsequently traded to the Charlotte Hornets, and then to the Oklahoma City Thunder.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "Oklahoma City Thunder (2018–2021)\n\nDetroit Pistons (2021–2023)",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2018,
+   "quote": "On June 21, 2018, Diallo was selected with the 45th pick in the 2018 NBA draft by the Brooklyn Nets.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 45,
+   "quote": "On June 21, 2018, Diallo was selected with the 45th pick in the 2018 NBA draft by the Brooklyn Nets.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Brooklyn Nets",
+   "quote": "On June 21, 2018, Diallo was selected with the 45th pick in the 2018 NBA draft by the Brooklyn Nets.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1977,
+  "output": 554
+ }
+}

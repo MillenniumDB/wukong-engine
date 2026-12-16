@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 95,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia 76ers",
+    "Dallas Mavericks"
+   ],
+   "quote": "Davis was selected with the 21st pick of the first round of the 1980 NBA draft by the Philadelphia 76ers. In his only NBA season (1980–81), he played one game each for the Sixers and the Dallas Mavericks, tallying a total of 3 points and 4 rebounds.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "In his only NBA season (1980–81), he played one game each for the Sixers and the Dallas Mavericks, tallying a total of 3 points and 4 rebounds.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Davis was selected with the 21st pick of the first round of the 1980 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1980,
+   "quote": "Davis was selected with the 21st pick of the first round of the 1980 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 21,
+   "quote": "Davis was selected with the 21st pick of the first round of the 1980 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Philadelphia 76ers",
+   "quote": "Davis was selected with the 21st pick of the first round of the 1980 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 3,
+   "quote": "In his only NBA season (1980–81), he played one game each for the Sixers and the Dallas Mavericks, tallying a total of 3 points and 4 rebounds.",
+   "quote_found": true
+  },
+  "position": {
+   "value": "forward",
+   "quote": "He was a 6'7\" (201 cm) 205 lb (93 kg) forward and played collegiately at Tennessee State University.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 775,
+  "output": 493
+ }
+}

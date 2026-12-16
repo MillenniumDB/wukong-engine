@@ -1,0 +1,47 @@
+{
+ "type": "team",
+ "id": 19,
+ "facts": {
+  "home_arena": {
+   "value": "Smoothie King Center",
+   "quote": "The team plays its home games at the Smoothie King Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Pelicans compete in the National Basketball Association (NBA) as a member of the Southwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "New Orleans",
+   "quote": "The New Orleans Pelicans are an American professional basketball team based in New Orleans.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 2002,
+   "quote": "The Pelicans were established as the New Orleans Hornets in the 2002–03 season when George Shinn, then owner of the Charlotte Hornets, relocated the franchise to New Orleans.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "championship_years": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Gayle Benson"
+   ],
+   "quote": "Ownership of the Pelicans and the Saints were transferred to Benson's widow, Gayle Benson.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 7461,
+  "output": 308
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 3,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Denver Nuggets"
+   ],
+   "quote": "He played for the Nuggets during 2017 NBA Summer League.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He played for the Nuggets during 2017 NBA Summer League.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2015,
+   "quote": "On 25 June 2015, Radičević was drafted with the 57th overall pick of the 2015 NBA draft by the Denver Nuggets.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 57,
+   "quote": "On 25 June 2015, Radičević was drafted with the 57th overall pick of the 2015 NBA draft by the Denver Nuggets.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Denver Nuggets",
+   "quote": "On 25 June 2015, Radičević was drafted with the 57th overall pick of the 2015 NBA draft by the Denver Nuggets.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Standing at 6 ft 5 in (1.96 m), he plays at the point guard position.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1199,
+  "output": 384
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 1,
+ "facts": {
+  "home_arena": {
+   "value": "State Farm Arena",
+   "quote": "The team plays its home games at State Farm Arena.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Hawks compete in the National Basketball Association (NBA) as a member of the Southeast Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Atlanta",
+   "quote": "The Atlanta Hawks are an American professional basketball team based in Atlanta.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1946,
+   "quote": "The origins of the Atlanta Hawks can be traced back to the Buffalo Bisons franchise, which was founded in 1946.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "The franchise's lone NBA championship, as well as all four NBA Finals appearances, occurred when the team was based in St. Louis.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1958"
+   ],
+   "quote": "In 1958, after tallying their first winning record, they again advanced to the Finals, where they avenged their defeat against the Celtics from the previous year, winning the series 4–2 and giving the Hawks their first and only NBA Championship.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Tony Ressler"
+   ],
+   "quote": "On April 22, 2015, Atlanta Spirit reached a tentative agreement to sell the franchise to a group led by billionaire Tony Ressler (with Grant Hill, Steven Price, Rick Schnall, Sara Blakely, Jesse Itzler and Ressler's wife Jami Gertz holding minority stakes) for $850 million; the sale was approved by the NBA Board of Governors on June 24, 2015.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 9971,
+  "output": 400
+ }
+}

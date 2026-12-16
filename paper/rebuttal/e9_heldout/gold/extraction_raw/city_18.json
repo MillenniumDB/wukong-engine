@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 18,
+ "facts": {
+  "state_or_province": {
+   "value": "Arizona",
+   "quote": "Phoenix (/ˈfiːnɪks/ ⓘ FEE-niks) is the capital and most populous city of the U.S. state of Arizona, with 1,662,607 residents as of 2024.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 1608139,
+   "quote": "As of 2020, Phoenix was the fifth most populous city in the United States, with the census bureau placing its population at 1,608,139, edging out Philadelphia with a population of 1,567,872.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "As of 2020, Phoenix was the fifth most populous city in the United States, with the census bureau placing its population at 1,608,139, edging out Philadelphia with a population of 1,567,872.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Phoenix Suns"
+   ],
+   "quote": "The Phoenix Suns were the first major sports team in Phoenix, being granted a National Basketball Association (NBA) franchise in 1968.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 18320,
+  "output": 297
+ }
+}

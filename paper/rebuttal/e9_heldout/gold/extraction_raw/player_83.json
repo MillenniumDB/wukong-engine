@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 83,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "San Antonio Spurs"
+   ],
+   "quote": "The Spurs later signed him as a free agent. During the 1991-92 NBA season, Copa averaged 1.5 points and 1.1 rebounds in 33 total games played.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "The Spurs later signed him as a free agent. During the 1991-92 NBA season, Copa averaged 1.5 points and 1.1 rebounds in 33 total games played.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1029,
+  "output": 406
+ }
+}

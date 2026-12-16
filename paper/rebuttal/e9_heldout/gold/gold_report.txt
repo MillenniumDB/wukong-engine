@@ -1,0 +1,41 @@
+city    census_year                quote                29
+city    nba_teams                  quote                29
+city    population                 quote                29
+city    state_or_province          quote                25
+city    state_or_province          value in text        3
+owner   acquisition_year           quote                15
+owner   billionaire                no (needs no quote)  4
+owner   billionaire                quote                12
+owner   nba_team                   quote                16
+owner   net_worth_billion_usd      quote                12
+owner   other_professional_teams   quote                11
+owner   principal_business         quote                15
+owner   real_estate_or_investment  no (needs no quote)  4
+owner   real_estate_or_investment  quote                12
+owner   wnba_team                  quote                4
+player  bucks_tenure               quote                4
+player  bucks_tenure               value in text        1
+player  career_points              quote                13
+player  draft_position             quote                91
+player  draft_round                derived from pick    27
+player  draft_round                quote                58
+player  draft_round                value in text        1
+player  draft_year                 quote                109
+player  draft_year                 value in text        1
+player  drafting_team              quote                108
+player  nba_team_count             quote                108
+player  nba_team_count             value in text        27
+player  nba_teams                  quote                108
+player  nba_teams                  value in text        25
+player  position                   quote                89
+player  position                   value in text        1
+player  warriors_tenure            quote                17
+player  warriors_tenure            value in text        3
+team    championship_years         quote                19
+team    championship_years         value in text        2
+team    conference                 quote                30
+team    founded_year               quote                29
+team    home_arena                 quote                30
+team    home_city                  quote                30
+team    nba_championships          quote                25
+team    owners                     quote                23

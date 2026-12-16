@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 13,
+ "facts": {
+  "state_or_province": {
+   "value": "Louisiana",
+   "quote": "New Orleans[a] (commonly known as NOLA or the Big Easy among other nicknames) is a consolidated city-parish located along the Mississippi River in the southeastern region of the U.S. state of Louisiana.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 383997,
+   "quote": "With a population of 383,997 according to the 2020 U.S. census, it is the most populous city in Louisiana and the French Louisiana region; third most populous city in the Deep South; and the twelfth-most populous city in the southeastern United States.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "With a population of 383,997 according to the 2020 U.S. census, it is the most populous city in Louisiana and the French Louisiana region; third most populous city in the Deep South; and the twelfth-most populous city in the southeastern United States.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "New Orleans Pelicans"
+   ],
+   "quote": "New Orleans' professional sports teams include the 2009 Super Bowl XLIV champion New Orleans Saints (NFL) and the New Orleans Pelicans (NBA).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 22807,
+  "output": 244
+ }
+}

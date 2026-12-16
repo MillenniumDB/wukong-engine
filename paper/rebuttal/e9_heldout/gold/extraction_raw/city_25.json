@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 25,
+ "facts": {
+  "state_or_province": {
+   "value": "North Carolina",
+   "quote": "Charlotte, North Carolina",
+   "quote_found": true
+  },
+  "population": {
+   "value": 874579,
+   "quote": "The population was 874,579 at the 2020 census",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "The population was 874,579 at the 2020 census",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Charlotte Hornets"
+   ],
+   "quote": "Charlotte is home to the Carolina Panthers of the National Football League (NFL), the Charlotte Hornets of the National Basketball Association (NBA), and Charlotte FC of Major League Soccer (MLS).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 13387,
+  "output": 161
+ }
+}

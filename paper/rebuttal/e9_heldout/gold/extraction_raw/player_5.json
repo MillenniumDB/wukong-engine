@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 5,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers",
+    "Washington Bullets",
+    "Golden State Warriors",
+    "Orlando Magic"
+   ],
+   "quote": "Spending the majority of his career with the Cleveland Cavaliers, his last three years consisted of one season each with the Washington Bullets, Golden State Warriors, and Orlando Magic.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "Spending the majority of his career with the Cleveland Cavaliers, his last three years consisted of one season each with the Washington Bullets, Golden State Warriors, and Orlando Magic.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "Selected first in the second round (25th overall) by the Dallas Mavericks in the 1986 NBA draft, he was acquired by the Cleveland Cavaliers in a draft day trade that helped turn the team into an Eastern Conference powerhouse.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1986,
+   "quote": "Selected first in the second round (25th overall) by the Dallas Mavericks in the 1986 NBA draft, he was acquired by the Cleveland Cavaliers in a draft day trade that helped turn the team into an Eastern Conference powerhouse.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 25,
+   "quote": "Selected first in the second round (25th overall) by the Dallas Mavericks in the 1986 NBA draft, he was acquired by the Cleveland Cavaliers in a draft day trade that helped turn the team into an Eastern Conference powerhouse.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Dallas Mavericks",
+   "quote": "Selected first in the second round (25th overall) by the Dallas Mavericks in the 1986 NBA draft, he was acquired by the Cleveland Cavaliers in a draft day trade that helped turn the team into an Eastern Conference powerhouse.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "A point guard, he mystified critics who said he was too slow, too small and too deliberate for a high-level game.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "1996–1997",
+   "quote": "He played one season for Washington before moving on to the Golden State Warriors, signing with the Warriors as a free agent in July 1996. Price played 70 games for Golden State and averaged 11.3 points per game. On October 28, 1997, Price was traded to the Orlando Magic for David Vaughn III and Brian Shaw.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 2442,
+  "output": 642
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 20,
+ "facts": {
+  "state_or_province": {
+   "value": "Ohio",
+   "quote": "Cleveland[a] is a major city in the U.S. state of Ohio and the county seat of Cuyahoga County.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 372624,
+   "quote": "At the 2020 census, there were 372,624 people and 170,549 households in Cleveland.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "At the 2020 census, there were 372,624 people and 170,549 households in Cleveland.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers"
+   ],
+   "quote": "The city's major league professional sports teams include the Cleveland Browns (football; NFL), the Cleveland Cavaliers (basketball; NBA), and the Cleveland Guardians (baseball; MLB).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15904,
+  "output": 165
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "type": "owner",
+ "id": 6,
+ "facts": {
+  "nba_team": {
+   "value": "Houston Rockets",
+   "quote": "He also owns the National Basketball Association (NBA)'s Houston Rockets.",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "restaurants and hospitality",
+   "quote": "Tilman Joseph Fertitta (born 1957) is an American billionaire businessman and television personality.  He is the chairman, CEO, and owner of Landry's, Inc.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 8.4,
+   "quote": "As of June 2023, his net worth was estimated at $8.4 billion.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "Tilman Joseph Fertitta (born 1957) is an American billionaire businessman and television personality.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [
+    "Clutch Gaming"
+   ],
+   "quote": "By buying the Houston Rockets he also became the owner of Clutch Gaming, a professional eSports organization focused on League of Legends.",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 2017,
+   "quote": "On October 6, 2017, Fertitta was approved by the NBA to own the Houston Rockets.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "In the 1980s, Fertitta founded and ran a construction and development business, and developed his first major project, the Key Largo Hotel in Galveston.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 3411,
+  "output": 469
+ }
+}

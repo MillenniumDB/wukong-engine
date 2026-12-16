@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 37,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Denver Nuggets",
+    "San Antonio Spurs",
+    "Houston Rockets",
+    "Seattle SuperSonics"
+   ],
+   "quote": "He was selected by the Denver Nuggets in the second round of the 1988 NBA draft and was immediately traded to the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "He was selected by the Denver Nuggets in the second round of the 1988 NBA draft and was immediately traded to the San Antonio Spurs. Two years later, his contract was sold to the Houston Rockets for $50,000, where he would become a key member of the franchise's first championship team in 1994. He signed with the Seattle SuperSonics prior to the 1999-2000 season.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "He was selected by the Denver Nuggets in the second round of the 1988 NBA draft and was immediately traded to the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1988,
+   "quote": "He was selected by the Denver Nuggets in the second round of the 1988 NBA draft and was immediately traded to the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Denver Nuggets",
+   "quote": "He was selected by the Denver Nuggets in the second round of the 1988 NBA draft and was immediately traded to the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "shooting guard",
+   "quote": "He was a shooting guard in the National Basketball Association (NBA) for thirteen seasons during the late 1980s, 1990s, and early 2000s.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1550,
+  "output": 459
+ }
+}

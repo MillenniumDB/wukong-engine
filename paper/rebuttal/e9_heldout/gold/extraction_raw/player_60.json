@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 60,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Milwaukee Bucks",
+    "Toronto Raptors",
+    "Dallas Mavericks",
+    "Phoenix Suns"
+   ],
+   "quote": "The Blazers traded his NBA rights to the Milwaukee Bucks for the rights to Gary Trent and a first-round pick. Respert was traded to Toronto in his second year, where he scored 5.6 points a game. He next played briefly in Dallas the next season and then had a second stint with the Raptors. Respert finished his career in Phoenix during the 1998–99 season.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "Respert was traded to Toronto in his second year, where he scored 5.6 points a game. He next played briefly in Dallas the next season and then had a second stint with the Raptors. Respert finished his career in Phoenix during the 1998–99 season.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Respert was selected by the Portland Trail Blazers in the 1st round, with the 8th overall pick, of the 1995 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1995,
+   "quote": "Respert was selected by the Portland Trail Blazers in the 1st round, with the 8th overall pick, of the 1995 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 8,
+   "quote": "Respert was selected by the Portland Trail Blazers in the 1st round, with the 8th overall pick, of the 1995 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Portland Trail Blazers",
+   "quote": "Respert was selected by the Portland Trail Blazers in the 1st round, with the 8th overall pick, of the 1995 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 851,
+   "quote": "In his NBA career, Respert played in 172 games and scored a total of 851 points on averages of 4.9 points in 13.7 minutes per game.",
+   "quote_found": true
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1523,
+  "output": 778
+ }
+}

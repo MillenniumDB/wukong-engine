@@ -1,0 +1,66 @@
+{
+ "type": "player",
+ "id": 22,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Milwaukee Bucks",
+    "Orlando Magic",
+    "Vancouver Grizzlies",
+    "Utah Jazz",
+    "Los Angeles Clippers"
+   ],
+   "quote": "Avent played for the Milwaukee Bucks, Orlando Magic, Vancouver Grizzlies, Utah Jazz and Los Angeles Clippers in six NBA seasons.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 5,
+   "quote": "Avent played for the Milwaukee Bucks, Orlando Magic, Vancouver Grizzlies, Utah Jazz and Los Angeles Clippers in six NBA seasons.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Anthony Avent (born October 18, 1969) is an American former professional basketball player who was selected by the Atlanta Hawks in the first round (15th pick overall) of the 1991 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1991,
+   "quote": "Anthony Avent (born October 18, 1969) is an American former professional basketball player who was selected by the Atlanta Hawks in the first round (15th pick overall) of the 1991 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 15,
+   "quote": "Anthony Avent (born October 18, 1969) is an American former professional basketball player who was selected by the Atlanta Hawks in the first round (15th pick overall) of the 1991 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Atlanta Hawks",
+   "quote": "Anthony Avent (born October 18, 1969) is an American former professional basketball player who was selected by the Atlanta Hawks in the first round (15th pick overall) of the 1991 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 923,
+  "output": 493
+ }
+}

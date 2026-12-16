@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 12,
+ "facts": {
+  "home_arena": {
+   "value": "Gainbridge Fieldhouse",
+   "quote": "They play their home games at Gainbridge Fieldhouse.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Pacers compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Indianapolis",
+   "quote": "The Indiana Pacers are an American professional basketball team based in Indianapolis.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1967,
+   "quote": "The team was founded in 1967 as an original member of the American Basketball Association (ABA)",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 0,
+   "quote": "The Pacers have won three championships, in 1970, 1972, and 1973, all in the ABA.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1970",
+    "1972",
+    "1973"
+   ],
+   "quote": "The Pacers have won three championships, in 1970, 1972, and 1973, all in the ABA.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 15871,
+  "output": 334
+ }
+}

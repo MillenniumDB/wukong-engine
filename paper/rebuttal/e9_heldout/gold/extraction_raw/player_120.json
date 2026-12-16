@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 120,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "San Antonio Spurs",
+    "Memphis Grizzlies",
+    "Minnesota Timberwolves",
+    "Golden State Warriors"
+   ],
+   "quote": "He played four seasons with San Antonio before signing with the Memphis Grizzlies in 2018. After four seasons with the Grizzlies, he signed with the Minnesota Timberwolves. On July 6, 2024, Anderson was traded to the Golden State Warriors in a six-team trade also including the Philadelphia 76ers, Dallas Mavericks, Denver Nuggets and Charlotte Hornets, which became the NBA’s first six-team transaction.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "He played four seasons with San Antonio before signing with the Memphis Grizzlies in 2018. After four seasons with the Grizzlies, he signed with the Minnesota Timberwolves. On July 6, 2024, Anderson was traded to the Golden State Warriors in a six-team trade also including the Philadelphia 76ers, Dallas Mavericks, Denver Nuggets and Charlotte Hornets, which became the NBA’s first six-team transaction.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "After earning All-American honors as a sophomore in 2013–14, he declared for the 2014 NBA draft and was selected in the first round with the 30th overall pick by the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2014,
+   "quote": "After earning All-American honors as a sophomore in 2013–14, he declared for the 2014 NBA draft and was selected in the first round with the 30th overall pick by the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 30,
+   "quote": "After earning All-American honors as a sophomore in 2013–14, he declared for the 2014 NBA draft and was selected in the first round with the 30th overall pick by the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "San Antonio Spurs",
+   "quote": "After earning All-American honors as a sophomore in 2013–14, he declared for the 2014 NBA draft and was selected in the first round with the 30th overall pick by the San Antonio Spurs.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "small forward",
+   "quote": "The 6-foot-8-inch (2.03 m) Anderson was often listed as a small forward, but still considered himself a point guard.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2024–present",
+   "quote": "Kyle Forman Anderson (born September 20, 1993), also known as Li Kai'er[a] (simplified Chinese: 李凯尔; traditional Chinese: 李凱爾; pinyin: Lǐ Kǎi'ěr), is an American-Chinese professional basketball player for the Golden State Warriors of the National Basketball Association (NBA).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 10998,
+  "output": 780
+ }
+}

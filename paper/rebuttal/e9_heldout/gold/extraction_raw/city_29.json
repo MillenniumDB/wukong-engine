@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 29,
+ "facts": {
+  "state_or_province": {
+   "value": "Georgia",
+   "quote": "Atlanta (/ætˈlæn(t)ə/ ⓘ at-LAN-(t)ə) is the capital and most populous city in the U.S. state of Georgia.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 498715,
+   "quote": "The 2020 United States census reported that Atlanta had a population of 498,715.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "The 2020 United States census reported that Atlanta had a population of 498,715.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Atlanta Hawks"
+   ],
+   "quote": "The city is home to professional franchises for four major team sports: the Atlanta Braves of Major League Baseball, the Atlanta Hawks of the National Basketball Association, the Atlanta Falcons of the National Football League, and Atlanta United FC of Major League Soccer.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16849,
+  "output": 275
+ }
+}

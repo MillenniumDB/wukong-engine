@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 140,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Golden State Warriors",
+    "Dallas Mavericks",
+    "Sacramento Kings",
+    "San Antonio Spurs"
+   ],
+   "quote": "On July 9, 2016, Barnes signed a four-year, $94 million contract with the Dallas Mavericks.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "On July 8, 2024, Barnes was traded to the San Antonio Spurs in a three-team trade, which also included the Sacramento Kings and the Chicago Bulls.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "He was selected 7th overall by the Golden State Warriors.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2012,
+   "quote": "He was selected 7th overall by the Golden State Warriors.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 7,
+   "quote": "He was selected 7th overall by the Golden State Warriors.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Golden State Warriors",
+   "quote": "He was selected 7th overall by the Golden State Warriors.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 6127,
+  "output": 458
+ }
+}

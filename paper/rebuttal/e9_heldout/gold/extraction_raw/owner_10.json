@@ -1,0 +1,52 @@
+{
+ "type": "owner",
+ "id": 10,
+ "facts": {
+  "nba_team": {
+   "value": "Chicago Bulls",
+   "quote": "Jerry Michael Reinsdorf (born February 25, 1936) is an American sports executive and businessman who is the owner of the NBA's Chicago Bulls and MLB's Chicago White Sox.",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "real estate",
+   "quote": "He made his initial fortune in real estate, taking advantage of the Frank Lyon Co. v. United States decision by the United States Supreme Court, which allowed economic owners of realty to sell property and lease it back, while transferring the tax deduction for depreciation to the title owner.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 2.2,
+   "quote": "As of May 2024, his net worth was estimated at US$2.2 billion.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "As of May 2024, his net worth was estimated at US$2.2 billion.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [
+    "Chicago White Sox"
+   ],
+   "quote": "Jerry Michael Reinsdorf (born February 25, 1936) is an American sports executive and businessman who is the owner of the NBA's Chicago Bulls and MLB's Chicago White Sox.",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 1985,
+   "quote": "In 1985 he purchased the Chicago Bulls as part of a syndicate for US$16 million, following in the footsteps of Einhorn, who had purchased the United States Football League's Chicago Blitz franchise in 1984.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "He developed a specialty in real estate partnership tax shelters.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 4332,
+  "output": 345
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "type": "owner",
+ "id": 4,
+ "facts": {
+  "nba_team": {
+   "value": "Orlando Magic",
+   "quote": "DeVos is chairman of the Orlando Magic of the National Basketball Association (NBA), a position he's held since 2011",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "automobile dealerships and real estate investment",
+   "quote": "DP Fox owns and operates Fox Motors, Fox Harley-Davidson, and Fox Powersports dealerships in Michigan and the Chicago area.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "billionaire": {
+   "value": "no",
+   "quote": null,
+   "quote_found": false
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [
+    "Grand Rapids Griffins",
+    "Grand Rapids Rampage"
+   ],
+   "quote": "He is the majority owner, president, and CEO of the Grand Rapids Griffins of the American Hockey League (AHL).",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 1991,
+   "quote": "the DeVos family purchased it in 1991",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "DeVos is a partner in CWD Real Estate Investment in Grand Rapids, Michigan.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 1214,
+  "output": 413
+ }
+}

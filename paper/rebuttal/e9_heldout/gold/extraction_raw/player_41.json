@@ -1,0 +1,69 @@
+{
+ "type": "player",
+ "id": 41,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Charlotte Hornets",
+    "Golden State Warriors",
+    "Sacramento Kings",
+    "Phoenix Suns",
+    "Boston Celtics",
+    "Dallas Mavericks",
+    "Atlanta Hawks",
+    "Detroit Pistons"
+   ],
+   "quote": "After college, he played for eight National Basketball Association (NBA) teams over 10 seasons.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 8,
+   "quote": "After college, he played for eight National Basketball Association (NBA) teams over 10 seasons.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1996,
+   "quote": "Tony Delk was picked 16th overall in the 1996 NBA draft by the Charlotte Hornets.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 16,
+   "quote": "Tony Delk was picked 16th overall in the 1996 NBA draft by the Charlotte Hornets.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Charlotte Hornets",
+   "quote": "Tony Delk was picked 16th overall in the 1996 NBA draft by the Charlotte Hornets.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Delk lasted one and a half seasons with the Hawks before being waived on February 25, 2006, signing with the Detroit Pistons on March 1, where he backed up point guard Chauncey Billups.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "1997–1999",
+   "quote": "He was traded by the Hornets along with Muggsy Bogues to the Golden State Warriors for B. J. Armstrong on November 7, 1997, where he played for two seasons before signing with the Sacramento Kings on August 16, 1999.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 1617,
+  "output": 526
+ }
+}

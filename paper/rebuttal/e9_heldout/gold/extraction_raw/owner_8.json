@@ -1,0 +1,50 @@
+{
+ "type": "owner",
+ "id": 8,
+ "facts": {
+  "nba_team": {
+   "value": "Oklahoma City Thunder",
+   "quote": "Clay Bennett ... is an American businessman and chairman of the Professional Basketball Club LLC, the ownership group of the Oklahoma City Thunder, an NBA franchise formerly known as the Seattle SuperSonics.",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "businessman",
+   "quote": "Clay Bennett ... is an American businessman and chairman of the Professional Basketball Club LLC, the ownership group of the Oklahoma City Thunder, an NBA franchise formerly known as the Seattle SuperSonics.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "billionaire": {
+   "value": "no",
+   "quote": null,
+   "quote_found": false
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [],
+   "quote": null,
+   "quote_found": false
+  },
+  "acquisition_year": {
+   "value": 2006,
+   "quote": "the team was purchased from Howard Schultz in 2006 for approximately $350 million",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "no",
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1349,
+  "output": 528
+ }
+}

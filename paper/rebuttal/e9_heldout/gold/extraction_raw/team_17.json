@@ -1,0 +1,51 @@
+{
+ "type": "team",
+ "id": 17,
+ "facts": {
+  "home_arena": {
+   "value": "Fiserv Forum",
+   "quote": "The team was founded in 1968 as an expansion team, and play home games at Fiserv Forum.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Bucks compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Milwaukee",
+   "quote": "The Milwaukee Bucks are an American professional basketball team based in Milwaukee.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1968,
+   "quote": "The team was founded in 1968 as an expansion team, and play home games at Fiserv Forum.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 2,
+   "quote": "The Bucks have won two league championships (1971, 2021), three conference titles (Western: 1971, 1974, Eastern: 2021), and 19 division titles (1971–1974, 1976, 1980–1986, 2001, 2019–2024).",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1971",
+    "2021"
+   ],
+   "quote": "The Bucks have won two league championships (1971, 2021), three conference titles (Western: 1971, 1974, Eastern: 2021), and 19 division titles (1971–1974, 1976, 1980–1986, 2001, 2019–2024).",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Wes Edens",
+    "Marc Lasry"
+   ],
+   "quote": "Former U.S. Senator Herb Kohl was the long-time owner of the team, but on April 16, 2014, a group led by billionaire hedge fund managers Wes Edens and Marc Lasry agreed to purchase a majority interest in the team from Kohl, a sale which was approved by the owners of the NBA and its Board of Governors one month later on May 16.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 12410,
+  "output": 400
+ }
+}

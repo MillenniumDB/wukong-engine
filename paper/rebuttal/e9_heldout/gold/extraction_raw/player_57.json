@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 57,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia 76ers",
+    "New Orleans Jazz"
+   ],
+   "quote": "Boyd played in 327 career games over six seasons for the 76ers and the New Orleans Jazz.[citation needed]",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "Boyd played in 327 career games over six seasons for the 76ers and the New Orleans Jazz.[citation needed]",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Boyd played in college for Oregon State University, and was drafted in the first round (5th pick overall) of the 1972 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1972,
+   "quote": "Boyd played in college for Oregon State University, and was drafted in the first round (5th pick overall) of the 1972 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 5,
+   "quote": "Boyd played in college for Oregon State University, and was drafted in the first round (5th pick overall) of the 1972 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Philadelphia 76ers",
+   "quote": "Boyd played in college for Oregon State University, and was drafted in the first round (5th pick overall) of the 1972 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 825,
+  "output": 402
+ }
+}

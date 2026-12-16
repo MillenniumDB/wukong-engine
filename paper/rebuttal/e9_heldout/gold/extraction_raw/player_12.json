@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 12,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New Orleans Hornets",
+    "New Orleans Pelicans",
+    "Los Angeles Lakers"
+   ],
+   "quote": "Davis left college for the NBA after one season and was drafted as the first overall pick in the 2012 NBA draft by the New Orleans Hornets",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "After the 2012–13 season, the Hornets renamed themselves the Pelicans.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2012,
+   "quote": "Davis left college for the NBA after one season and was drafted as the first overall pick in the 2012 NBA draft by the New Orleans Hornets",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "On June 28, the New Orleans Hornets selected Davis with the first overall pick.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New Orleans Hornets",
+   "quote": "On June 28, the New Orleans Hornets selected Davis with the first overall pick.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward and center",
+   "quote": "He plays the power forward and center positions.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 34538,
+  "output": 479
+ }
+}

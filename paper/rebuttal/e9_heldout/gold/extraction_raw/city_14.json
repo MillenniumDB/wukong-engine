@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 14,
+ "facts": {
+  "state_or_province": {
+   "value": "Illinois",
+   "quote": "Chicago[a] is the most populous city in the U.S. state of Illinois and in the Midwestern United States.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 2746388,
+   "quote": "With a population of 2,746,388, as of the 2020 census, it is the third-most populous city in the United States after New York City and Los Angeles.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "With a population of 2,746,388, as of the 2020 census, it is the third-most populous city in the United States after New York City and Los Angeles.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Chicago Bulls"
+   ],
+   "quote": "The Chicago Bulls of the National Basketball Association (NBA) is one of the most recognized basketball teams in the world.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 18718,
+  "output": 180
+ }
+}

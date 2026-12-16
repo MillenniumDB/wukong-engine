@@ -1,0 +1,60 @@
+{
+ "type": "player",
+ "id": 66,
+ "facts": {
+  "nba_teams": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "guard",
+   "quote": "Rottner, a 5'10\" guard from Tuley High School in Chicago, played collegiately at Loyola University in Chicago.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 889,
+  "output": 320
+ }
+}

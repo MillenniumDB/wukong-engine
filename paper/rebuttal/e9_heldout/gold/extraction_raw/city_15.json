@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 15,
+ "facts": {
+  "state_or_province": {
+   "value": "Florida",
+   "quote": "Orlando (city)\" redirects here. For other places named Orlando, see Orlando § Places.\n\nOrlando, Florida",
+   "quote_found": true
+  },
+  "population": {
+   "value": 307573,
+   "quote": "Orlando had a city population of 307,573 in the 2020 census, making it the fourth-most populous city in Florida behind Jacksonville, Miami, and Tampa.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "Orlando had a city population of 307,573 in the 2020 census, making it the fourth-most populous city in Florida behind Jacksonville, Miami, and Tampa.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Orlando Magic"
+   ],
+   "quote": "Orlando is the home city of two major league professional sports teams: the Orlando Magic of the National Basketball Association (NBA), and Orlando City SC of Major League Soccer (MLS).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 14383,
+  "output": 190
+ }
+}

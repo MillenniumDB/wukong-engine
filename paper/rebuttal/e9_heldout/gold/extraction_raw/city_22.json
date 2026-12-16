@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 22,
+ "facts": {
+  "state_or_province": {
+   "value": "California",
+   "quote": "Sacramento is the capital city of the U.S. state of California and the seat of Sacramento County.",
+   "quote_found": false
+  },
+  "population": {
+   "value": 524943,
+   "quote": "Sacramento's 2020 population of 524,943 makes it the fourth-most populous city in Northern California, sixth-most populous city in the state, and the ninth-most populous state capital in the United States.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "Sacramento's 2020 population of 524,943 makes it the fourth-most populous city in Northern California, sixth-most populous city in the state, and the ninth-most populous state capital in the United States.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Sacramento Kings"
+   ],
+   "quote": "Sacramento is home to one major league sports team – the Sacramento Kings of the National Basketball Association.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16127,
+  "output": 184
+ }
+}

@@ -1,0 +1,1275 @@
+{
+ "agg_queries#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position IN ['Frontcourt', 'Backcourt'] AND p.olympic_gold_medals IS NOT NULL WITH p.position AS col1, MIN(CAST(p.olympic_gold_medals AS INT64)) AS col2 RETURN col1 AS col1, col2 AS col2 ORDER BY col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "agg_queries#10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(:Team), (o)-[:MentionedIn]->(:Document) WHERE o.birth_date IS NOT NULL WITH DISTINCT o WITH o.nationality AS nationality, AVG(CAST(date_diff('year', CAST(o.birth_date AS DATE), CAST('2026-10-14' AS DATE)) AS DOUBLE)) AS average_age RETURN nationality AS col1, average_age AS col2 ORDER BY col1",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(:Team), (o)-[:MentionedIn]->(:Document) WHERE o.birth_date IS NOT NULL WITH DISTINCT o, CAST(split_part(o.birth_date, '/', 1) AS INT64) AS birth_year, CAST(split_part(o.birth_date, '/', 2) AS INT64) AS birth_month, CAST(split_part(o.birth_date, '/', 3) AS INT64) AS birth_day WITH o.nationality AS nationality, AVG(CAST(2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS DOUBLE)) AS average_age RETURN nationality AS col1, average_age AS col2 ORDER BY col1",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(:Team), (o)-[:MentionedIn]->(:Document) WHERE o.birth_date IS NOT NULL AND regexp_matches(o.birth_date, '^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$') WITH DISTINCT o, CAST(split_part(o.birth_date, '/', 1) AS INT64) AS birth_year, CAST(split_part(o.birth_date, '/', 2) AS INT64) AS birth_month, CAST(split_part(o.birth_date, '/', 3) AS INT64) AS birth_day WITH o.nationality AS nationality, AVG(CAST(2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS DOUBLE)) AS average_age RETURN nationality AS col1, average_age AS col2 ORDER BY col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "agg_queries#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE p.nationality IS NOT NULL RETURN p.nationality AS col1, COUNT(DISTINCT p) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 20
+ },
+ "agg_queries#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE p.position IN ['Frontcourt', 'Backcourt'] WITH DISTINCT p MATCH (p) WITH p.position AS position, AVG(DATE_DIFF('year', CAST(p.birth_date AS DATE), DATE('2026-10-14'))) AS avg_age RETURN position AS col1, avg_age AS col2 ORDER BY col1",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE p.position IN ['Frontcourt', 'Backcourt'] WITH DISTINCT p WITH p.position AS position, CAST(DATE_PART('year', DATE('2026-10-14')) AS INT64) - CAST(DATE_PART('year', CAST(p.birth_date AS DATE)) AS INT64) - CASE WHEN DATE_PART('month', CAST(p.birth_date AS DATE)) > DATE_PART('month', DATE('2026-10-14')) OR (DATE_PART('month', CAST(p.birth_date AS DATE)) = DATE_PART('month', DATE('2026-10-14')) AND DATE_PART('day', CAST(p.birth_date AS DATE)) > DATE_PART('day', DATE('2026-10-14'))) THEN 1 ELSE 0 END AS age RETURN position AS col1, AVG(age) AS col2 ORDER BY col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "agg_queries#4": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE p.nationality IS NOT NULL AND p.birth_date IS NOT NULL\nWITH p.nationality AS nationality,\n     CASE\n       WHEN p.death_date IS NULL THEN DATE('2026-10-14')\n       ELSE CAST(p.death_date AS DATE)\n     END AS end_date,\n     CAST(p.birth_date AS DATE) AS birth_date\nWITH nationality, MAX(date_diff('year', birth_date, end_date)) AS highest_age\nRETURN nationality AS col1, highest_age AS col2",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE p.nationality IS NOT NULL AND p.birth_date IS NOT NULL\nWITH p.nationality AS nationality,\n     CAST(p.birth_date AS DATE) AS birth_date,\n     CASE WHEN p.death_date IS NULL THEN CAST('2026-10-14' AS DATE) ELSE CAST(p.death_date AS DATE) END AS end_date\nWITH nationality,\n     DATE_PART('year', end_date) - DATE_PART('year', birth_date) -\n     CASE\n       WHEN DATE_PART('month', end_date) < DATE_PART('month', birth_date)\n         OR (DATE_PART('month', end_date) = DATE_PART('month', birth_date)\n             AND DATE_PART('day', end_date) < DATE_PART('day', birth_date))\n       THEN 1 ELSE 0\n     END AS age\nRETURN nationality AS col1, MAX(age) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 20
+ },
+ "agg_queries#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH p.nationality AS nationality, COUNT(DISTINCT p) AS player_count\nRETURN nationality AS col1, player_count AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 21
+ },
+ "agg_queries#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWITH p, CASE WHEN p.death_date IS NULL THEN date('2026-10-14') ELSE date(replace(p.death_date, '/', '-')) END AS end_date\nWITH p.nationality AS nationality, date_diff('year', date(replace(p.birth_date, '/', '-')), end_date) AS age\nRETURN nationality AS col1, MIN(age) AS col2",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH p, CASE WHEN p.death_date IS NULL THEN date('2026-10-14') ELSE CAST(strptime(p.death_date, '%Y/%m/%d') AS DATE) END AS end_date\nWITH p.nationality AS nationality, date_diff('year', CAST(strptime(p.birth_date, '%Y/%m/%d') AS DATE), end_date) AS age\nRETURN nationality AS col1, MIN(age) AS col2",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH p, CASE WHEN p.death_date IS NULL THEN date('2026-10-14') ELSE date(concat(split_part(p.death_date, '/', 1), '-', split_part(p.death_date, '/', 2), '-', split_part(p.death_date, '/', 3))) END AS end_date\nWITH p.nationality AS nationality, date_diff('year', date(concat(split_part(p.birth_date, '/', 1), '-', split_part(p.birth_date, '/', 2), '-', split_part(p.birth_date, '/', 3))), end_date) AS age\nRETURN nationality AS col1, MIN(age) AS col2",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH p,\n  CAST(split_part(p.birth_date, '/', 1) AS INT64) AS by,\n  CAST(split_part(p.birth_date, '/', 2) AS INT64) AS bm,\n  CAST(split_part(p.birth_date, '/', 3) AS INT64) AS bd,\n  CASE WHEN p.death_date IS NULL THEN 2026 ELSE CAST(split_part(p.death_date, '/', 1) AS INT64) END AS ey,\n  CASE WHEN p.death_date IS NULL THEN 10 ELSE CAST(split_part(p.death_date, '/', 2) AS INT64) END AS em,\n  CASE WHEN p.death_date IS NULL THEN 14 ELSE CAST(split_part(p.death_date, '/', 3) AS INT64) END AS ed\nWITH p.nationality AS nationality,\n  ey - by - CASE WHEN em < bm OR (em = bm AND ed < bd) THEN 1 ELSE 0 END AS age\nRETURN nationality AS col1, MIN(age) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 21
+ },
+ "agg_queries#7": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WITH DISTINCT p, CASE WHEN p.death_date IS NULL THEN date_diff('year', CAST(strptime(p.birth_date, '%Y/%m/%d') AS DATE), DATE '2026-10-14') ELSE date_diff('year', CAST(strptime(p.birth_date, '%Y/%m/%d') AS DATE), CAST(strptime(p.death_date, '%Y/%m/%d') AS DATE)) END AS age RETURN p.nationality AS col1, AVG(age) AS col2",
+    "error": "Parser exception: Invalid input <CASE WHEN p.death_date IS NULL THEN date_diff('year', CAST(strptime(p.birth_date, '%Y/%m/%d') AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 1, offset: 172)\n\"MATCH (p:Player)-[:MentionedIn]->(d:Document) WITH DISTINCT p, CASE WHEN p.death_date I"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WITH DISTINCT p, (CASE WHEN p.death_date IS NULL THEN 2026 - CAST(SUBSTRING(p.birth_date, 1, 4) AS INT64) ELSE CAST(SUBSTRING(p.death_date, 1, 4) AS INT64) - CAST(SUBSTRING(p.birth_date, 1, 4) AS INT64) END) AS age RETURN p.nationality AS col1, AVG(age) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 21
+ },
+ "agg_queries#8": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, date_diff('year', CAST(strptime(o.birth_date, '%Y/%m/%d') AS DATE), DATE '2026-10-14') AS age RETURN nationality AS col1, MIN(age) AS col2",
+    "error": "Parser exception: Invalid input <date_diff('year', CAST(strptime(o.birth_date, '%Y/%m/%d') AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 1, offset: 213)\n\"MATCH (o:Owner)-[:MentionedIn]->(:Document) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document) WHERE o.birth_date IS NOT NULL AND o.nationality IS NOT NULL WITH o.nationality AS nationality, 2026 - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END AS age RETURN nationality AS col1, MIN(age) AS col2",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document) WHERE o.nationality IS NOT NULL AND o.birth_date =~ '^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$' WITH o.nationality AS nationality, 2026 - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END AS age RETURN nationality AS col1, MIN(age) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "agg_queries#9": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner) WHERE o.nationality IS NOT NULL RETURN o.nationality AS col1, COUNT(o) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 3
+ },
+ "filter_queries_city#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE CAST(c.area AS DOUBLE) * 2.58999 >= 375.775 AND CAST(c.area AS DOUBLE) * 2.58999 < 375.785 RETURN c.state_name AS col1, CAST(c.area AS DOUBLE) * 2.58999 AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. N/A is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE c.area <> 'N/A' AND CAST(c.area AS DOUBLE) * 2.58999 >= 375.775 AND CAST(c.area AS DOUBLE) * 2.58999 < 375.785 RETURN c.state_name AS col1, CAST(c.area AS DOUBLE) * 2.58999 AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. unknown is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE regexp_matches(c.area, '^[0-9]+(\\\\.[0-9]+)?$') AND CAST(c.area AS DOUBLE) * 2.58999 >= 375.775 AND CAST(c.area AS DOUBLE) * 2.58999 < 375.785 RETURN c.state_name AS col1, CAST(c.area AS DOUBLE) * 2.58999 AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE regexp_matches(c.area, '^[0-9]+(\\\\.[0-9]+)?$') AND ROUND(CAST(c.area AS DOUBLE) * 2.58999, 2) = 375.78 RETURN c.state_name AS col1, ROUND(CAST(c.area AS DOUBLE) * 2.58999, 2) AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. N/A is not in DOUBLE range."
+   }
+  ],
+  "n_rows": 0
+ },
+ "filter_queries_city#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE CAST(c.area AS DOUBLE) * 2.58999 <= 1314.80 AND CAST(c.population AS INT64) > 887642 RETURN DISTINCT c.state_name AS col1, CAST(c.area AS DOUBLE) * 2.58999 AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. N/A is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE c.area <> 'N/A' AND c.population <> 'N/A' AND CAST(c.area AS DOUBLE) * 2.58999 <= 1314.80 AND CAST(c.population AS INT64) > 887642 RETURN DISTINCT c.state_name AS col1, CAST(c.area AS DOUBLE) * 2.58999 AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. unknown is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE regexp_matches(c.area, '^[0-9]+(\\\\.[0-9]+)?$') AND regexp_matches(c.population, '^[0-9]+$') AND CAST(c.area AS DOUBLE) * 2.58999 <= 1314.80 AND CAST(c.population AS INT64) > 887642 RETURN DISTINCT c.state_name AS col1, CAST(c.area AS DOUBLE) * 2.58999 AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 3
+ },
+ "filter_queries_city#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(:Document) WHERE c.state_name <> 'Ontario' OR c.city_name = 'Minneapolis' OR c.gdp <> '689000' OR c.gdp <> '344.9' RETURN DISTINCT c.gdp AS col1, c.state_name AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 30
+ },
+ "filter_queries_city#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE (c.state_name = 'Minnesota' AND c.population = '887642') OR (CAST(c.area AS DOUBLE) >= 976.15 AND CAST(c.area AS DOUBLE) >= 976.15) RETURN DISTINCT c.population AS col1, c.state_name AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. N/A is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE (c.state_name = 'Minnesota' AND c.population = '887642') OR (TRY_CAST(c.area AS DOUBLE) >= 976.15 AND TRY_CAST(c.area AS DOUBLE) >= 976.15) RETURN DISTINCT c.population AS col1, c.state_name AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Parser exception: Invalid input <MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE (c.state_name = 'Minnesota' AND c.population = '887642') OR (TRY_CAST(c.area AS>: expected rule oC_SingleQuery (line: 1, offset: 127)\n\"MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE (c.state_name = 'Minnesota' AND "
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE (c.state_name = 'Minnesota' AND c.population = '887642') OR (CASE WHEN c.area = 'N/A' THEN NULL ELSE CAST(c.area AS DOUBLE) END >= 976.15 AND CASE WHEN c.area = 'N/A' THEN NULL ELSE CAST(c.area AS DOUBLE) END >= 976.15) RETURN DISTINCT c.population AS col1, c.state_name AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. N/A is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) WHERE (c.state_name = 'Minnesota' AND c.population = '887642') OR (CAST(NULLIF(c.area, 'N/A') AS DOUBLE) >= 976.15 AND CAST(NULLIF(c.area, 'N/A') AS DOUBLE) >= 976.15) RETURN DISTINCT c.population AS col1, c.state_name AS col2, c.city_name AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. unknown is not in DOUBLE range."
+   }
+  ],
+  "n_rows": null
+ },
+ "filter_queries_manager#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN DISTINCT date_part('year', DATE '2026-10-14') - date_part('year', strptime(o.birth_date, '%Y/%m/%d')) - CASE WHEN date_part('month', DATE '2026-10-14') < date_part('month', strptime(o.birth_date, '%Y/%m/%d')) OR (date_part('month', DATE '2026-10-14') = date_part('month', strptime(o.birth_date, '%Y/%m/%d')) AND date_part('day', DATE '2026-10-14') < date_part('day', strptime(o.birth_date, '%Y/%m/%d'))) THEN 1 ELSE 0 END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <date_part('year', DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 1, offset: 150)\n\"MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN DISTINCT date_part('year', DATE '2026-10-14') - date_pa"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN DISTINCT CAST(2026 AS INT64) - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(d:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN DISTINCT CASE WHEN o.birth_date IS NULL OR NOT regexp_matches(o.birth_date, '^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$') THEN NULL ELSE CAST(2026 AS INT64) - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 206
+ },
+ "filter_queries_manager#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH DISTINCT o, t, strptime(o.birth_date, '%Y/%m/%d') AS birth WITH o, t, 2026 - date_part('year', birth) - CASE WHEN date_part('month', birth) > 10 OR (date_part('month', birth) = 10 AND date_part('day', birth) > 14) THEN 1 ELSE 0 END AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH DISTINCT o, t, CAST(o.birth_date AS DATE) AS birth WITH o, t, 2026 - date_part('year', birth) - CASE WHEN date_part('month', birth) > 10 OR (date_part('month', birth) = 10 AND date_part('day', birth) > 14) THEN 1 ELSE 0 END AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Error occurred during parsing date. Given: \"1964/12\". Expected format: (YYYY-MM-DD)"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH DISTINCT o, t, CAST(split_part(o.birth_date, '/', 1) AS INT64) AS birth_year, CAST(split_part(o.birth_date, '/', 2) AS INT64) AS birth_month, CASE WHEN split_part(o.birth_date, '/', 3) <> '' THEN CAST(split_part(o.birth_date, '/', 3) AS INT64) ELSE 1 END AS birth_day WITH o, t, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[:Owns]->(t:Team) WHERE t.team_name <> 'Golden State Warriors' AND o.birth_date IS NOT NULL WITH DISTINCT o, t, CAST(split_part(o.birth_date, '/', 1) AS INT64) AS birth_year, CAST(split_part(o.birth_date, '/', 2) AS INT64) AS birth_month, CASE WHEN length(split_part(o.birth_date, '/', 3)) > 0 THEN CAST(split_part(o.birth_date, '/', 3) AS INT64) ELSE 1 END AS birth_day WITH o, t, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age WHERE age >= 67 RETURN age AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Binder exception: Function LENGTH did not receive correct arguments:\nActual:   (STRING)\nExpected: (RECURSIVE_REL)\n\n"
+   }
+  ],
+  "n_rows": null
+ },
+ "filter_queries_manager#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nWITH DISTINCT o, date_diff('year', strptime(o.birth_date, '%Y/%m/%d'), DATE '2026-10-14') AS age\nWHERE age < 65 OR o.nationality <> 'Israeli-American'\nRETURN age AS col1, o.name AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <date_diff('year', strptime(o.birth_date, '%Y/%m/%d'), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 2, offset: 76)\n\"WITH DISTINCT o, date_diff('year', strptime(o.birth_date, '%Y/%m/%d'), DATE '2026-10-14') AS age\"\n                                        "
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nWITH o, DATE_DIFF('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE), CAST('2026-10-14' AS DATE)) AS age\nWITH DISTINCT o, age\nWHERE age < 65 OR o.nationality <> 'Israeli-American'\nRETURN age AS col1, o.name AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nWITH DISTINCT o,\n  CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) AS birth_year,\n  CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) AS birth_month,\n  CAST(SPLIT_PART(o.birth_date, '/', 3) AS INT64) AS birth_day\nWITH o,\n  2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age\nWHERE age < 65 OR o.nationality <> 'Israeli-American'\nRETURN age AS col1, o.name AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nWITH DISTINCT o,\n  CASE WHEN o.birth_date IS NOT NULL AND o.birth_date <> '' AND SPLIT_PART(o.birth_date, '/', 1) <> '' AND SPLIT_PART(o.birth_date, '/', 2) <> '' AND SPLIT_PART(o.birth_date, '/', 3) <> '' THEN CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) ELSE NULL END AS birth_year,\n  CASE WHEN o.birth_date IS NOT NULL AND o.birth_date <> '' AND SPLIT_PART(o.birth_date, '/', 1) <> '' AND SPLIT_PART(o.birth_date, '/', 2) <> '' AND SPLIT_PART(o.birth_date, '/', 3) <> '' THEN CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) ELSE NULL END AS birth_month,\n  CASE WHEN o.birth_date IS NOT NULL AND o.birth_date <> '' AND SPLIT_PART(o.birth_date, '/', 1) <> '' AND SPLIT_PART(o.birth_date, '/', 2) <> '' AND SPLIT_PART(o.birth_date, '/', 3) <> '' THEN CAST(SPLIT_PART(o.birth_date, '/', 3) AS INT64) ELSE NULL END AS birth_day\nWITH o, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age\nWHERE age < 65 OR o.nationality <> 'Israeli-American'\nRETURN age AS col1, o.name AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 19
+ },
+ "filter_queries_manager#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document), (o)-[r:Owns]->(t:Team)\nWITH DISTINCT o, r, date_diff('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE), DATE '2026-10-14') AS owner_age\nWHERE owner_age <= 76 OR o.name = 'Joseph Chung-Hsin Tsai' OR CAST(r.since_year AS INT64) > 2013 OR o.nationality = 'American'\nRETURN r.since_year AS col1, owner_age AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <date_diff('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 2, offset: 90)\n\"WITH DISTINCT o, r, date_diff('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE), DATE '2026-10-14') AS owner_age\"\n         "
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[r:Owns]->(t:Team)\nWITH DISTINCT o, r\nWITH o, r, CASE WHEN o.birth_date IS NULL THEN NULL ELSE 2026 - CAST(SPLIT(o.birth_date, '/')[0] AS INT64) - CASE WHEN CAST(SPLIT(o.birth_date, '/')[1] AS INT64) > 10 OR (CAST(SPLIT(o.birth_date, '/')[1] AS INT64) = 10 AND CAST(SPLIT(o.birth_date, '/')[2] AS INT64) > 14) THEN 1 ELSE 0 END END AS owner_age\nWHERE owner_age <= 76 OR o.name = 'Joseph Chung-Hsin Tsai' OR CAST(r.since_year AS INT64) > 2013 OR o.nationality = 'American'\nRETURN r.since_year AS col1, owner_age AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Catalog exception: function SPLIT does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[r:Owns]->(:Team)\nWITH DISTINCT o, r\nWITH o, r, CASE WHEN o.birth_date IS NULL THEN NULL ELSE 2026 - CAST(SUBSTRING(o.birth_date, 1, 4) AS INT64) - CASE WHEN CAST(SUBSTRING(o.birth_date, 6, 2) AS INT64) > 10 OR (CAST(SUBSTRING(o.birth_date, 6, 2) AS INT64) = 10 AND CAST(SUBSTRING(o.birth_date, 9, 2) AS INT64) > 14) THEN 1 ELSE 0 END END AS owner_age\nWHERE owner_age <= 76 OR o.name = 'Joseph Chung-Hsin Tsai' OR CAST(r.since_year AS INT64) > 2013 OR o.nationality = 'American'\nRETURN r.since_year AS col1, owner_age AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"7/\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(:Document), (o)-[r:Owns]->(:Team)\nWITH DISTINCT o, r\nWITH o, r, CASE WHEN o.birth_date IS NULL THEN NULL ELSE 2026 - CAST(REGEXP_EXTRACT(o.birth_date, '^(\\\\d{4})/', 1) AS INT64) - CASE WHEN CAST(REGEXP_EXTRACT(o.birth_date, '^\\\\d{4}/(\\\\d{1,2})/', 1) AS INT64) > 10 OR (CAST(REGEXP_EXTRACT(o.birth_date, '^\\\\d{4}/(\\\\d{1,2})/', 1) AS INT64) = 10 AND CAST(REGEXP_EXTRACT(o.birth_date, '^\\\\d{4}/\\\\d{1,2}/(\\\\d{1,2})$', 1) AS INT64) > 14) THEN 1 ELSE 0 END END AS owner_age\nWHERE owner_age <= 76 OR o.name = 'Joseph Chung-Hsin Tsai' OR CAST(r.since_year AS INT64) > 2013 OR o.nationality = 'American'\nRETURN r.since_year AS col1, owner_age AS col2, o.nationality AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   }
+  ],
+  "n_rows": null
+ },
+ "filter_queries_manager#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nOPTIONAL MATCH (o)-[:Owns]->(t:Team)\nWITH o, t,\n  2026 - CAST(split(o.birth_date, '/')[0] AS INT64) - CASE\n    WHEN CAST(split(o.birth_date, '/')[1] AS INT64) > 10\n      OR (CAST(split(o.birth_date, '/')[1] AS INT64) = 10 AND CAST(split(o.birth_date, '/')[2] AS INT64) > 14)\n    THEN 1 ELSE 0\n  END AS age\nWHERE (age >= 65 AND age = 65)\n   OR (t.team_name <> 'Indiana Pacers' AND t.team_name <> 'New Orleans Pelicans')\nRETURN DISTINCT o.nationality AS col1, age AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Catalog exception: function SPLIT does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nOPTIONAL MATCH (o)-[:Owns]->(t:Team)\nWITH o, t, date_diff('year', CAST(o.birth_date AS DATE), CAST('2026-10-14' AS DATE)) AS age\nWHERE age = 65\n   OR (t.team_name IS NOT NULL AND t.team_name <> 'Indiana Pacers' AND t.team_name <> 'New Orleans Pelicans')\nRETURN DISTINCT o.nationality AS col1, age AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nOPTIONAL MATCH (o)-[:Owns]->(t:Team)\nWITH o, t, 2026 - CAST(SUBSTRING(o.birth_date, 0, 4) AS INT64) AS age\nWHERE age = 65\n   OR (t.team_name IS NOT NULL AND t.team_name <> 'Indiana Pacers' AND t.team_name <> 'New Orleans Pelicans')\nRETURN DISTINCT o.nationality AS col1, age AS col2, o.name AS col3, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:MentionedIn]->(d:Document)\nOPTIONAL MATCH (o)-[:Owns]->(t:Team)\nWITH o, t, 2026 - CAST(SUBSTRING(o.birth_date, 1, 4) AS INT64) AS age\nWHERE age = 65\n   OR (t.team_name IS NOT NULL AND t.team_name <> 'Indiana Pacers' AND t.team_name <> 'New Orleans Pelicans')\nRETURN DISTINCT o.nationality AS col1, age AS col2, o.name AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 167
+ },
+ "filter_queries_player#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE CAST(p.fiba_world_cup AS INT64) >= 0 RETURN DISTINCT p.mvp_awards AS col1, p.draft_pick AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 45
+ },
+ "filter_queries_player#11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE p.birth_date <> '1959/6/10' AND p.birth_date <> '1964/2/15' RETURN DISTINCT p.fiba_world_cup AS col1, p.birth_date AS col2, p.nba_championships AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 143
+ },
+ "filter_queries_player#12": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.draft_pick AS INT64) = 24 AND CAST(p.olympic_gold_medals AS INT64) < 1 RETURN DISTINCT p.olympic_gold_medals AS col1, p.position AS col2, p.birth_date AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.draft_pick = '24' AND p.olympic_gold_medals = '0' RETURN DISTINCT p.olympic_gold_medals AS col1, p.position AS col2, p.birth_date AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "filter_queries_player#13": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE CAST(p.mvp_awards AS INT64) < 1 OR p.birth_date = '1995/10/2' RETURN DISTINCT p.current_team AS col1, p.nationality AS col2, p.mvp_awards AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 32
+ },
+ "filter_queries_player#14": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.draft_year AS INT64) <= 2018 OR CAST(p.olympic_gold_medals AS INT64) >= 0 RETURN p.draft_year AS col1, date_diff('year', date(p.birth_date), date('2026-10-14')) AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, p.name AS name_player",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE CAST(p.draft_year AS INT64) <= 2018 OR CAST(p.olympic_gold_medals AS INT64) >= 0 RETURN DISTINCT p.draft_year AS col1, date_part('year', DATE('2026-10-14')) - date_part('year', DATE(REPLACE(p.birth_date, '/', '-'))) - CASE WHEN date_part('month', DATE(REPLACE(p.birth_date, '/', '-'))) > date_part('month', DATE('2026-10-14')) OR (date_part('month', DATE(REPLACE(p.birth_date, '/', '-'))) = date_part('month', DATE('2026-10-14')) AND date_part('day', DATE(REPLACE(p.birth_date, '/', '-'))) > date_part('day', DATE('2026-10-14'))) THEN 1 ELSE 0 END AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, p.name AS name_player",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE CAST(p.draft_year AS INT64) <= 2018 OR CAST(p.olympic_gold_medals AS INT64) >= 0 RETURN DISTINCT p.draft_year AS col1, 2026 - CAST(SUBSTRING(p.birth_date, 1, 4) AS INT64) - CASE WHEN CAST(SUBSTRING(p.birth_date, 6, 2) AS INT64) > 10 OR (CAST(SUBSTRING(p.birth_date, 6, 2) AS INT64) = 10 AND CAST(SUBSTRING(p.birth_date, 8, 2) AS INT64) > 14) THEN 1 ELSE 0 END AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"6/\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE CAST(p.draft_year AS INT64) <= 2018 OR CAST(p.olympic_gold_medals AS INT64) >= 0 RETURN DISTINCT p.draft_year AS col1, 2026 - CAST(SPLIT(p.birth_date, '/')[1] AS INT64) - CASE WHEN CAST(SPLIT(p.birth_date, '/')[2] AS INT64) > 10 OR (CAST(SPLIT(p.birth_date, '/')[2] AS INT64) = 10 AND CAST(SPLIT(p.birth_date, '/')[3] AS INT64) > 14) THEN 1 ELSE 0 END AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, p.name AS name_player",
+    "error": "Catalog exception: function SPLIT does not exist."
+   }
+  ],
+  "n_rows": null
+ },
+ "filter_queries_player#15": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.college = 'University of Connecticut' OR p.birth_date <> '1971/12/3' RETURN DISTINCT CAST(p.fiba_world_cup AS INT64) AS col1, p.nationality AS col2, p.college AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 144
+ },
+ "filter_queries_player#16": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE p.birth_date = '1994/4/25' OR p.position IS NULL OR p.position <> 'Frontcourt' RETURN DISTINCT p.olympic_gold_medals AS col1, p.fiba_world_cup AS col2, p.birth_date AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1644
+ },
+ "filter_queries_player#17": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.college = 'Michigan State University' OR CAST(p.draft_pick AS INT64) <= 10 RETURN DISTINCT p.college AS col1, p.draft_pick AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.college = 'Michigan State University' OR CASE WHEN p.draft_pick =~ '^[0-9]+$' THEN CAST(p.draft_pick AS INT64) ELSE NULL END <= 10 RETURN DISTINCT p.college AS col1, p.draft_pick AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.college = 'Michigan State University' OR p.draft_pick IN ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10'] RETURN DISTINCT p.college AS col1, p.draft_pick AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 44
+ },
+ "filter_queries_player#18": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE (CAST(p.olympic_gold_medals AS INT64) > 1 OR p.position <> 'Frontcourt') RETURN DISTINCT CAST(p.olympic_gold_medals AS INT64) AS col1, CAST(p.nba_championships AS INT64) AS col2, DATE_DIFF('year', CAST(p.birth_date AS DATE), DATE('2026-10-14')) AS col3, p.name AS name_player",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.olympic_gold_medals AS INT64) > 1 OR p.position <> 'Frontcourt' WITH DISTINCT p, CAST(REPLACE(p.birth_date, '/', '-') AS DATE) AS birth_date RETURN CAST(p.olympic_gold_medals AS INT64) AS col1, CAST(p.nba_championships AS INT64) AS col2, DATE_PART('year', DATE('2026-10-14')) - DATE_PART('year', birth_date) - CASE WHEN DATE_PART('month', DATE('2026-10-14')) < DATE_PART('month', birth_date) OR (DATE_PART('month', DATE('2026-10-14')) = DATE_PART('month', birth_date) AND DATE_PART('day', DATE('2026-10-14')) < DATE_PART('day', birth_date)) THEN 1 ELSE 0 END AS col3, p.name AS name_player",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.olympic_gold_medals AS INT64) > 1 OR p.position <> 'Frontcourt' WITH DISTINCT p, CAST(p.birth_date AS DATE) AS birth_date RETURN CAST(p.olympic_gold_medals AS INT64) AS col1, CAST(p.nba_championships AS INT64) AS col2, DATE_PART('year', DATE('2026-10-14')) - DATE_PART('year', birth_date) - CASE WHEN DATE_PART('month', DATE('2026-10-14')) < DATE_PART('month', birth_date) OR (DATE_PART('month', DATE('2026-10-14')) = DATE_PART('month', birth_date) AND DATE_PART('day', DATE('2026-10-14')) < DATE_PART('day', birth_date)) THEN 1 ELSE 0 END AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 39
+ },
+ "filter_queries_player#19": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.draft_pick AS INT64) >= 24 AND CAST(p.birth_date AS DATE) <= DATE('1984-10-14') AND CAST(p.mvp_awards AS INT64) >= 0 AND CAST(p.mvp_awards AS INT64) < 1 RETURN DISTINCT CAST(p.fiba_world_cup AS INT64) AS col1, CAST(p.draft_pick AS INT64) AS col2, CAST(p.draft_year AS INT64) AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.draft_pick IS NOT NULL AND p.draft_pick <> 'unknown' AND CAST(p.draft_pick AS INT64) >= 24 AND p.birth_date IS NOT NULL AND p.birth_date <> 'unknown' AND CAST(p.birth_date AS DATE) <= DATE('1984-10-14') AND p.mvp_awards IS NOT NULL AND p.mvp_awards <> 'unknown' AND CAST(p.mvp_awards AS INT64) >= 0 AND CAST(p.mvp_awards AS INT64) < 1 RETURN DISTINCT CASE WHEN p.fiba_world_cup IS NULL OR p.fiba_world_cup = 'unknown' THEN NULL ELSE CAST(p.fiba_world_cup AS INT64) END AS col1, CAST(p.draft_pick AS INT64) AS col2, CASE WHEN p.draft_year IS NULL OR p.draft_year = 'unknown' THEN NULL ELSE CAST(p.draft_year AS INT64) END AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "filter_queries_player#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH DISTINCT p, STRPTIME(p.birth_date, '%Y/%m/%d') AS birth_date, STRPTIME(COALESCE(p.death_date, '2026/10/14'), '%Y/%m/%d') AS reference_date\nWITH p, birth_date, reference_date,\n     DATE_DIFF('year', birth_date, reference_date) - CASE WHEN STRFTIME(reference_date, '%m-%d') < STRFTIME(birth_date, '%m-%d') THEN 1 ELSE 0 END AS age\nWHERE age < 78\nRETURN p.position AS col1, p.nationality AS col2, age AS col3, p.name AS name_player",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH DISTINCT p,\n     CAST(REPLACE(p.birth_date, '/', '-') AS DATE) AS birth_date,\n     CAST(REPLACE(COALESCE(p.death_date, '2026/10/14'), '/', '-') AS DATE) AS reference_date\nWITH p, birth_date, reference_date,\n     DATE_DIFF('year', birth_date, reference_date) -\n     CASE\n       WHEN DATE_PART('month', reference_date) < DATE_PART('month', birth_date)\n         OR (DATE_PART('month', reference_date) = DATE_PART('month', birth_date)\n             AND DATE_PART('day', reference_date) < DATE_PART('day', birth_date))\n       THEN 1 ELSE 0\n     END AS age\nWHERE age < 78\nRETURN p.position AS col1, p.nationality AS col2, age AS col3, p.name AS name_player",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH DISTINCT p,\n  CAST(SPLIT_PART(p.birth_date, '/', 1) AS INT64) AS birth_year,\n  CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) AS birth_month,\n  CAST(SPLIT_PART(p.birth_date, '/', 3) AS INT64) AS birth_day,\n  CAST(SPLIT_PART(COALESCE(p.death_date, '2026/10/14'), '/', 1) AS INT64) AS ref_year,\n  CAST(SPLIT_PART(COALESCE(p.death_date, '2026/10/14'), '/', 2) AS INT64) AS ref_month,\n  CAST(SPLIT_PART(COALESCE(p.death_date, '2026/10/14'), '/', 3) AS INT64) AS ref_day\nWITH p,\n  ref_year - birth_year - CASE\n    WHEN ref_month < birth_month OR (ref_month = birth_month AND ref_day < birth_day)\n    THEN 1 ELSE 0\n  END AS age\nWHERE age < 78\nRETURN p.position AS col1, p.nationality AS col2, age AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 130
+ },
+ "filter_queries_player#20": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.nba_championships AS INT64) > 2 AND CAST(p.olympic_gold_medals AS INT64) >= 0 AND CAST(p.olympic_gold_medals AS INT64) <> 1 AND p.name <> 'Toby Kimball' RETURN DISTINCT p.name AS col1, CAST(p.nba_championships AS INT64) AS col2, p.college AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 11
+ },
+ "filter_queries_player#24": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nMATCH (p)-[r:PlaysFor]->(t:Team)\nWHERE r.tenure = 'latest'\n  AND p.nationality <> 'German'\n  AND CAST(p.olympic_gold_medals AS INT64) > 0\n  AND CAST(p.olympic_gold_medals AS INT64) <> 0\n  AND CAST(p.mvp_awards AS INT64) = 0\nRETURN DISTINCT p.nationality AS col1,\n       CAST(p.draft_pick AS INT64) AS col2,\n       t.team_name AS col3,\n       p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 9
+ },
+ "filter_queries_player#25": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE (CAST(p.draft_pick AS INT64) <= 62 OR p.birth_date = '1997/8/7' OR (p.college IS NOT NULL AND p.college <> 'Oregon State University') OR CAST(p.nba_championships AS INT64) = 2) WITH DISTINCT p RETURN p.draft_pick AS col1, (2026 - CAST(SPLIT_PART(p.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(SPLIT_PART(p.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END) AS col2, p.position AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE ((p.draft_pick =~ '^[0-9]+$' AND CAST(p.draft_pick AS INT64) <= 62) OR p.birth_date = '1997/8/7' OR (p.college IS NOT NULL AND p.college <> 'Oregon State University') OR (p.nba_championships =~ '^[0-9]+$' AND CAST(p.nba_championships AS INT64) = 2)) WITH DISTINCT p RETURN p.draft_pick AS col1, CASE WHEN p.birth_date =~ '^[0-9]+/[0-9]+/[0-9]+$' THEN 2026 - CAST(SPLIT_PART(p.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(SPLIT_PART(p.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END ELSE NULL END AS col2, p.position AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WITH DISTINCT p WHERE CASE WHEN p.draft_pick IS NOT NULL AND p.draft_pick =~ '^[0-9]+$' THEN CAST(p.draft_pick AS INT64) ELSE 999999 END <= 62 OR p.birth_date = '1997/8/7' OR (p.college IS NOT NULL AND p.college <> 'Oregon State University') OR CASE WHEN p.nba_championships IS NOT NULL AND p.nba_championships =~ '^[0-9]+$' THEN CAST(p.nba_championships AS INT64) ELSE -1 END = 2 RETURN p.draft_pick AS col1, CASE WHEN p.birth_date IS NOT NULL AND p.birth_date =~ '^[0-9]+/[0-9]+/[0-9]+$' THEN 2026 - CAST(SPLIT_PART(p.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(SPLIT_PART(p.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END ELSE NULL END AS col2, p.position AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WITH DISTINCT p, CASE WHEN p.draft_pick = 'unknown' OR p.draft_pick IS NULL THEN NULL ELSE CAST(p.draft_pick AS INT64) END AS pick_num, CASE WHEN p.nba_championships = 'unknown' OR p.nba_championships IS NULL THEN NULL ELSE CAST(p.nba_championships AS INT64) END AS titles, CASE WHEN p.birth_date = 'unknown' OR p.birth_date IS NULL THEN NULL ELSE CAST(SPLIT_PART(p.birth_date, '/', 1) AS INT64) END AS birth_year, CASE WHEN p.birth_date = 'unknown' OR p.birth_date IS NULL THEN NULL ELSE CAST(SPLIT_PART(p.birth_date, '/', 2) AS INT64) END AS birth_month, CASE WHEN p.birth_date = 'unknown' OR p.birth_date IS NULL THEN NULL ELSE CAST(SPLIT_PART(p.birth_date, '/', 3) AS INT64) END AS birth_day WHERE pick_num <= 62 OR p.birth_date = '1997/8/7' OR (p.college IS NOT NULL AND p.college <> 'Oregon State University') OR titles = 2 RETURN p.draft_pick AS col1, CASE WHEN birth_year IS NULL THEN NULL ELSE 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END END AS col2, p.position AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 106
+ },
+ "filter_queries_player#26": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWITH DISTINCT p, strptime(p.birth_date, '%Y/%m/%d') AS birth\nWITH p,\n     2026 - CAST(date_part('year', birth) AS INT64) - CASE WHEN date_part('month', birth) > 10 OR (date_part('month', birth) = 10 AND date_part('day', birth) > 14) THEN 1 ELSE 0 END AS age\nWHERE age > 42 OR p.name <> 'Fran Curran Francis Hugh Curran Sr.' OR p.name = 'Dewayne \"D. J.\" White, Jr.' OR CAST(p.fiba_world_cup AS INT64) = 1\nRETURN p.olympic_gold_medals AS col1, p.college AS col2, age AS col3, p.name AS name_player",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWITH DISTINCT p,\n  2026 - CAST(split_part(p.birth_date, '/', 1) AS INT64) - CASE\n    WHEN CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10\n      OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) > 14)\n    THEN 1 ELSE 0\n  END AS age\nWHERE age > 42\n   OR p.name <> 'Fran Curran Francis Hugh Curran Sr.'\n   OR p.name = 'Dewayne \"D. J.\" White, Jr.'\n   OR CAST(p.fiba_world_cup AS INT64) = 1\nRETURN p.olympic_gold_medals AS col1, p.college AS col2, age AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ },
+ "filter_queries_player#27": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.nba_championships AS INT64) = 0 OR p.current_team <> 'Brooklyn Nets' OR p.nationality = 'French' OR p.current_team <> 'Indiana Pacers' RETURN DISTINCT CAST(p.nba_championships AS INT64) AS col1, p.name AS col2, CAST(p.olympic_gold_medals AS INT64) AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 136
+ },
+ "filter_queries_player#28": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nOPTIONAL MATCH (p)-[:PlaysFor]->(t:Team)\nWITH DISTINCT p, t,\n  CAST(split_part(p.birth_date, '/', 1) AS INT64) AS birth_year,\n  CAST(split_part(p.birth_date, '/', 2) AS INT64) AS birth_month,\n  CAST(split_part(p.birth_date, '/', 3) AS INT64) AS birth_day\nWITH p, birth_year, birth_month, birth_day,\n  2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age,\n  t\nWHERE age <= 78\n   OR p.current_team = 'Capitanes de Arecibo'\n   OR t.team_name = 'Capitanes de Arecibo'\n   OR CAST(p.mvp_awards AS INT64) = 0\n   OR CAST(p.olympic_gold_medals AS INT64) > 1\nRETURN DISTINCT p.draft_year AS col1, age AS col2, p.nationality AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 130
+ },
+ "filter_queries_player#29": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE (CAST(split(p.birth_date, '/')[0] AS INT64) IS NOT NULL AND (2026 - CAST(split(p.birth_date, '/')[0] AS INT64) - CASE WHEN CAST(split(p.birth_date, '/')[1] AS INT64) > 10 OR (CAST(split(p.birth_date, '/')[1] AS INT64) = 10 AND CAST(split(p.birth_date, '/')[2] AS INT64) > 14) THEN 1 ELSE 0 END) >= 42) OR p.current_team <> 'Philadelphia 76ers' OR CAST(p.nba_championships AS INT64) >= 0 OR CAST(p.nba_championships AS INT64) > 0 WITH DISTINCT p, (2026 - CAST(split(p.birth_date, '/')[0] AS INT64) - CASE WHEN CAST(split(p.birth_date, '/')[1] AS INT64) > 10 OR (CAST(split(p.birth_date, '/')[1] AS INT64) = 10 AND CAST(split(p.birth_date, '/')[2] AS INT64) > 14) THEN 1 ELSE 0 END) AS age RETURN CAST(p.olympic_gold_medals AS INT64) AS col1, age AS col2, p.current_team AS col3, p.name AS name_player",
+    "error": "Catalog exception: function SPLIT does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE (p.birth_date IS NOT NULL AND 2026 - CAST(SUBSTR(p.birth_date, 1, 4) AS INT64) >= 42) OR p.current_team <> 'Philadelphia 76ers' OR CAST(p.nba_championships AS INT64) >= 0 OR CAST(p.nba_championships AS INT64) > 0 WITH DISTINCT p, 2026 - CAST(SUBSTR(p.birth_date, 1, 4) AS INT64) AS age RETURN CAST(p.olympic_gold_medals AS INT64) AS col1, age AS col2, p.current_team AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 171
+ },
+ "filter_queries_player#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE CAST(p.mvp_awards AS INT64) >= 1 RETURN DISTINCT CAST(p.mvp_awards AS INT64) AS col1, CAST(p.draft_pick AS INT64) AS col2, p.name AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 22
+ },
+ "filter_queries_player#30": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position <> 'Frontcourt' OR CAST(p.draft_pick AS INT64) > 10 OR CAST(p.olympic_gold_medals AS INT64) > 0 OR CAST(p.mvp_awards AS INT64) = 0 RETURN DISTINCT p.position AS col1, p.nationality AS col2, p.olympic_gold_medals AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position <> 'Frontcourt' OR (p.draft_pick =~ '^[0-9]+$' AND CAST(p.draft_pick AS INT64) > 10) OR (p.olympic_gold_medals =~ '^[0-9]+$' AND CAST(p.olympic_gold_medals AS INT64) > 0) OR (p.mvp_awards =~ '^[0-9]+$' AND CAST(p.mvp_awards AS INT64) = 0) RETURN DISTINCT p.position AS col1, p.nationality AS col2, p.olympic_gold_medals AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position <> 'Frontcourt' OR TRY_CAST(p.draft_pick AS INT64) > 10 OR TRY_CAST(p.olympic_gold_medals AS INT64) > 0 OR TRY_CAST(p.mvp_awards AS INT64) = 0 RETURN DISTINCT p.position AS col1, p.nationality AS col2, p.olympic_gold_medals AS col3, p.name AS name_player",
+    "error": "Parser exception: Invalid input <MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position <> 'Frontcourt' OR TRY_CAST(p.draft_pick AS>: expected rule oC_SingleQuery (line: 1, offset: 104)\n\"MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position <> 'Frontcourt' OR TRY_CAST(p.draft_pick A"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position <> 'Frontcourt' OR CASE WHEN p.draft_pick =~ '^[0-9]+$' THEN CAST(p.draft_pick AS INT64) ELSE 0 END > 10 OR CASE WHEN p.olympic_gold_medals =~ '^[0-9]+$' THEN CAST(p.olympic_gold_medals AS INT64) ELSE 0 END > 0 OR CASE WHEN p.mvp_awards =~ '^[0-9]+$' THEN CAST(p.mvp_awards AS INT64) ELSE -1 END = 0 RETURN DISTINCT p.position AS col1, p.nationality AS col2, p.olympic_gold_medals AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   }
+  ],
+  "n_rows": null
+ },
+ "filter_queries_player#31": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE (p.nationality = 'Nigerian-American' AND p.position = 'Frontcourt')\n   OR CAST(p.draft_pick AS INT64) >= 24\nRETURN DISTINCT p.current_team AS col1, p.nationality AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE (p.nationality = 'Nigerian-American' AND p.position = 'Frontcourt')\n   OR (regexp_matches(p.draft_pick, '^[0-9]+$') AND CAST(p.draft_pick AS INT64) >= 24)\nRETURN DISTINCT p.current_team AS col1, p.nationality AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE (p.nationality = 'Nigerian-American' AND p.position = 'Frontcourt')\n   OR regexp_matches(p.draft_pick, '^(2[4-9]|[3-9][0-9]|[1-9][0-9]{2,})$')\nRETURN DISTINCT p.current_team AS col1, p.nationality AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 23
+ },
+ "filter_queries_player#32": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE (p.name = 'Erick Strickland' AND CAST(p.fiba_world_cup AS INT64) <> 0) OR (p.birth_date <> '1973/11/25' AND CAST(p.nba_championships AS INT64) >= 0) RETURN DISTINCT p.nationality AS col1, p.olympic_gold_medals AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 53
+ },
+ "filter_queries_player#33": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nOPTIONAL MATCH (p)-[:PlaysFor]->(t:Team {team_name: 'Detroit Pistons'})\nWITH DISTINCT p, t,\n  CASE\n    WHEN p.birth_date IS NULL THEN NULL\n    ELSE CAST(regexp_extract(p.birth_date, '^(\\\\d+)', 1) AS INT64) * 1\n      + CASE\n          WHEN CAST(regexp_extract(p.birth_date, '^\\\\d+/(\\\\d+)', 1) AS INT64) < 10\n            OR (CAST(regexp_extract(p.birth_date, '^\\\\d+/(\\\\d+)', 1) AS INT64) = 10\n                AND CAST(regexp_extract(p.birth_date, '^\\\\d+/\\\\d+/(\\\\d+)', 1) AS INT64) <= 14)\n          THEN 2026 - CAST(regexp_extract(p.birth_date, '^(\\\\d+)', 1) AS INT64)\n          ELSE 2025 - CAST(regexp_extract(p.birth_date, '^(\\\\d+)', 1) AS INT64)\n        END - CAST(regexp_extract(p.birth_date, '^(\\\\d+)', 1) AS INT64)\n  END AS player_age\nWHERE (player_age < 42 AND CAST(p.olympic_gold_medals AS INT64) <= 1)\n   OR (t IS NOT NULL AND p.college = 'Temple University')\nRETURN p.college AS col1, player_age AS col2, p.position AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 21
+ },
+ "filter_queries_player#34": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE ((p.draft_year <> '2018' AND p.nationality <> 'German') OR (p.name = 'Donta Hall' AND CAST(p.nba_championships AS INT64) <> 0)) RETURN DISTINCT p.nationality AS col1, p.name AS col2, p.draft_year AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 71
+ },
+ "filter_queries_player#36": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWITH DISTINCT p, CAST(REPLACE(p.birth_date, '/', '-') AS DATE) AS bdate\nWITH p, 2026 - DATE_PART('year', bdate) - CASE WHEN DATE_PART('month', bdate) > 10 OR (DATE_PART('month', bdate) = 10 AND DATE_PART('day', bdate) > 14) THEN 1 ELSE 0 END AS age\nWHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND age > 78)\nRETURN p.nationality AS col1, p.birth_date AS col2, age AS col3, p.name AS name_player",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWITH DISTINCT p, STRPTIME(p.birth_date, '%Y/%m/%d') AS bdate\nWITH p, 2026 - DATE_PART('year', bdate) - CASE WHEN DATE_PART('month', bdate) > 10 OR (DATE_PART('month', bdate) = 10 AND DATE_PART('day', bdate) > 14) THEN 1 ELSE 0 END AS age\nWHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND age > 78)\nRETURN p.nationality AS col1, p.birth_date AS col2, age AS col3, p.name AS name_player",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWITH DISTINCT p,\n  CAST(split(p.birth_date, '/')[0] AS INT64) AS birth_year,\n  CAST(split(p.birth_date, '/')[1] AS INT64) AS birth_month,\n  CAST(split(p.birth_date, '/')[2] AS INT64) AS birth_day\nWITH p, birth_year, birth_month, birth_day,\n  2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age\nWHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6')\n   OR (CAST(p.nba_championships AS INT64) <= 2 AND (birth_year * 10000 + birth_month * 100 + birth_day) <= 19471014)\nRETURN p.nationality AS col1, p.birth_date AS col2, age AS col3, p.name AS name_player",
+    "error": "Catalog exception: function SPLIT does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWITH DISTINCT p, CAST(p.birth_date AS DATE) AS bdate\nWITH p, 2026 - DATE_PART('year', bdate) - CASE WHEN DATE_PART('month', bdate) > 10 OR (DATE_PART('month', bdate) = 10 AND DATE_PART('day', bdate) > 14) THEN 1 ELSE 0 END AS age\nWHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND age > 78)\nRETURN p.nationality AS col1, p.birth_date AS col2, age AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 5
+ },
+ "filter_queries_player#4": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team {team_name: 'Cedevita Olimpija'}), (p)-[:MentionedIn]->(d:Document) WHERE p.birth_date IS NOT NULL WITH p, t, date(REPLACE(p.birth_date, '/', '-')) AS b, date('2026-10-14') AS today WITH p, t, b, date_diff('year', b, today) - CASE WHEN date_part('month', b) > date_part('month', today) OR (date_part('month', b) = date_part('month', today) AND date_part('day', b) > date_part('day', today)) THEN 1 ELSE 0 END AS age RETURN age AS col1, p.birth_date AS col2, t.team_name AS col3, p.name AS name_player",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team {team_name: 'Cedevita Olimpija'}), (p)-[:MentionedIn]->(:Document) WITH DISTINCT p, t, CAST(split_part(p.birth_date, '/', 0) AS INT64) AS birth_year, CAST(split_part(p.birth_date, '/', 1) AS INT64) AS birth_month, CAST(split_part(p.birth_date, '/', 2) AS INT64) AS birth_day WITH p, t, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age RETURN age AS col1, p.birth_date AS col2, t.team_name AS col3, p.name AS name_player",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team) WHERE t.team_name = 'Cedevita Olimpija' AND p.birth_date IS NOT NULL WITH DISTINCT p, t, CAST(split_part(p.birth_date, '/', 0) AS INT64) AS birth_year, CAST(split_part(p.birth_date, '/', 1) AS INT64) AS birth_month, CAST(split_part(p.birth_date, '/', 2) AS INT64) AS birth_day WITH p, t, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age RETURN age AS col1, p.birth_date AS col2, t.team_name AS col3, p.name AS name_player",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) WHERE p.current_team = 'Cedevita Olimpija' AND p.birth_date IS NOT NULL WITH DISTINCT p, CAST(split_part(p.birth_date, '/', 0) AS INT64) AS birth_year, CAST(split_part(p.birth_date, '/', 1) AS INT64) AS birth_month, CAST(split_part(p.birth_date, '/', 2) AS INT64) AS birth_day WITH p, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS age RETURN age AS col1, p.birth_date AS col2, p.current_team AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 0
+ },
+ "filter_queries_player#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.nba_championships AS INT64) = 0 RETURN DISTINCT p.fiba_world_cup AS col1, p.nba_championships AS col2, p.birth_date AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 31
+ },
+ "filter_queries_player#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.birth_date = '1973/11/25' RETURN p.college AS col1, p.birth_date AS col2, p.draft_year AS col3, p.name AS name_player LIMIT 1",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "filter_queries_player#7": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.draft_year AS INT64) <= 2018 AND CAST(p.fiba_world_cup AS INT64) > 0 RETURN DISTINCT CAST(p.fiba_world_cup AS INT64) AS col1, CAST(p.draft_year AS INT64) AS col2, p.name AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 7
+ },
+ "filter_queries_player#8": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE CAST(p.fiba_world_cup AS INT64) > 0 AND p.nationality <> 'Azerbaijani' RETURN DISTINCT p.position AS col1, p.nba_championships AS col2, p.fiba_world_cup AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 11
+ },
+ "filter_queries_player#9": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE CAST(p.draft_pick AS INT64) < 24\n  AND CAST(p.draft_pick AS INT64) >= 10\nRETURN DISTINCT CAST(p.draft_pick AS INT64) AS col1,\n       CAST(p.nba_championships AS INT64) AS col2,\n       p.current_team AS col3,\n       p.name AS name_player\nORDER BY col1, name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document)\nWHERE regexp_matches(p.draft_pick, '^[0-9]+$')\n  AND CAST(p.draft_pick AS INT64) < 24\n  AND CAST(p.draft_pick AS INT64) >= 10\nRETURN CAST(p.draft_pick AS INT64) AS col1,\n       p.nba_championships AS col2,\n       p.current_team AS col3,\n       p.name AS name_player\nORDER BY col1, name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 38
+ },
+ "filter_queries_team#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document), (o:Owner)-[:Owns]->(t) WHERE o.name = 'William Chisholm' RETURN DISTINCT t.founded_year AS col1, o.name AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team) WHERE o.name = 'William Chisholm' RETURN t.founded_year AS col1, o.name AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team) WHERE lower(o.name) CONTAINS 'william chisholm' RETURN t.founded_year AS col1, o.name AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document)<-[:MentionedIn]-(o:Owner) WHERE lower(o.name) CONTAINS 'chisholm' RETURN DISTINCT t.founded_year AS col1, o.name AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 0
+ },
+ "filter_queries_team#10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document), (o:Owner)-[:Owns]->(t) WHERE CAST(t.founded_year AS INT64) > 1967 OR t.team_name <> 'Charlotte Hornets' OR t.team_name = 'Detroit Pistons' OR CAST(t.founded_year AS INT64) >= 1989 RETURN DISTINCT t.team_name AS col1, t.founded_year AS col2, o.name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 208
+ },
+ "filter_queries_team#11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document), (t)-[:LocatedIn]->(c:City)\nWHERE CAST(t.founded_year AS INT64) >= 1949 AND CAST(t.founded_year AS INT64) = 1949\nRETURN DISTINCT c.city_name AS col1, t.founded_year AS col2, t.team_name AS col3, t.team_name AS name_team\nUNION\nMATCH (t:Team)-[:MentionedIn]->(d:Document), (t)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t)\nWHERE o.name <> 'Ted Leonsis' AND o.name <> 'Professional Basketball Club LLC'\nRETURN DISTINCT c.city_name AS col1, t.founded_year AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 111
+ },
+ "filter_queries_team#12": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City), (t)-[:MentionedIn]->(:Document) OPTIONAL MATCH (o:Owner)-[:Owns]->(t) WITH t, c, collect(o.name) AS owner_names WHERE (CAST(t.founded_year AS INT64) > 1989 AND NOT ('Gabe Plotkin and Rick Schnall' IN owner_names)) OR ('Atlanta Spirit LLC' IN owner_names AND CAST(t.founded_year AS INT64) = 1967) RETURN DISTINCT c.city_name AS col1, t.founded_year AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 9
+ },
+ "filter_queries_team#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document), (o:Owner)-[:Owns]->(t) WHERE CAST(t.founded_year AS INT64) < 1989 RETURN DISTINCT o.name AS col1, t.championships AS col2, t.founded_year AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 127
+ },
+ "filter_queries_team#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(td:Document), (o:Owner)-[:Owns]->(t) WHERE CAST(t.founded_year AS INT64) >= 1967 AND o.name <> 'Jim Morris' RETURN DISTINCT t.founded_year AS col1, o.name AS col2, t.team_name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 102
+ },
+ "filter_queries_team#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document) OPTIONAL MATCH (t)-[:LocatedIn]->(c:City) WHERE CAST(t.founded_year AS INT64) < 1949 OR (c.city_name IS NOT NULL AND c.city_name <> 'Oklahoma City') RETURN DISTINCT t.founded_year AS col1, t.team_name AS col2, c.city_name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 382
+ },
+ "filter_queries_team#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)\nOPTIONAL MATCH (o:Owner)-[:Owns]->(t)\nWHERE o.name <> 'Herb Simon' OR CAST(t.championships AS INT64) = 3\nRETURN o.name AS col1, t.founded_year AS col2, t.championships AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 440
+ },
+ "filter_queries_team#9": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(d:Document) OPTIONAL MATCH (t)-[:LocatedIn]->(c:City) WHERE (t.founded_year IS NOT NULL AND CAST(t.founded_year AS INT64) <= 1978) OR t.team_name = 'Dallas Mavericks' OR (t.championships IS NOT NULL AND CAST(t.championships AS INT64) > 3) OR c.city_name = 'Atlanta' RETURN DISTINCT t.championships AS col1, t.founded_year AS col2, c.city_name AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 366
+ },
+ "join_queries#10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document) RETURN DISTINCT t.team_name AS col1, c.city_name AS col2, o.name AS col3, t.team_name AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 464
+ },
+ "join_queries#11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[pf:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t) RETURN p.fiba_world_cup AS col1, p.name AS col2, t.team_name AS col3, o.name AS col4, c.state_name AS col5, p.name AS name_player, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 5880
+ },
+ "join_queries#12": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document), (p)-[r:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City) RETURN DISTINCT c.state_name AS col1, p.name AS col2, p.college AS col3, t.founded_year AS col4, t.team_name AS col5, p.name AS name_player, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 1292
+ },
+ "join_queries#13": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (p)-[:MentionedIn]->(dp:Document), (t)-[:MentionedIn]->(dt:Document), (c)-[:MentionedIn]->(dc:Document) WHERE r.tenure = 'latest' AND p.position IN ['Frontcourt', 'Backcourt'] RETURN c.population AS col1, p.position AS col2, c.city_name AS col3, t.founded_year AS col4, p.name AS col5, p.name AS name_player, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 109751
+ },
+ "join_queries#15": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (p:Player)-[r:PlaysFor]->(t), (p)-[:MentionedIn]->(:Document) WHERE r.tenure = 'latest' RETURN o.name AS col1, t.founded_year AS col2, c.city_name AS col3, CASE WHEN o.birth_date IS NULL THEN NULL ELSE CAST('2026' AS INT64) - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END END AS col4, p.nationality AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (p:Player)-[r:PlaysFor]->(t), (p)-[:MentionedIn]->(:Document) WHERE r.tenure = 'latest' RETURN o.name AS col1, t.founded_year AS col2, c.city_name AS col3, CASE WHEN o.birth_date IS NULL OR o.birth_date = '' THEN NULL ELSE CAST('2026' AS INT64) - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END END AS col4, p.nationality AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (p:Player)-[r:PlaysFor]->(t), (p)-[:MentionedIn]->(:Document) WHERE r.tenure = 'latest' RETURN o.name AS col1, t.founded_year AS col2, c.city_name AS col3, CASE WHEN TRY_CAST(split_part(o.birth_date, '/', 1) AS INT64) IS NULL OR TRY_CAST(split_part(o.birth_date, '/', 2) AS INT64) IS NULL OR TRY_CAST(split_part(o.birth_date, '/', 3) AS INT64) IS NULL THEN NULL ELSE 2026 - TRY_CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN TRY_CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (TRY_CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND TRY_CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END END AS col4, p.nationality AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <CASE WHEN TRY_CAST(split_part(o.birth_date, '/', 1) AS>: expected rule oC_ProjectionItem (line: 1, offset: 365)\n\"MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document) OPTIONAL MATCH (p:Player)-[r:PlaysFor]->(t) WHERE r.tenure = 'latest' AND (p)-[:MentionedIn]->(:Document) RETURN o.name AS col1, t.founded_year AS col2, c.city_name AS col3, CASE WHEN o.birth_date IS NULL OR o.birth_date = '' OR NOT regexp_matches(o.birth_date, '^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$') THEN NULL ELSE 2026 - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END END AS col4, p.nationality AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 793499
+ },
+ "join_queries#18": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document), (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:MentionedIn]->(:Document), (t)-[:LocatedIn]->(c:City)-[:MentionedIn]->(:Document), (o:Owner)-[:Owns]->(t), (o)-[:MentionedIn]->(:Document) RETURN DISTINCT p.nationality AS col1, p.olympic_gold_medals AS col2, c.city_name AS col3, t.team_name AS col4, p.draft_pick AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 5880
+ },
+ "join_queries#19": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[r:Owns]->(t), (p)-[:MentionedIn]->(pd:Document), (t)-[:MentionedIn]->(td:Document), (c)-[:MentionedIn]->(cd:Document), (o)-[:MentionedIn]->(od:Document) RETURN DISTINCT c.state_name AS col1, CAST(p.olympic_gold_medals AS INT64) AS col2, t.team_name AS col3, p.college AS col4, CAST(r.since_year AS INT64) AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[r:Owns]->(t), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (o)-[:MentionedIn]->(:Document) RETURN DISTINCT c.state_name AS col1, CASE WHEN p.olympic_gold_medals IS NULL OR p.olympic_gold_medals = 'unknown' THEN NULL ELSE CAST(p.olympic_gold_medals AS INT64) END AS col2, t.team_name AS col3, p.college AS col4, CASE WHEN r.since_year IS NULL OR r.since_year = 'unknown' THEN NULL ELSE CAST(r.since_year AS INT64) END AS col5, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 5880
+ },
+ "join_queries#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team) WHERE p.current_team = t.team_name AND EXISTS { MATCH (p)-[:MentionedIn]->(:Document) } AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } RETURN t.founded_year AS col1, t.team_name AS col2, p.name AS col3, p.current_team AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 129
+ },
+ "join_queries#4": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document), (p)-[r:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City) OPTIONAL MATCH (p)-[:MentionedIn]->(pd:Document) WITH DISTINCT p, t, c, date_diff('year', CAST(p.birth_date AS DATE), DATE '2026-10-14') - CASE WHEN date_part('month', CAST(p.birth_date AS DATE)) > 10 OR (date_part('month', CAST(p.birth_date AS DATE)) = 10 AND date_part('day', CAST(p.birth_date AS DATE)) > 14) THEN 1 ELSE 0 END AS age RETURN p.nationality AS col1, age AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": "Parser exception: Invalid input <date_diff('year', CAST(p.birth_date AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 1, offset: 239)\n\"MATCH (p:Player)-[:MentionedIn]->(d:Document), (p)-[r:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City) OPTIONAL MATCH (p)-[:Mentione"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document), (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City) WITH DISTINCT p, t, c, date_diff('year', CAST(p.birth_date AS DATE), CAST('2026-10-14' AS DATE)) - CASE WHEN date_part('month', CAST(p.birth_date AS DATE)) > 10 OR (date_part('month', CAST(p.birth_date AS DATE)) = 10 AND date_part('day', CAST(p.birth_date AS DATE)) > 14) THEN 1 ELSE 0 END AS age RETURN p.nationality AS col1, age AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document), (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City) WITH DISTINCT p, t, c, 2026 - date_part('year', CAST(p.birth_date AS DATE)) - CASE WHEN date_part('month', CAST(p.birth_date AS DATE)) > 10 OR (date_part('month', CAST(p.birth_date AS DATE)) = 10 AND date_part('day', CAST(p.birth_date AS DATE)) > 14) THEN 1 ELSE 0 END AS age RETURN p.nationality AS col1, age AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 1292
+ },
+ "join_queries#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document) RETURN DISTINCT c.city_name AS col1, c.population AS col2, t.founded_year AS col3, c.city_name AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 249
+ },
+ "join_queries#7": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document) RETURN DISTINCT t.team_name AS col1, c.city_name AS col2, t.founded_year AS col3, o.name AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 464
+ },
+ "join_queries#8": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[r:Owns]->(t:Team), (o)-[:MentionedIn]->(od:Document), (t)-[:MentionedIn]->(td:Document) RETURN DISTINCT o.name AS col1, r.since_year AS col2, t.team_name AS col3, t.founded_year AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 208
+ },
+ "join_queries#9": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team), (o)-[:MentionedIn]->(od:Document), (t)-[:MentionedIn]->(td:Document) WHERE o.name = o.name RETURN DISTINCT t.team_name AS col1, t.team_name AS col2, t.founded_year AS col3, o.nationality AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 208
+ },
+ "mixed_queries_agg_join#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document), (p:Player)-[r:PlaysFor]->(t), (p)-[:MentionedIn]->(:Document) WHERE r.tenure = 'latest' WITH t, MIN(CAST(p.olympic_gold_medals AS INT64)) AS lowest_medals RETURN t.team_name AS col1, lowest_medals AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 59
+ },
+ "mixed_queries_agg_join#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:Owns]->(t:Team)-[:LocatedIn]->(c:City), (o)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document) RETURN o.nationality AS col1, MIN(CAST(c.population AS INT64)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 4
+ },
+ "mixed_queries_filter_agg_join#10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(pd:Document), (t:Team)-[:MentionedIn]->(td:Document), (p)-[:PlaysFor]->(t), (o:Owner)-[:Owns]->(t), (o)-[:MentionedIn]->(od:Document), (t)-[:LocatedIn]->(c:City), (c)-[:MentionedIn]->(cd:Document) WHERE p.draft_year IS NOT NULL AND (CAST(p.draft_year AS INT64) <= 2005 OR p.position = 'Backcourt' OR (p.draft_pick IS NOT NULL AND CAST(p.draft_pick AS INT64) <= 41)) WITH DISTINCT t, c RETURN t.team_name AS col1, SUM(CAST(c.area AS DOUBLE) * 2.58999) AS col2",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(pd:Document), (t:Team)-[:MentionedIn]->(td:Document), (p)-[:PlaysFor]->(t), (o:Owner)-[:Owns]->(t), (o)-[:MentionedIn]->(od:Document), (t)-[:LocatedIn]->(c:City), (c)-[:MentionedIn]->(cd:Document) WHERE (CASE WHEN regexp_matches(p.draft_year, '^[0-9]+$') THEN CAST(p.draft_year AS INT64) ELSE NULL END <= 2005 OR p.position = 'Backcourt' OR CASE WHEN regexp_matches(p.draft_pick, '^[0-9]+$') THEN CAST(p.draft_pick AS INT64) ELSE NULL END <= 41) WITH DISTINCT t, c WITH t, SUM(CASE WHEN regexp_matches(c.area, '^[0-9]+(\\\\.[0-9]+)?$') THEN CAST(c.area AS DOUBLE) * 2.58999 ELSE 0.0 END) AS total_area RETURN t.team_name AS col1, total_area AS col2",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(pd:Document), (t:Team)-[:MentionedIn]->(td:Document), (p)-[:PlaysFor]->(t), (o:Owner)-[:Owns]->(t), (o)-[:MentionedIn]->(od:Document), (t)-[:LocatedIn]->(c:City), (c)-[:MentionedIn]->(cd:Document) WHERE CAST(CASE WHEN p.draft_year = 'unknown' THEN '9999' ELSE p.draft_year END AS INT64) <= 2005 OR p.position = 'Backcourt' OR CAST(CASE WHEN p.draft_pick = 'unknown' THEN '999999' ELSE p.draft_pick END AS INT64) <= 41 WITH DISTINCT t, c RETURN t.team_name AS col1, CAST(CASE WHEN c.area = 'unknown' THEN '0' ELSE c.area END AS DOUBLE) * 2.58999 AS col2",
+    "error": "Conversion exception: Cast failed. not specified is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(pd:Document), (t:Team)-[:MentionedIn]->(td:Document), (p)-[:PlaysFor]->(t), (o:Owner)-[:Owns]->(t), (o)-[:MentionedIn]->(od:Document), (t)-[:LocatedIn]->(c:City), (c)-[:MentionedIn]->(cd:Document) WHERE (TRY_CAST(p.draft_year AS INT64) <= 2005 OR p.position = 'Backcourt' OR TRY_CAST(p.draft_pick AS INT64) <= 41) WITH DISTINCT t, c RETURN t.team_name AS col1, SUM(TRY_CAST(c.area AS DOUBLE) * 2.58999) AS col2",
+    "error": "Parser exception: Invalid input <MATCH (p:Player)-[:MentionedIn]->(pd:Document), (t:Team)-[:MentionedIn]->(td:Document), (p)-[:PlaysFor]->(t), (o:Owner)-[:Owns]->(t), (o)-[:MentionedIn]->(od:Document), (t)-[:LocatedIn]->(c:City), (c)-[:MentionedIn]->(cd:Document) WHERE (TRY_CAST(p.draft_year AS>: ex"
+   }
+  ],
+  "n_rows": null
+ },
+ "mixed_queries_filter_agg_join#11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document), (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team) WHERE ((t.team_name <> 'Houston Rockets' AND CAST(p.nba_championships AS INT64) > 2) OR (CAST(t.founded_year AS INT64) <> 1949 AND CAST(t.championships AS INT64) <> 1)) RETURN p.position AS col1, SUM(CAST(p.mvp_awards AS INT64)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 3
+ },
+ "mixed_queries_filter_agg_join#12": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[pf:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (o)-[:MentionedIn]->(:Document) WHERE pf.tenure = 'latest' AND ((c.city_name = 'Brooklyn' AND CAST(p.nba_championships AS INT64) < 0) OR (t.team_name <> 'Detroit Pistons' AND CAST(p.draft_pick AS INT64) <> 41)) WITH DISTINCT o.nationality AS nationality, p MATCH (p)-[:MentionedIn]->(:Document) WITH nationality, MIN(CAST(p.olympic_gold_medals AS INT64)) AS medals RETURN nationality AS col1, medals AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 4
+ },
+ "mixed_queries_filter_agg_join#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor {tenure: 'latest'}]->(t:Team)\nWHERE p.college = 'Michigan State University'\n  AND strptime(p.birth_date, '%Y/%m/%d') <= strptime('1964/10/14', '%Y/%m/%d')\n  AND EXISTS { MATCH (p)-[:MentionedIn]->(:Document) }\n  AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) }\nRETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS DOUBLE)) AS col2",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team)\nWHERE p.college = 'Michigan State University'\n  AND EXISTS { MATCH (p)-[:MentionedIn]->(:Document) }\n  AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) }\n  AND (\n    CAST(split_part(p.birth_date, '/', 1) AS INT64) < 1964\n    OR (\n      CAST(split_part(p.birth_date, '/', 1) AS INT64) = 1964\n      AND (\n        CAST(split_part(p.birth_date, '/', 2) AS INT64) < 10\n        OR (\n          CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10\n          AND CAST(split_part(p.birth_date, '/', 3) AS INT64) <= 14\n        )\n      )\n    )\n  )\nRETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS DOUBLE)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "mixed_queries_filter_agg_join#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team) WHERE EXISTS { MATCH (p)-[:MentionedIn]->(:Document) } AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } AND (CAST(p.nba_championships AS INT64) < 0 OR date_diff('year', strptime(p.birth_date, '%Y/%m/%d'), date('2026-10-14')) >= 42) RETURN t.team_name AS col1, AVG(CAST(p.fiba_world_cup AS DOUBLE)) AS col2",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team) WHERE EXISTS { MATCH (p)-[:MentionedIn]->(:Document) } AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } AND (CAST(p.nba_championships AS INT64) < 0 OR CAST(split_part(p.birth_date, '/', 1) AS INT64) < 1984 OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) = 1984 AND (CAST(split_part(p.birth_date, '/', 2) AS INT64) < 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) <= 14)))) RETURN t.team_name AS col1, AVG(CAST(p.fiba_world_cup AS DOUBLE)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 22
+ },
+ "mixed_queries_filter_agg_join#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position IN ['Frontcourt', 'Backcourt'] AND ((CAST(p.nba_championships AS INT64) <= 2) OR (CAST(p.mvp_awards AS INT64) < 1)) AND p.birth_date IS NOT NULL WITH DISTINCT p, date_diff('year', CAST(p.birth_date AS DATE), DATE('2026-10-14')) AS age RETURN p.position AS col1, AVG(age) AS col2",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position IN ['Frontcourt', 'Backcourt'] AND ((CAST(p.nba_championships AS INT64) <= 2) OR (CAST(p.mvp_awards AS INT64) < 1)) AND p.birth_date IS NOT NULL WITH DISTINCT p, date_part('year', DATE('2026-10-14')) - date_part('year', CAST(p.birth_date AS DATE)) - CASE WHEN date_part('month', CAST(p.birth_date AS DATE)) > 10 OR (date_part('month', CAST(p.birth_date AS DATE)) = 10 AND date_part('day', CAST(p.birth_date AS DATE)) > 14) THEN 1 ELSE 0 END AS age RETURN p.position AS col1, AVG(age) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "mixed_queries_filter_agg_join#7": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:MentionedIn]->(pd:Document), (t)-[:MentionedIn]->(td:Document) WHERE r.tenure = 'latest' AND p.olympic_gold_medals = '0' AND p.position <> 'Backcourt' AND t.founded_year <> '1989' WITH DISTINCT p, t RETURN t.team_name AS col1, AVG(CAST(p.fiba_world_cup AS INT64)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 10
+ },
+ "mixed_queries_filter_agg_join#9": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document), (p)-[:PlaysFor]->(:Team) WHERE p.nationality IS NOT NULL AND (p.nationality = 'British' OR p.birth_date = '1972/3/6' OR DATE_DIFF('year', CAST(p.birth_date AS DATE), DATE('2026-10-14')) >= 42) RETURN p.nationality AS col1, COUNT(DISTINCT p) AS col2",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document), (p)-[:PlaysFor]->(:Team) WHERE p.nationality IS NOT NULL AND (p.nationality = 'British' OR p.birth_date = '1972/3/6' OR CAST(p.birth_date AS DATE) <= CAST('1984-10-14' AS DATE)) RETURN p.nationality AS col1, COUNT(DISTINCT p) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 8
+ },
+ "mixed_queries_filter_agg_player#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:MentionedIn]->(pd:Document), (t)-[:MentionedIn]->(td:Document) WHERE r.tenure = 'latest' AND CAST(p.draft_pick AS INT64) < 3 RETURN t.team_name AS col1, MIN(CAST(p.olympic_gold_medals AS INT64)) AS col2",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:MentionedIn]->(pd:Document), (t)-[:MentionedIn]->(td:Document) WHERE r.tenure = 'latest' AND p.draft_pick <> 'unknown' AND p.olympic_gold_medals <> 'unknown' AND CAST(p.draft_pick AS INT64) < 3 RETURN t.team_name AS col1, MIN(CAST(p.olympic_gold_medals AS INT64)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 11
+ },
+ "mixed_queries_filter_agg_player#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.nationality = 'Bahamian' AND CAST(p.olympic_gold_medals AS INT64) <= 0 WITH DISTINCT p RETURN p.nationality AS col1, SUM(CAST(p.olympic_gold_medals AS INT64)) AS col2",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (p:Player) WHERE p.nationality = 'Bahamian' AND COALESCE(CAST(p.olympic_gold_medals AS INT64), 0) <= 0 RETURN p.nationality AS col1, SUM(COALESCE(CAST(p.olympic_gold_medals AS INT64), 0)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "mixed_queries_filter_agg_player#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document)\nWHERE (p.name = 'Antonius Cleveland' OR (p.nba_championships IS NOT NULL AND CAST(p.nba_championships AS INT64) >= 0))\n  AND p.birth_date IS NOT NULL\nRETURN p.nationality AS col1, COUNT(DISTINCT p.name) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 8
+ },
+ "mixed_queries_filter_agg_player#4": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) WHERE p.position IN ['Frontcourt', 'Backcourt'] AND p.nba_championships = '0' AND p.nba_championships <> '2' AND CAST(p.draft_year AS INT64) > 2014 WITH p.position AS col1, MAX(CAST(p.mvp_awards AS INT64)) AS col2 RETURN col1 AS col1, col2 AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "mixed_queries_filter_agg_player#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:MentionedIn]->(:Document), (p:Player)-[:PlaysFor]->(t), (p)-[:MentionedIn]->(:Document) WHERE p.current_team = 'Boston Celtics' OR CAST(p.nba_championships AS INT64) <= 0 OR CAST(p.fiba_world_cup AS INT64) < 0 WITH DISTINCT t, p RETURN t.team_name AS col1, AVG(CAST(p.fiba_world_cup AS DOUBLE)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 52
+ },
+ "mixed_queries_filter_agg_player#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document) WHERE r.tenure = 'latest' AND ((CAST(p.fiba_world_cup AS INT64) < 0 AND CAST(p.mvp_awards AS INT64) <= 0) OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) > 1948 OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) = 1948 AND (CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) > 14))) AND CAST(p.fiba_world_cup AS INT64) >= 0) WITH t, MIN(CAST(p.fiba_world_cup AS INT64)) AS lowest_fiba RETURN t.team_name AS col1, lowest_fiba AS col2",
+    "error": "Parser exception: Invalid input <MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document) WHERE r.tenure = 'latest' AND ((CAST(p.fiba_world_cup AS INT64) < 0 AND CAST(p.mvp_awards AS INT64) <= 0) OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) > 1"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team) WHERE r.tenure = 'latest' AND EXISTS { MATCH (p)-[:MentionedIn]->(:Document) } AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } AND ((CAST(p.fiba_world_cup AS INT64) < 0 AND CAST(p.mvp_awards AS INT64) <= 0) OR (strptime(p.birth_date, '%Y/%m/%d') > strptime('1948/10/14', '%Y/%m/%d') AND CAST(p.fiba_world_cup AS INT64) >= 0)) WITH t, MIN(CAST(p.fiba_world_cup AS INT64)) AS lowest_fiba RETURN t.team_name AS col1, lowest_fiba AS col2",
+    "error": "Catalog exception: function STRPTIME does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team) WHERE r.tenure = 'latest' AND EXISTS { MATCH (p)-[:MentionedIn]->(:Document) } AND EXISTS { MATCH (t)-[:MentionedIn]->(:Document) } AND ((CAST(p.fiba_world_cup AS INT64) < 0 AND CAST(p.mvp_awards AS INT64) <= 0) OR (((CAST(split(p.birth_date, '/')[0] AS INT64) > 1948) OR (CAST(split(p.birth_date, '/')[0] AS INT64) = 1948 AND CAST(split(p.birth_date, '/')[1] AS INT64) > 10) OR (CAST(split(p.birth_date, '/')[0] AS INT64) = 1948 AND CAST(split(p.birth_date, '/')[1] AS INT64) = 10 AND CAST(split(p.birth_date, '/')[2] AS INT64) > 14)) AND CAST(p.fiba_world_cup AS INT64) >= 0)) WITH t, MIN(CAST(p.fiba_world_cup AS INT64)) AS lowest_fiba RETURN t.team_name AS col1, lowest_fiba AS col2",
+    "error": "Catalog exception: function SPLIT does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team), (p)-[:MentionedIn]->(pd:Document), (t)-[:MentionedIn]->(td:Document) WHERE r.tenure = 'latest' AND ((CAST(p.fiba_world_cup AS INT64) < 0 AND CAST(p.mvp_awards AS INT64) <= 0) OR (CAST(REPLACE(p.birth_date, '/', '-') AS DATE) > CAST('1948-10-14' AS DATE) AND CAST(p.fiba_world_cup AS INT64) >= 0)) WITH t, MIN(CAST(p.fiba_world_cup AS INT64)) AS lowest_fiba RETURN t.team_name AS col1, lowest_fiba AS col2",
+    "error": "Catalog exception: function REPLACE does not exist."
+   }
+  ],
+  "n_rows": null
+ },
+ "mixed_queries_filter_join#10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(dp:Document)\nMATCH (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City)\nMATCH (o:Owner)-[:Owns]->(t)\nMATCH (t)-[:MentionedIn]->(dt:Document)\nMATCH (c)-[:MentionedIn]->(dc:Document)\nMATCH (o)-[:MentionedIn]->(do:Document)\nWHERE p.olympic_gold_medals = '0'\n   OR p.position <> 'Backcourt'\n   OR c.gdp = '252200'\nRETURN DISTINCT\n  p.position AS col1,\n  date_diff('year', strptime(o.birth_date, '%Y/%m/%d'), strptime('2026/10/14', '%Y/%m/%d')) AS col2,\n  CAST(t.championships AS INT64) AS col3,\n  c.city_name AS col4,\n  p.name AS name_player,\n  t.team_name AS name_team,\n  o.name AS name_manager,\n  c.city_name AS name_city",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(dp:Document)\nMATCH (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City)\nMATCH (o:Owner)-[:Owns]->(t)\nMATCH (t)-[:MentionedIn]->(dt:Document)\nMATCH (c)-[:MentionedIn]->(dc:Document)\nMATCH (o)-[:MentionedIn]->(do:Document)\nWHERE p.olympic_gold_medals = '0'\n   OR p.position <> 'Backcourt'\n   OR c.gdp = '252200'\nRETURN DISTINCT\n  p.position AS col1,\n  2026 - CAST(split_part(o.birth_date, '/', 0) AS INT64)\n    - CASE\n        WHEN CAST(split_part(o.birth_date, '/', 1) AS INT64) > 10\n          OR (CAST(split_part(o.birth_date, '/', 1) AS INT64) = 10\n              AND CAST(split_part(o.birth_date, '/', 2) AS INT64) > 14)\n        THEN 1 ELSE 0\n      END AS col2,\n  CAST(t.championships AS INT64) AS col3,\n  c.city_name AS col4,\n  p.name AS name_player,\n  t.team_name AS name_team,\n  o.name AS name_manager,\n  c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(dp:Document)\nMATCH (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City)\nMATCH (o:Owner)-[:Owns]->(t)\nMATCH (t)-[:MentionedIn]->(dt:Document)\nMATCH (c)-[:MentionedIn]->(dc:Document)\nMATCH (o)-[:MentionedIn]->(do:Document)\nWHERE p.olympic_gold_medals = '0'\n   OR p.position <> 'Backcourt'\n   OR c.gdp = '252200'\nRETURN DISTINCT\n  p.position AS col1,\n  CASE\n    WHEN o.birth_date IS NULL OR o.birth_date = '' THEN NULL\n    ELSE 2026 - CAST(split_part(o.birth_date, '/', 1) AS INT64)\n      - CASE\n          WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10\n            OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10\n                AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14)\n          THEN 1 ELSE 0\n        END\n  END AS col2,\n  CAST(t.championships AS INT64) AS col3,\n  c.city_name AS col4,\n  p.name AS name_player,\n  t.team_name AS name_team,\n  o.name AS name_manager,\n  c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(dp:Document)\nMATCH (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City)\nMATCH (o:Owner)-[:Owns]->(t)\nMATCH (t)-[:MentionedIn]->(dt:Document)\nMATCH (c)-[:MentionedIn]->(dc:Document)\nMATCH (o)-[:MentionedIn]->(do:Document)\nWHERE p.olympic_gold_medals = '0'\n   OR p.position <> 'Backcourt'\n   OR c.gdp = '252200'\nRETURN DISTINCT\n  p.position AS col1,\n  CASE\n    WHEN o.birth_date IS NULL OR o.birth_date = '' THEN NULL\n    ELSE 2026 - CAST(NULLIF(split_part(o.birth_date, '/', 1), '') AS INT64)\n      - CASE\n          WHEN CAST(NULLIF(split_part(o.birth_date, '/', 2), '') AS INT64) > 10\n            OR (CAST(NULLIF(split_part(o.birth_date, '/', 2), '') AS INT64) = 10\n                AND CAST(NULLIF(split_part(o.birth_date, '/', 3), '') AS INT64) > 14)\n          THEN 1 ELSE 0\n        END\n  END AS col2,\n  CAST(NULLIF(t.championships, '') AS INT64) AS col3,\n  c.city_name AS col4,\n  p.name AS name_player,\n  t.team_name AS name_team,\n  o.name AS name_manager,\n  c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 776
+ },
+ "mixed_queries_filter_join#11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(dp:Document), (t)-[:MentionedIn]->(dt:Document), (c)-[:MentionedIn]->(dc:Document), (o)-[:MentionedIn]->(do:Document) WHERE r.tenure = 'latest' AND (((t.founded_year IS NOT NULL AND CAST(t.founded_year AS INT64) <= 1989) AND p.college = 'University of Connecticut') OR (p.fiba_world_cup IS NOT NULL AND CAST(p.fiba_world_cup AS INT64) >= 1 AND t.team_name <> 'Milwaukee Bucks')) RETURN DISTINCT c.city_name AS col1, p.draft_year AS col2, o.name AS col3, p.name AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 332
+ },
+ "mixed_queries_filter_join#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document), (p)-[:PlaysFor]->(t:Team)-[:MentionedIn]->(:Document), (t)-[:LocatedIn]->(c:City) WHERE c.city_name <> 'Los Angeles' OR CAST(t.founded_year AS INT64) < 1967 RETURN DISTINCT CAST(p.mvp_awards AS INT64) AS col1, CAST(t.championships AS INT64) AS col2, CAST(p.draft_year AS INT64) AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 2952
+ },
+ "mixed_queries_filter_join#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(dp:Document), (t)-[:MentionedIn]->(dt:Document), (c)-[:MentionedIn]->(dc:Document), (o)-[:MentionedIn]->(do:Document) WHERE (o.birth_date IS NOT NULL AND date_diff('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE), DATE('2026-10-14')) <= 65) OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) <= 1) RETURN DISTINCT t.team_name AS col1, o.name AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+    "error": "Catalog exception: function DATE_DIFF does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(dp:Document), (t)-[:MentionedIn]->(dt:Document), (c)-[:MentionedIn]->(dc:Document), (o)-[:MentionedIn]->(do:Document) WHERE ((o.birth_date IS NOT NULL) AND (CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) > 1961 OR (CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) = 1961 AND (CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(SPLIT_PART(o.birth_date, '/', 3) AS INT64) >= 14)))) OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) <= 1) RETURN DISTINCT t.team_name AS col1, o.name AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+    "error": "Parser exception: Invalid input <MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(dp:Document), (t)-[:MentionedIn]->(dt:Document), (c)-[:MentionedIn]->(dc:Document), (o)-[:MentionedIn]->(do:Document) WHERE ((o.birth_date IS NOT NULL) AND (CA"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (o)-[:MentionedIn]->(:Document) WHERE ((o.birth_date IS NOT NULL) AND (CAST(split(o.birth_date, '/')[0] AS INT64) > 1961 OR (CAST(split(o.birth_date, '/')[0] AS INT64) = 1961 AND (CAST(split(o.birth_date, '/')[1] AS INT64) > 10 OR (CAST(split(o.birth_date, '/')[1] AS INT64) = 10 AND CAST(split(o.birth_date, '/')[2] AS INT64) >= 14)))) OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) <= 1) RETURN DISTINCT t.team_name AS col1, o.name AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+    "error": "Parser exception: Invalid input <MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (o)-[:MentionedIn]->(:Document) WHERE ((o.birth_date IS NOT NULL) AND (CAST(split"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (o)-[:MentionedIn]->(:Document) WHERE ((o.birth_date IS NOT NULL AND date_part('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE)) > 1961) OR (o.birth_date IS NOT NULL AND date_part('year', CAST(REPLACE(o.birth_date, '/', '-') AS DATE)) = 1961 AND (date_part('month', CAST(REPLACE(o.birth_date, '/', '-') AS DATE)) < 10 OR (date_part('month', CAST(REPLACE(o.birth_date, '/', '-') AS DATE)) = 10 AND date_part('day', CAST(REPLACE(o.birth_date, '/', '-') AS DATE)) <= 14))) OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) <= 1) RETURN DISTINCT t.team_name AS col1, o.name AS col2, p.fiba_world_cup AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+    "error": "Parser exception: Invalid input <MATCH (p:Player)-[:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:MentionedIn]->(:Document), (t)-[:MentionedIn]->(:Document), (c)-[:MentionedIn]->(:Document), (o)-[:MentionedIn]->(:Document) WHERE ((o.birth_date IS NOT NULL AND date_part('y"
+   }
+  ],
+  "n_rows": null
+ },
+ "mixed_queries_filter_join#9": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team)\nWHERE (p.name = 'Kobe Bean Bryant' OR (p.fiba_world_cup IS NOT NULL AND CAST(p.fiba_world_cup AS INT64) >= 0) OR (t.championships IS NOT NULL AND CAST(t.championships AS INT64) <> 3))\nRETURN p.name AS col1, p.position AS col2, t.championships AS col3, t.founded_year AS col4, p.name AS name_player, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 333
+ },
+ "select_queries_city#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) RETURN DISTINCT CAST(c.area AS DOUBLE) * 0.092903 AS col1, c.city_name AS col2, CAST(c.gdp AS DOUBLE) / 1000000.0 AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. N/A is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) RETURN DISTINCT CASE WHEN c.area IS NULL OR c.area = 'N/A' THEN NULL ELSE CAST(c.area AS DOUBLE) * 0.092903 END AS col1, c.city_name AS col2, CASE WHEN c.gdp IS NULL OR c.gdp = 'N/A' THEN NULL ELSE CAST(c.gdp AS DOUBLE) / 1000000.0 END AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. $473 billion is not in DOUBLE range."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) RETURN DISTINCT CASE WHEN c.area IS NULL OR c.area = 'N/A' THEN NULL ELSE CAST(REPLACE(c.area, ',', '') AS DOUBLE) * 0.092903 END AS col1, c.city_name AS col2, CASE WHEN c.gdp IS NULL OR c.gdp = 'N/A' THEN NULL WHEN CONTAINS(c.gdp, 'trillion') THEN CAST(REPLACE(REPLACE(REPLACE(c.gdp, '$', ''), ',', ''), ' trillion', '') AS DOUBLE) * 1000000.0 WHEN CONTAINS(c.gdp, 'billion') THEN CAST(REPLACE(REPLACE(REPLACE(c.gdp, '$', ''), ',', ''), ' billion', '') AS DOUBLE) * 1000.0 WHEN CONTAINS(c.gdp, 'million') THEN CAST(REPLACE(REPLACE(REPLACE(c.gdp, '$', ''), ',', ''), ' million', '') AS DOUBLE) ELSE CAST(REPLACE(REPLACE(c.gdp, '$', ''), ',', '') AS DOUBLE) / 1000000.0 END AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:MentionedIn]->(d:Document) RETURN DISTINCT CASE WHEN c.area IS NULL OR c.area = 'N/A' THEN NULL ELSE CAST(regexp_replace(c.area, ',', '') AS DOUBLE) * 0.092903 END AS col1, c.city_name AS col2, CASE WHEN c.gdp IS NULL OR c.gdp = 'N/A' THEN NULL WHEN CONTAINS(LOWER(c.gdp), 'trillion') THEN CAST(regexp_replace(c.gdp, '[^0-9.]', '') AS DOUBLE) * 1000000.0 WHEN CONTAINS(LOWER(c.gdp), 'billion') THEN CAST(regexp_replace(c.gdp, '[^0-9.]', '') AS DOUBLE) * 1000.0 WHEN CONTAINS(LOWER(c.gdp), 'million') THEN CAST(regexp_replace(c.gdp, '[^0-9.]', '') AS DOUBLE) ELSE CAST(regexp_replace(c.gdp, '[^0-9.]', '') AS DOUBLE) / 1000000.0 END AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. 473 billion is not in DOUBLE range."
+   }
+  ],
+  "n_rows": null
+ },
+ "select_queries_manager#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[r:Owns]->(t:Team) RETURN t.team_name AS col1, o.name AS col2, r.since_year AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 208
+ },
+ "select_queries_player#1": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) RETURN DISTINCT p.draft_pick AS col1, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ },
+ "select_queries_player#2": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(d:Document) RETURN DISTINCT p.current_team AS col1, p.name AS col2, p.mvp_awards AS col3, p.birth_date AS col4, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ },
+ "select_queries_player#3": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) RETURN DISTINCT CAST(p.olympic_gold_medals AS INT64) AS col1, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ },
+ "select_queries_player#4": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) RETURN DISTINCT CAST(p.nba_championships AS INT64) AS col1, p.name AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, p.name AS name_player ORDER BY col1, col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ },
+ "select_queries_player#5": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) RETURN DISTINCT CAST(p.olympic_gold_medals AS INT64) AS col1, p.birth_date AS col2, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ },
+ "select_queries_player#6": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) RETURN DISTINCT CAST(p.fiba_world_cup AS INT64) AS col1, CAST(p.draft_pick AS INT64) AS col2, CAST(p.mvp_awards AS INT64) AS col3, p.name AS col4, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"unknown\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:MentionedIn]->(:Document) RETURN DISTINCT CASE WHEN p.fiba_world_cup = 'unknown' THEN NULL ELSE CAST(p.fiba_world_cup AS INT64) END AS col1, CASE WHEN p.draft_pick = 'unknown' THEN NULL ELSE CAST(p.draft_pick AS INT64) END AS col2, CASE WHEN p.mvp_awards = 'unknown' THEN NULL ELSE CAST(p.mvp_awards AS INT64) END AS col3, p.name AS col4, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1690
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 97,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks",
+    "Baltimore Bullets"
+   ],
+   "quote": "Tanenbaum played two seasons (1947–49) in the Basketball Association of America as a member of the New York Knicks and Baltimore Bullets.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "Tanenbaum played two seasons (1947–49) in the Basketball Association of America as a member of the New York Knicks and Baltimore Bullets.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": 633,
+   "quote": "He scored 633 points in 70 games and tallied 162 assists.",
+   "quote_found": true
+  },
+  "position": {
+   "value": "guard/forward",
+   "quote": "A 6' 0\" guard/forward, Tanenbaum played college basketball at New York University, where he was captain of the team in 1947, and was a two-time All-American and two-time Haggerty Award winner as the outstanding player in the metropolitan area.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1300,
+  "output": 364
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "type": "player",
+ "id": 85,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Minnesota Timberwolves",
+    "Golden State Warriors",
+    "Utah Jazz",
+    "Chicago Bulls",
+    "Toronto Raptors",
+    "Cleveland Cavaliers",
+    "Seattle SuperSonics",
+    "Philadelphia 76ers"
+   ],
+   "quote": "During his National Basketball Association (NBA) career, he played with eight different teams.\n\nMarshall left college early to participate in the 1994 NBA draft. He was selected after his junior year at the University of Connecticut by the Minnesota Timberwolves, as the fourth overall pick. He was traded 40 games into his rookie season to the Golden State Warriors in exchange for power forward Tom Gugliotta on February 18, 1995.\nMarshall played with the Warriors until 2000, when he was traded to the Utah Jazz as part of a four-team deal.\nMarshall signed as a free agent with the Chicago Bulls on August 16, 2002, where he played with Jalen Rose, Kendall Gill, Jay Williams, Eddy Curry and Tyson Chandler.\nOn December 1, 2003, Marshall was traded to the Toronto Raptors along with Rose and Lonny Baxter for Antonio Davis, Jerome Williams and Chris Jefferies.\nIn June 2005, Marshall signed a four-year contract with the Cleveland Cavaliers, who were trying to build a veteran core around LeBron James.\nOn February 21, 2008, Marshall was traded to the Seattle SuperSonics in an 11-player deal that involved three organizations.\nOn September 1, 2008, Marshall agreed to terms with the Philadelphia 76ers on a one-year contract.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 8,
+   "quote": "During his National Basketball Association (NBA) career, he played with eight different teams.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1994,
+   "quote": "Marshall left college early to participate in the 1994 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 4,
+   "quote": "He was selected after his junior year at the University of Connecticut by the Minnesota Timberwolves, as the fourth overall pick.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Minnesota Timberwolves",
+   "quote": "He was selected after his junior year at the University of Connecticut by the Minnesota Timberwolves, as the fourth overall pick.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "1995–2000",
+   "quote": "He was traded 40 games into his rookie season to the Golden State Warriors in exchange for power forward Tom Gugliotta on February 18, 1995.\nMarshall played with the Warriors until 2000",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 1734,
+  "output": 680
+ }
+}

@@ -6,7 +6,8 @@
   level 1 (typed field): the graph stores the value in a field of the node; 0 by construction for LightRAG/GraphRAG
 
 Reuses the paper's loaders, gold reader and matcher (paper/uda-nba/e1_analysis.py) on the shared graphs.
-    python -I e7_strict_recall.py <repo paper/uda-nba dir> <share root with lightrag-full/, graphrag-full/, data/>
+    python -I e7_strict_recall.py <repo paper/uda-nba dir> [<share root with lightrag-full/, graphrag-full/, data/>]
+  Without the share root it reads the repo's runs/ and data/, which also hold KGGen's graph (kggen-full).
 """
 import re
 import sys
@@ -16,8 +17,9 @@ from pathlib import Path
 sys.path.insert(0, sys.argv[1])
 import e1_analysis as e1  # noqa: E402
 
-share = Path(sys.argv[2])
-e1.RUNS, e1.GOLD, e1.DOCS = share, share / 'data/ground_truth', share / 'data/docs'
+if len(sys.argv) > 2:  # a share root; without it, the repo's own runs/ and data/ (where kggen-full also lives)
+    share = Path(sys.argv[2])
+    e1.RUNS, e1.GOLD, e1.DOCS = share, share / 'data/ground_truth', share / 'data/docs'
 
 
 def strict_in_text(gold, text, field):
@@ -39,7 +41,10 @@ def strict_in_text(gold, text, field):
 
 
 gold = e1.load_gold()
-for system, loader in (('LightRAG', e1.load_lightrag), ('GraphRAG', e1.load_graphrag)):
+SYSTEMS = [('LightRAG', e1.load_lightrag), ('GraphRAG', e1.load_graphrag)]
+if (e1.RUNS / 'kggen-full/graph/edges.jsonl').exists():  # KGGen: untyped triples, the edge text is 'subject predicate object'
+    SYSTEMS.append(('KGGen', lambda: e1.load_triples('kggen-full')))
+for system, loader in SYSTEMS:
     nodes, edges, _ = loader()
     m = e1.Matcher(system, nodes)
     adj = defaultdict(list)

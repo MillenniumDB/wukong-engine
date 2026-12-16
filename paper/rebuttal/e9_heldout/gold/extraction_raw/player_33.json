@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 33,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks",
+    "San Antonio Spurs",
+    "Chicago Bulls"
+   ],
+   "quote": "Tucker would play nine seasons with the Knicks before joining the San Antonio Spurs in 1991, and after one season with the Spurs he joined the Chicago Bulls, who won the 1993 NBA Championship.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "Tucker would play nine seasons with the Knicks before joining the San Antonio Spurs in 1991, and after one season with the Spurs he joined the Chicago Bulls, who won the 1993 NBA Championship.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1982,
+   "quote": "He was then selected by the New York Knicks with the 6th overall pick of the 1982 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 6,
+   "quote": "He was then selected by the New York Knicks with the 6th overall pick of the 1982 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "He was then selected by the New York Knicks with the 6th overall pick of the 1982 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 6237,
+   "quote": "He retired after that season, having tallied 6,237 career points and 1,532 career assists.",
+   "quote_found": true
+  },
+  "position": {
+   "value": "shooting guard",
+   "quote": "A 6 ft 5 in (1.96 m) shooting guard, Tucker attended the University of Minnesota from 1978 to 1982, leading them to a Big Ten Conference championship in his senior year.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1163,
+  "output": 558
+ }
+}

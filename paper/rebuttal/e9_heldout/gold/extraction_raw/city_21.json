@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 21,
+ "facts": {
+  "state_or_province": {
+   "value": "Texas",
+   "quote": "Houston is the most populous city in the U.S. state of Texas and in the Southern United States.",
+   "quote_found": false
+  },
+  "population": {
+   "value": 2304580,
+   "quote": "The 2020 U.S. census determined Houston had a population of 2,304,580.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "The 2020 U.S. census determined Houston had a population of 2,304,580.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Houston Rockets"
+   ],
+   "quote": "The Houston Rockets are a National Basketball Association  franchise based in the city since 1971.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 18913,
+  "output": 189
+ }
+}

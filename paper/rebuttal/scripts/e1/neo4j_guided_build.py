@@ -107,6 +107,11 @@ def main() -> None:
     argv = sys.argv[1:]
     log_responses = '--log-responses' in argv
     argv = [a for a in argv if a != '--log-responses']
+    if '--model' in argv:  # E4 (rebuttal): another extraction model; non-reasoning models get no reasoning_effort
+        i = argv.index('--model')
+        B.MODEL = argv[i + 1]
+        B.MODEL_PARAMS = {} if B.MODEL.startswith('gpt-4') else B.MODEL_PARAMS
+        argv = argv[:i] + argv[i + 2:]
     out = Path(argv[argv.index('--out') + 1])
     schema_path = Path(argv[argv.index('--schema') + 1]).resolve()
     km = json.loads(schema_path.read_text())

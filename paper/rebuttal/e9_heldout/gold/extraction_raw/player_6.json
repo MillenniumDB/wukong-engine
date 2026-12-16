@@ -1,0 +1,60 @@
+{
+ "type": "player",
+ "id": 6,
+ "facts": {
+  "nba_teams": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2016,
+   "quote": "On June 23, 2016, Michineau was selected by the New Orleans Pelicans in the 2016 NBA draft and was then traded to the Los Angeles Clippers on draft night.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "New Orleans Pelicans",
+   "quote": "On June 23, 2016, Michineau was selected by the New Orleans Pelicans in the 2016 NBA draft and was then traded to the Los Angeles Clippers on draft night.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1075,
+  "output": 351
+ }
+}

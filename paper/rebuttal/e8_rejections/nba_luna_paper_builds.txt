@@ -1,0 +1,98 @@
+== x6-s5-r1: jobs {'ENTITY_EXTRACTION': 2780, 'RELATIONSHIP_EXTRACTION': 1665}; accepted observations: entities 13894, relationships 5291
+  REGEX_MISMATCH Owner.birth_date (DOCUMENT): value '1964/1' of 'Joseph Tsai'
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING tenure, edge absent from the graph: A.C. Green -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Shawn Bradley -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Ed O'Bannon -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Khalid Reeves -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Robert Pack -> Dallas Mavericks; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source City E6, target Team E1
+  MISSING tenure, edge absent from the graph: Wesley Matthews -> Utah Jazz; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source Player E24, target City E15
+  INVALID_ENDPOINT PlaysFor: source City E29, target Team E1
+  MISSING tenure, edge absent from the graph: Etan Thomas -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Dennis Rodman -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Obinna Ekezie -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Wang Zhizhi -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Gary Trent -> Dallas Mavericks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Clyde Drexler -> Houston Rockets; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Archie Clark -> Philadelphia 76ers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Darrall Imhoff -> Philadelphia 76ers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Jerry Chambers -> Philadelphia 76ers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Darryl Dawkins -> Philadelphia 76ers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Harold Pressley -> Sacramento Kings; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Greg Kite -> Sacramento Kings; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Ralph Sampson -> Sacramento Kings; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Leon Wood -> Sacramento Kings; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Olden Polynice -> Sacramento Kings; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Jae Crowder -> Miami Heat; gold plays_for: False
+  MISSING tenure, edge absent from the graph: P.J. Tucker -> Miami Heat; gold plays_for: False
+  totals: VALUE/REGEX_MISMATCH/Owner/birth_date 1; OBJECT/MISSING_VALUE/Owner/name 2; OBJECT/MISSING_VALUE/PlaysFor/tenure 40; OBJECT/INVALID_ENDPOINT/PlaysFor/None 3
+  PlaysFor rejected for missing tenure: edge present in the final graph from another observation 17, absent 23 (of which gold plays_for facts 0); invalid endpoints traced 3
+== x6-s5-r2: jobs {'ENTITY_EXTRACTION': 2780, 'RELATIONSHIP_EXTRACTION': 1668}; accepted observations: entities 13866, relationships 5145
+  REGEX_MISMATCH Owner.birth_date (DOCUMENT): value '1957' of 'Tilman Fertitta'
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING tenure, edge absent from the graph: Anthony Parker -> Toronto Raptors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Andrea Bargnani -> Toronto Raptors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: T. J. Ford -> Toronto Raptors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Damon Stoudamire -> Toronto Raptors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Boštjan Nachbar -> Toronto Raptors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Richard Jefferson -> Toronto Raptors; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source Player E11, target City E3
+  MISSING tenure, edge absent from the graph: Grant Long -> Atlanta Hawks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Christian Laettner -> Atlanta Hawks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Alan Henderson -> Atlanta Hawks; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source City E10, target Team E1
+  INVALID_ENDPOINT PlaysFor: source City E17, target Team E1
+  MISSING tenure, edge absent from the graph: Anthony Bennett -> Minnesota Timberwolves; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Tyus Jones -> Minnesota Timberwolves; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source City E20, target Team E1
+  MISSING tenure, edge absent from the graph: Lenny Wilkens -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Jordan Clarkson -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Ron Harper -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Larry Nance -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Larry Nance Jr. -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Larry Hughes -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Drew Gooden -> Cleveland Cavaliers; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Anderson Varajao -> Cleveland Cavaliers; gold plays_for: False
+  totals: VALUE/REGEX_MISMATCH/Owner/birth_date 1; OBJECT/MISSING_VALUE/Owner/name 5; OBJECT/MISSING_VALUE/PlaysFor/tenure 26; OBJECT/INVALID_ENDPOINT/PlaysFor/None 4
+  PlaysFor rejected for missing tenure: edge present in the final graph from another observation 7, absent 19 (of which gold plays_for facts 0); invalid endpoints traced 4
+== x6-s5-r3: jobs {'ENTITY_EXTRACTION': 2780, 'RELATIONSHIP_EXTRACTION': 1667}; accepted observations: entities 13864, relationships 5125
+  REGEX_MISMATCH Owner.birth_date (DOCUMENT): value '1957' of 'Tilman Joseph Fertitta'
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  MISSING_VALUE Owner.name x1 (CHUNK): rejected objects with no field at all: 1/1; accepted Owner objects in the same response: 0
+  INVALID_ENDPOINT PlaysFor: source Player E15, target Player E18
+  INVALID_ENDPOINT PlaysFor: source Player E22, target City E17
+  INVALID_ENDPOINT PlaysFor: source Player E8, target City E17
+  MISSING tenure, edge absent from the graph: Pete Myers -> Chicago Bulls; gold plays_for: False
+  MISSING tenure, edge absent from the graph: B. J. Armstrong -> Chicago Bulls; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Stacey King -> Chicago Bulls; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Scott Williams -> Chicago Bulls; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Jud Buechler -> Chicago Bulls; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source City E12, target Team E1
+  INVALID_ENDPOINT PlaysFor: source Player E11, target City E27
+  INVALID_ENDPOINT PlaysFor: source City E6, target Team E1
+  MISSING tenure, edge absent from the graph: Erick Dampier -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Duane Ferrell -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Mookie Blaylock -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Todd Fuller -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Adonal Foyle -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Antawn Jamison -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Gilbert Arenas -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Danny Fortson -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Mike Dunleavy Jr. -> Golden State Warriors; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Wataru Misaka -> New York Knicks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Sweetwater Clifton -> New York Knicks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Walt Frazier -> New York Knicks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Dick Holub -> New York Knicks; gold plays_for: False
+  MISSING tenure, edge absent from the graph: Bud Palmer -> New York Knicks; gold plays_for: False
+  INVALID_ENDPOINT PlaysFor: source Player E8, target City E27
+  INVALID_ENDPOINT PlaysFor: source Player E18, target City E27
+  totals: VALUE/REGEX_MISMATCH/Owner/birth_date 1; OBJECT/MISSING_VALUE/Owner/name 3; OBJECT/INVALID_ENDPOINT/PlaysFor/None 8; OBJECT/MISSING_VALUE/PlaysFor/tenure 31
+  PlaysFor rejected for missing tenure: edge present in the final graph from another observation 12, absent 19 (of which gold plays_for facts 0); invalid endpoints traced 8

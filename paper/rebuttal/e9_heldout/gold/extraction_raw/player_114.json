@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 114,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Memphis Grizzlies",
+    "Minnesota Timberwolves",
+    "Cleveland Cavaliers",
+    "Miami Heat"
+   ],
+   "quote": "He was taken fifth overall by the Memphis Grizzlies, and was traded to the Minnesota Timberwolves on draft night for the third overall selection, O. J. Mayo, in an eight-player deal.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "On February 20, 2023, Love signed with the Miami Heat.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2008,
+   "quote": "He elected to forgo his remaining three years of college eligibility and entered the 2008 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 5,
+   "quote": "He was taken fifth overall by the Memphis Grizzlies, and was traded to the Minnesota Timberwolves on draft night for the third overall selection, O. J. Mayo, in an eight-player deal.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Memphis Grizzlies",
+   "quote": "He was taken fifth overall by the Memphis Grizzlies, and was traded to the Minnesota Timberwolves on draft night for the third overall selection, O. J. Mayo, in an eight-player deal.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 15463,
+  "output": 455
+ }
+}

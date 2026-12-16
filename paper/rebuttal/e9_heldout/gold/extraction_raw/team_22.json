@@ -1,0 +1,45 @@
+{
+ "type": "team",
+ "id": 22,
+ "facts": {
+  "home_arena": {
+   "value": "Kia Center",
+   "quote": "The team's current home arena, the Kia Center (formerly Amway Center), officially opened on October 1, 2010.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Magic compete in the National Basketball Association (NBA) as a member of the Southeast Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Orlando",
+   "quote": "The Orlando Magic are an American professional basketball team based in Orlando, Florida.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1989,
+   "quote": "The franchise was established in 1989 as an expansion franchise",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 0,
+   "quote": "As of 2024[update], the franchise has played in the NBA playoffs 17 times in 35 seasons, and twice went to the NBA Finals, in 1995 and 2009, losing to the Houston Rockets and the Los Angeles Lakers, respectively.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [],
+   "quote": "As of 2024[update], the franchise has played in the NBA playoffs 17 times in 35 seasons, and twice went to the NBA Finals, in 1995 and 2009, losing to the Houston Rockets and the Los Angeles Lakers, respectively.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 14232,
+  "output": 457
+ }
+}

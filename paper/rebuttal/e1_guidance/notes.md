@@ -34,12 +34,12 @@ tool executes it; "—" = not available.
 | Field descriptions | prompt | text | text | prompt (`description`) |
 | Domain, type descriptions, instructions, examples | prompt | text | text | **not in prompt**: OntoGPT 1.2.0 drops `prompt` annotations (bug); class/schema descriptions and `examples` are never read |
 | Field scoped to its type | executed | native (per-type properties) | text only (flat property union; values on wrong types observed in pilot) | native |
-| Allowed values (options) | validated | text | text | enum range, in prompt as `Must be one of` (enforcement after parsing: to verify) |
+| Allowed values (options) | validated | text | text | enum range, in prompt as `Must be one of`; enforced after parsing: a value matching no permissible value (case-insensitive) is set to null (`spires_engine.py` `ground_annotation_object`) |
 | Regex / format | validated | text | text | not in prompt; enforcement off (on: 0/8 pilot docs survived) |
 | Required fields | validated | KEY/EXISTENCE constraints (native) | text | pydantic `required` (native) |
 | Article type / bindings (collection, document vs passage) | executed | text (article type told) | text (article type told) | native: one root class per article type, whole document per call |
 | Field applicability (document-only fields) | executed | text | text | structural (attributes on the article root class) |
-| Entity identity / dedup | primary key + policies | exact `name` match, first value wins | name-only id, later mention overwrites properties | AUTO: grounding ids (to verify) |
+| Entity identity / dedup | primary key + policies | exact `name` match, first value wins | name-only id, later mention overwrites properties | no annotators, so every mention gets `AUTO:<url-quoted exact text>` (`knowledge_engine.py` `normalize_named_entity`): identity is the exact surface string, case-sensitive, not typed; our export keeps the first value of each attribute (`baselines/ontogpt_build.py` `add_node`, `setdefault`) |
 | Field merge strategies | executed | — | — | — |
 
 **Pilot (8 docs, 2026-12-15).** 0 failed chunks, all structured outputs parse; constrained values 100% valid in both

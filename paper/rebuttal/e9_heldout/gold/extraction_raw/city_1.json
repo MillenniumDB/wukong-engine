@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 1,
+ "facts": {
+  "state_or_province": {
+   "value": "Colorado",
+   "quote": "Denver  (/ˈdɛnvər/ DEN-vər) is a consolidated city and county, the capital, and most populous city of the U.S. state of Colorado.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 715522,
+   "quote": "Its population was 715,522 at the 2020 census, a 19.22% increase since 2010.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "Its population was 715,522 at the 2020 census, a 19.22% increase since 2010.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Denver Nuggets"
+   ],
+   "quote": "The Denver Nuggets joined the American Basketball Association in 1967 and the National Basketball Association in 1976.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 17557,
+  "output": 167
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 30,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Detroit Pistons"
+   ],
+   "quote": "He played his entire professional career for the Detroit Pistons of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He played his entire professional career for the Detroit Pistons of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1981,
+   "quote": "He was taken as the second overall pick by the Pistons in the 1981 NBA draft, and played for them his entire career, while leading the \"Bad Boys\" to the 1988–89 and 1989–90 NBA championships.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 2,
+   "quote": "He was taken as the second overall pick by the Pistons in the 1981 NBA draft, and played for them his entire career, while leading the \"Bad Boys\" to the 1988–89 and 1989–90 NBA championships.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Detroit Pistons",
+   "quote": "In the 1981 NBA draft, the Detroit Pistons chose Thomas with the second overall pick and signed him to a four-year, $1.6 million contract.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 18822,
+   "quote": "As of 2020, Thomas also remains the Pistons' all-time career leader in minutes played (15,904), points scored (18,822), steals (1,861), and assists (9,061).",
+   "quote_found": true
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Michael Jordan called Thomas the second greatest point guard ever, only behind Magic Johnson.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 13610,
+  "output": 487
+ }
+}

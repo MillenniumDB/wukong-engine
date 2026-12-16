@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 8,
+ "facts": {
+  "home_arena": {
+   "value": "Ball Arena",
+   "quote": "The Nuggets play their home games at Ball Arena, which they share with the Colorado Avalanche of the National Hockey League (NHL) and the Colorado Mammoth of the National Lacrosse League (NLL).",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Nuggets compete in the National Basketball Association (NBA) as a member of the Northwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Denver",
+   "quote": "The Denver Nuggets are an American professional basketball team based in Denver.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1967,
+   "quote": "The team was founded as the Denver Larks in 1967 as a charter franchise of the American Basketball Association (ABA) but changed their name to the Rockets before the first season.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "In 2023, the Nuggets, led by Nikola Jokić and Jamal Murray, reached their first NBA Finals and defeated the Miami Heat to capture the franchise's first NBA championship.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "2023"
+   ],
+   "quote": "In the NBA Finals, on June 12, 2023, the Nuggets would beat the Eastern Conference champion Miami Heat 4–1 to win their first NBA championship, with Jokić receiving the NBA Finals Most Valuable Player Award.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Stan Kroenke"
+   ],
+   "quote": "Nuggets owner Stan Kroenke (centre), star players Nikola Jokić (right), Jamal Murray (left) parading the teams' first NBA championship",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 12559,
+  "output": 429
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 20,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks"
+   ],
+   "quote": "He appeared in one regular season game for the Knicks, scoring three points, before being waived in November 1954.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He appeared in one regular season game for the Knicks, scoring three points, before being waived in November 1954.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 3,
+   "quote": "After college, Anielak was selected by the New York Knicks in the third round (26th overall) of the 1954 NBA draft and signed with the team in August 1954.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1954,
+   "quote": "After college, Anielak was selected by the New York Knicks in the third round (26th overall) of the 1954 NBA draft and signed with the team in August 1954.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 26,
+   "quote": "After college, Anielak was selected by the New York Knicks in the third round (26th overall) of the 1954 NBA draft and signed with the team in August 1954.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "After college, Anielak was selected by the New York Knicks in the third round (26th overall) of the 1954 NBA draft and signed with the team in August 1954.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 3,
+   "quote": "He appeared in one regular season game for the Knicks, scoring three points, before being waived in November 1954.",
+   "quote_found": true
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1062,
+  "output": 406
+ }
+}

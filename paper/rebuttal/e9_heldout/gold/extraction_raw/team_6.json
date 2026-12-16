@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 6,
+ "facts": {
+  "home_arena": {
+   "value": "Rocket Mortgage FieldHouse",
+   "quote": "Since 1994, the Cavs have played home games at Rocket Mortgage FieldHouse in downtown Cleveland, which is shared with the Cleveland Monsters of the American Hockey League.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Cavaliers compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Cleveland",
+   "quote": "The Cleveland Cavaliers, often referred to as the Cavs, are an American professional basketball team based in Cleveland.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1970,
+   "quote": "The team began play as an expansion team in 1970, along with the Portland Trail Blazers and Buffalo Braves.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "The Cavaliers have 23 playoff appearances and have won seven Central Division titles, five Eastern Conference titles and one NBA title.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "2016"
+   ],
+   "quote": "In 2016, the Cavaliers won their first NBA Championship, marking Cleveland's first major sports title since 1964.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Dan Gilbert"
+   ],
+   "quote": "Dan Gilbert has owned the team since March 2005.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 6121,
+  "output": 318
+ }
+}

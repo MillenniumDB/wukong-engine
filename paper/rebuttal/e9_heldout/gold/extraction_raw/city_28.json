@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 28,
+ "facts": {
+  "state_or_province": {
+   "value": "Wisconsin",
+   "quote": "Milwaukee, Wisconsin",
+   "quote_found": true
+  },
+  "population": {
+   "value": 577222,
+   "quote": "With a population of 577,222 at the 2020 census, Milwaukee is the 31st-most populous city in the United States and the fifth-most populous city in the Midwest.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "With a population of 577,222 at the 2020 census, Milwaukee is the 31st-most populous city in the United States and the fifth-most populous city in the Midwest.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Milwaukee Bucks"
+   ],
+   "quote": "The city is represented in two of the four major professional sports leagues − the Bucks of the NBA and the Brewers of MLB.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16746,
+  "output": 164
+ }
+}

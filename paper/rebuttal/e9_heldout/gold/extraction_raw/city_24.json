@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 24,
+ "facts": {
+  "state_or_province": {
+   "value": "Tennessee",
+   "quote": "Memphis is a city in the U.S. state of Tennessee.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 633104,
+   "quote": "With a population of 633,104 at the 2020 U.S. census, Memphis is the second-most populous city in Tennessee after Nashville.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "With a population of 633,104 at the 2020 U.S. census, Memphis is the second-most populous city in Tennessee after Nashville.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Memphis Grizzlies"
+   ],
+   "quote": "The city is home to a major professional sports team, the Grizzlies of the NBA.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15930,
+  "output": 153
+ }
+}

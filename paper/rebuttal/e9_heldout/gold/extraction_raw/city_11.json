@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 11,
+ "facts": {
+  "state_or_province": {
+   "value": "California",
+   "quote": "San Francisco is the fourth most populous city in the U.S. state of California behind Los Angeles, San Diego, and San Jose.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 873965,
+   "quote": "The 2020 United States census showed San Francisco's population to be 873,965, an increase of 8.5% from the 2010 census.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "The 2020 United States census showed San Francisco's population to be 873,965, an increase of 8.5% from the 2010 census.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Golden State Warriors"
+   ],
+   "quote": "The Chase Center, home of the Golden State Warriors The NBA's Golden State Warriors have played in the San Francisco Bay Area since moving from Philadelphia in 1962. ... The Warriors' arena, Chase Center, is located in San Francisco.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 21424,
+  "output": 271
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 123,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Chicago Bulls",
+    "Minnesota Timberwolves",
+    "Philadelphia 76ers",
+    "Miami Heat"
+   ],
+   "quote": "After six seasons in Chicago, he was traded to the Minnesota Timberwolves in June 2017. Butler was again traded in November 2018, this time to the Philadelphia 76ers. In July 2019, he signed with the Heat.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "After six seasons in Chicago, he was traded to the Minnesota Timberwolves in June 2017. Butler was again traded in November 2018, this time to the Philadelphia 76ers. In July 2019, he signed with the Heat.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2011,
+   "quote": "He was selected with the 30th overall pick in the 2011 NBA draft by the Chicago Bulls.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 30,
+   "quote": "He was selected with the 30th overall pick in the 2011 NBA draft by the Chicago Bulls.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Chicago Bulls",
+   "quote": "He was selected with the 30th overall pick in the 2011 NBA draft by the Chicago Bulls.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 14777,
+  "output": 489
+ }
+}

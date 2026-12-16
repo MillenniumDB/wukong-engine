@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 38,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "San Antonio Spurs"
+   ],
+   "quote": "He spent his entire 19-year career with the San Antonio Spurs in the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He spent his entire 19-year career with the San Antonio Spurs in the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "After graduating from college, Duncan was the NBA Rookie of the Year after being selected by San Antonio with the first overall pick in the 1997 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1997,
+   "quote": "After graduating from college, Duncan was the NBA Rookie of the Year after being selected by San Antonio with the first overall pick in the 1997 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "After graduating from college, Duncan was the NBA Rookie of the Year after being selected by San Antonio with the first overall pick in the 1997 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "San Antonio Spurs",
+   "quote": "In the 1997 NBA draft, the San Antonio Spurs drafted Duncan with the first draft pick.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "Duncan was a power forward who could also play center.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 18451,
+  "output": 379
+ }
+}

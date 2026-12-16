@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 76,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Washington Bullets"
+   ],
+   "quote": "He played in 46 games for the Washington Bullets in the National Basketball Association during the 1981–82 season.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He played in 46 games for the Washington Bullets in the National Basketball Association during the 1981–82 season.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": 132,
+   "quote": "He scored 132 career points in the NBA.",
+   "quote_found": true
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 700,
+  "output": 223
+ }
+}

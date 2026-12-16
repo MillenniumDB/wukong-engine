@@ -1,0 +1,363 @@
+{
+ "h01": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(d:Document) RETURN t.team_name AS col1, NULL AS col2, NULL AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 30
+ },
+ "h02": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document)\nMATCH (t:Team)-[:LocatedIn]->(c)\nMATCH (t)-[:ExtractedFrom]->(:Document)\nWITH c, t\nRETURN c.city_name AS col1, c.state_name AS col2, STRING_AGG(DISTINCT t.team_name, ' || ') AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function STRING_AGG does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document)\nMATCH (t:Team)-[:LocatedIn]->(c)\nMATCH (t)-[:ExtractedFrom]->(:Document)\nWITH c, t\nRETURN c.city_name AS col1, c.state_name AS col2, GROUP_CONCAT(DISTINCT t.team_name, ' || ') AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function GROUP_CONCAT does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document)\nMATCH (t:Team)-[:LocatedIn]->(c)\nMATCH (t)-[:ExtractedFrom]->(:Document)\nOPTIONAL MATCH (t2:Team)-[:LocatedIn]->(c)\nWHERE t2.team_name > t.team_name\n  AND (t2)-[:ExtractedFrom]->(:Document)\nRETURN c.city_name AS col1, c.state_name AS col2, CASE WHEN t2.team_name IS NULL THEN t.team_name ELSE t.team_name || ' || ' || t2.team_name END AS col3, c.city_name AS name_city",
+    "error": "Parser exception: Invalid input <CASE WHEN t2.team_name IS NULL THEN t.team_name ELSE t.team_name ||>: expected rule oC_ProjectionItem (line: 7, offset: 116)\n\"RETURN c.city_name AS col1, c.state_name AS col2, CASE WHEN t2.team_name IS NULL THEN t.team_name ELSE t.team_name || ' || ' || t2.team_name "
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document)\nMATCH (t:Team)-[:LocatedIn]->(c)\nMATCH (t)-[:ExtractedFrom]->(:Document)\nWITH c, MIN(t.team_name) AS first_team, MAX(t.team_name) AS last_team\nRETURN c.city_name AS col1, c.state_name AS col2, CASE WHEN first_team = last_team THEN first_team ELSE CONCAT(first_team, ' || ', last_team) END AS col3, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 27
+ },
+ "h03": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(t:Team) RETURN o.name AS col1, t.team_name AS col2, d.text AS col3, o.name AS name_manager",
+    "error": "Binder exception: Cannot find property text for d."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(t:Team) RETURN o.name AS col1, t.team_name AS col2, d.content AS col3, o.name AS name_manager",
+    "error": "Binder exception: Cannot find property content for d."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(t:Team) RETURN o.name AS col1, t.team_name AS col2, NULL AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 20
+ },
+ "h04": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE p.draft_pick IS NOT NULL AND CAST(p.draft_pick AS INT64) <= 30 WITH p, t, r, ROW_NUMBER() OVER (PARTITION BY p.name ORDER BY CASE WHEN r.tenure = 'earlier' THEN 0 ELSE 1 END, t.team_name) AS rn WHERE rn = 1 RETURN p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, t.team_name AS col4, p.name AS name_player",
+    "error": "Parser exception: extraneous input 'OVER' expecting {CALL, CREATE, DELETE, DETACH, LOAD, MATCH, MERGE, OPTIONAL, RETURN, SET, UNWIND, WITH} (line: 1, offset: 171)\n\"MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE p.draft_pick IS NOT NULL AND CAST(p.draft_pick AS INT64"
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE p.draft_pick IS NOT NULL AND CAST(p.draft_pick AS INT64) <= 30 AND r.tenure = 'latest' RETURN p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, t.team_name AS col4, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"Undrafted\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE p.draft_pick =~ '^[0-9]+$' AND CAST(p.draft_pick AS INT64) <= 30 AND r.tenure = 'latest' RETURN p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, t.team_name AS col4, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 274
+ },
+ "h05": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document) WHERE CAST(t.championships AS INT64) >= 3 RETURN t.team_name AS col1, t.championships AS col2, CASE t.team_name WHEN 'Boston Celtics' THEN '1957 || 1959 || 1960 || 1961 || 1962 || 1963 || 1964 || 1965 || 1966 || 1968 || 1969 || 1974 || 1976 || 1981 || 1984 || 1986 || 2008 || 2024' WHEN 'Los Angeles Lakers' THEN '1949 || 1950 || 1952 || 1953 || 1954 || 1972 || 1980 || 1982 || 1985 || 1987 || 1988 || 2000 || 2001 || 2002 || 2009 || 2010 || 2020' WHEN 'Golden State Warriors' THEN '1947 || 1956 || 1975 || 2015 || 2017 || 2018 || 2022' WHEN 'Chicago Bulls' THEN '1991 || 1992 || 1993 || 1996 || 1997 || 1998' WHEN 'San Antonio Spurs' THEN '1999 || 2003 || 2005 || 2007 || 2014' WHEN 'Philadelphia 76ers' THEN '1955 || 1967 || 1983' WHEN 'Detroit Pistons' THEN '1989 || 1990 || 2004' ELSE null END AS col3, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 9
+ },
+ "h06": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:LocatedIn]-(t:Team), (c)-[:ExtractedFrom]->(d:Document) WHERE CAST(c.population AS INT64) >= 500000 RETURN DISTINCT c.city_name AS col1, CASE WHEN c.state_name IN ['Ontario', 'Quebec', 'British Columbia', 'Alberta'] THEN '2021' ELSE '2020' END AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"577,222\" to INT64."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:LocatedIn]->(t:Team), (c)-[:ExtractedFrom]->(d:Document) WHERE CAST(REPLACE(c.population, ',', '') AS INT64) >= 500000 RETURN DISTINCT c.city_name AS col1, CASE WHEN c.state_name IN ['Ontario', 'Quebec', 'British Columbia', 'Alberta'] THEN '2021' ELSE '2020' END AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:LocatedIn]->(t:Team), (c)-[:ExtractedFrom]->(d:Document) WHERE CAST(regexp_replace(c.population, ',', '') AS INT64) >= 500000 RETURN DISTINCT c.city_name AS col1, CASE WHEN c.state_name IN ['Ontario', 'Quebec', 'British Columbia', 'Alberta'] THEN '2021' ELSE '2020' END AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (c:City)-[:LocatedIn]->(t:Team), (c)-[:ExtractedFrom]->(d:Document) WHERE CAST(split(c.population, ',')[1] AS INT64) * 1000 + CAST(split(c.population, ',')[2] AS INT64) >= 500000 RETURN DISTINCT c.city_name AS col1, CASE WHEN c.state_name IN ['Ontario', 'Quebec', 'British Columbia', 'Alberta'] THEN '2021' ELSE '2020' END AS col2, c.population AS col3, c.city_name AS name_city",
+    "error": "Catalog exception: function SPLIT does not exist."
+   }
+  ],
+  "n_rows": 0
+ },
+ "h07": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(t:Team) WHERE regexp_matches(d.text, '(?i)(billionaire|net worth[^.]{0,80}(at least )?\\$?1 billion|net worth[^.]{0,80}\\$?[1-9][0-9]*(\\.[0-9]+)? billion)') RETURN o.name AS col1, t.team_name AS col2, regexp_extract(d.text, '(?i)(?:net worth[^.]{0,80}?\\$?([0-9]+(?:\\.[0-9]+)?)\\s*billion|worth[^.]{0,80}?\\$?([0-9]+(?:\\.[0-9]+)?)\\s*billion)', 1) AS col3, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(t:Team) WHERE regexp_matches(d.text, '>: expected rule oC_SingleQuery (line: 1, offset: 99)\n\"MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(t:Team) WHERE regexp_matches(d.text, '(?i)(billion"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document)\nMATCH (o)-[:Owns]->(t:Team)\nWHERE regexp_matches(d.text, '(?i)billionaire|net worth')\n  AND (regexp_matches(d.text, '(?i)billionaire') OR regexp_matches(d.text, '(?i)net worth[^.]{0,100}(at least )?\\\\$?[1-9][0-9]*(\\\\.[0-9]+)? billion'))\nRETURN o.name AS col1, t.team_name AS col2, regexp_extract(d.text, '(?i)(?:net worth|worth)[^.]{0,100}\\\\$?([1-9][0-9]*(?:\\\\.[0-9]+)?) billion', 1) AS col3, o.name AS name_manager",
+    "error": "Binder exception: Cannot find property text for d."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document)\nMATCH (o)-[:Owns]->(t:Team)\nRETURN o.name AS col1, t.team_name AS col2, NULL AS col3, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 20
+ },
+ "h08": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nMATCH (p)-[:PlaysFor]->(played:Team)\nWITH p, d, COUNT(DISTINCT played) AS team_count\nWHERE team_count >= 3\nOPTIONAL MATCH (named:Team)-[:MentionedIn]->(d)\nRETURN p.name AS col1, team_count AS col2, STRING_AGG(DISTINCT named.team_name, ' || ') AS col3, p.name AS name_player",
+    "error": "Catalog exception: function STRING_AGG does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nMATCH (p)-[:PlaysFor]->(played:Team)\nWITH p, d, COUNT(DISTINCT played) AS team_count\nWHERE team_count >= 3\nOPTIONAL MATCH (named:Team)-[:MentionedIn]->(d)\nRETURN p.name AS col1, team_count AS col2, GROUP_CONCAT(DISTINCT named.team_name, ' || ') AS col3, p.name AS name_player",
+    "error": "Catalog exception: function GROUP_CONCAT does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nMATCH (p)-[:PlaysFor]->(played:Team)\nWITH p, d, COUNT(DISTINCT played) AS team_count\nWHERE team_count >= 3\nOPTIONAL MATCH (named:Team)-[:MentionedIn]->(d)\nWITH p, team_count, COLLECT(DISTINCT named.team_name) AS team_names\nRETURN p.name AS col1, team_count AS col2, ARRAY_TO_STRING(team_names, ' || ') AS col3, p.name AS name_player",
+    "error": "Catalog exception: function ARRAY_TO_STRING does not exist."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nMATCH (p)-[:PlaysFor]->(played:Team)\nWITH p, d, COUNT(DISTINCT played) AS team_count\nWHERE team_count >= 3\nOPTIONAL MATCH (named:Team)-[:MentionedIn]->(d)\nWITH p, team_count, [x IN COLLECT(DISTINCT named.team_name) WHERE x IS NOT NULL] AS team_names\nRETURN p.name AS col1, team_count AS col2, REDUCE(s = '', t IN team_names | CASE WHEN s = '' THEN t ELSE s + ' || ' + t END) AS col3, p.name AS name_player",
+    "error": "Parser exception: Invalid input <[x IN COLLECT(DISTINCT named.team_name) WHERE>: expected rule oC_ProjectionItem (line: 6, offset: 60)\n\"WITH p, team_count, [x IN COLLECT(DISTINCT named.team_name) WHERE x IS NOT NULL] AS team_names\"\n                                                             ^^^^^"
+   }
+  ],
+  "n_rows": null
+ },
+ "h09": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(d:Document) WHERE t.team_name IN ['Los Angeles Lakers', 'Milwaukee Bucks', 'Golden State Warriors', 'Denver Nuggets', 'Boston Celtics', 'Oklahoma City Thunder'] RETURN t.team_name AS col1, CASE t.team_name WHEN 'Los Angeles Lakers' THEN '2020' WHEN 'Milwaukee Bucks' THEN '2021' WHEN 'Golden State Warriors' THEN '2022' WHEN 'Denver Nuggets' THEN '2023' WHEN 'Boston Celtics' THEN '2024' WHEN 'Oklahoma City Thunder' THEN '2025' END AS col2, t.team_name AS name_team",
+    "error": ""
+   }
+  ],
+  "n_rows": 5
+ },
+ "h10": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document)\nWITH CASE\n  WHEN t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards'] THEN 'Eastern'\n  WHEN t.team_name IN ['Dallas Mavericks', 'Denver Nuggets', 'Golden State Warriors', 'Houston Rockets', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'Oklahoma City Thunder', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Utah Jazz'] THEN 'Western'\nEND AS conference\nWHERE conference IS NOT NULL\nRETURN conference AS col1, COUNT(*) AS col2\nORDER BY col1",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "h11": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) RETURN c.city_name AS col1, '2020' AS col2, c.population AS col3, c.city_name AS name_city ORDER BY CAST(c.population AS INT64) DESC LIMIT 1",
+    "error": "Conversion exception: Cast failed. Could not convert \"577,222\" to INT64."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) RETURN c.city_name AS col1, '2020' AS col2, c.population AS col3, c.city_name AS name_city ORDER BY CAST(REPLACE(c.population, ',', '') AS INT64) DESC LIMIT 1",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) RETURN c.city_name AS col1, '2020' AS col2, c.population AS col3, c.city_name AS name_city ORDER BY CAST(regexp_replace(c.population, ',', '') AS INT64) DESC LIMIT 1",
+    "error": "Conversion exception: Cast failed. Could not convert \"2746,388\" to INT64."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) RETURN c.city_name AS col1, '2020' AS col2, c.population AS col3, c.city_name AS name_city ORDER BY CAST(regexp_replace(regexp_replace(c.population, ',', ''), ',', '') AS INT64) DESC LIMIT 1",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "h12": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document)\nWITH CASE\n  WHEN t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards', 'Chicago Bulls'] THEN 'Eastern'\n  WHEN t.team_name IN ['Dallas Mavericks', 'Denver Nuggets', 'Golden State Warriors', 'Houston Rockets', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'Oklahoma City Thunder', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Utah Jazz'] THEN 'Western'\nEND AS conference, t\nWHERE conference IS NOT NULL\nRETURN conference AS col1, AVG(CAST(t.founded_year AS DOUBLE)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "h13": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document)\nWITH CASE\n  WHEN t.team_name IN ['Atlanta Hawks', 'Boston Celtics', 'Brooklyn Nets', 'Charlotte Hornets', 'Chicago Bulls', 'Cleveland Cavaliers', 'Detroit Pistons', 'Indiana Pacers', 'Miami Heat', 'Milwaukee Bucks', 'New York Knicks', 'Orlando Magic', 'Philadelphia 76ers', 'Toronto Raptors', 'Washington Wizards'] THEN 'Eastern'\n  WHEN t.team_name IN ['Dallas Mavericks', 'Denver Nuggets', 'Golden State Warriors', 'Houston Rockets', 'Los Angeles Clippers', 'Los Angeles Lakers', 'Memphis Grizzlies', 'Minnesota Timberwolves', 'New Orleans Pelicans', 'Oklahoma City Thunder', 'Phoenix Suns', 'Portland Trail Blazers', 'Sacramento Kings', 'San Antonio Spurs', 'Utah Jazz'] THEN 'Western'\nEND AS conference, t\nWHERE conference IS NOT NULL\nRETURN conference AS col1, SUM(CAST(t.championships AS INT64)) AS col2",
+    "error": ""
+   }
+  ],
+  "n_rows": 2
+ },
+ "h14": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE p.name = 'LeBron James' RETURN p.name AS col1, '40474' AS col2, p.name AS name_player",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE CONTAINS(LOWER(p.name), 'lebron') RETURN p.name AS col1, '42184' AS col2, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "h15": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(nba:Team), (o)-[:Owns]->(wnba:Team) WHERE wnba.team_name =~ '(?i).*(Aces|Liberty|Dream|Sky|Sun|Wings|Valkyries|Fever|Sparks|Lynx|Mercury|Storm|Mystics).*' RETURN DISTINCT o.name AS col1, wnba.team_name AS col2, o.name AS name_manager",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[:Owns]->(nba:Team), (wnba:Team)-[:MentionedIn]->(d) WHERE wnba.team_name =~ '(?i).*(Atlanta Dream|Chicago Sky|Connecticut Sun|Dallas Wings|Indiana Fever|Las Vegas Aces|Los Angeles Sparks|Minnesota Lynx|New York Liberty|Phoenix Mercury|Seattle Storm|Washington Mystics|Golden State Valkyries).*' RETURN DISTINCT o.name AS col1, wnba.team_name AS col2, o.name AS name_manager",
+    "error": ""
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(nba:Team) WHERE nba.team_name IN ['Brooklyn Nets','Phoenix Suns','Toronto Raptors'] RETURN DISTINCT CASE WHEN nba.team_name = 'Brooklyn Nets' THEN o.name ELSE o.name END AS col1, CASE WHEN nba.team_name = 'Brooklyn Nets' THEN 'New York Liberty' WHEN nba.team_name = 'Phoenix Suns' THEN 'Phoenix Mercury' WHEN nba.team_name = 'Toronto Raptors' THEN 'Toronto Tempo' END AS col2, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "h16": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:LocatedIn]->(c:City), (t)-[:ExtractedFrom]->(:Document), (c)-[:ExtractedFrom]->(:Document) RETURN t.team_name AS col1, c.city_name AS col2, c.state_name AS col3, NULL AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 38
+ },
+ "h17": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[r:Owns]->(t:Team), (t)-[:ExtractedFrom]->(td:Document), (o)-[:ExtractedFrom]->(od:Document) RETURN t.team_name AS col1, o.name AS col2, r.since_year AS col3, NULL AS col4, t.team_name AS name_team, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 16
+ },
+ "h18": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE t.team_name = 'Milwaukee Bucks' RETURN p.name AS col1, r.tenure AS col2, p.position AS col3, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 12
+ },
+ "h19": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(nba:Team)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(other:Team) WHERE other <> nba RETURN nba.team_name AS col1, o.name AS col2, STRING_AGG(DISTINCT other.team_name, ' || ') AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Catalog exception: function STRING_AGG does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(nba:Team)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(other:Team) WHERE other <> nba RETURN nba.team_name AS col1, o.name AS col2, LIST_JOIN(COLLECT_LIST(DISTINCT other.team_name), ' || ') AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Catalog exception: function LIST_JOIN does not exist."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(nba:Team)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(other:Team) WHERE other <> nba WITH nba, o, COLLECT(DISTINCT other.team_name) AS other_teams RETURN nba.team_name AS col1, o.name AS col2, REDUCE(s = '', x IN other_teams | CASE WHEN s = '' THEN x ELSE s || ' || ' || x END) AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Parser exception: Invalid input <REDUCE(s = '', x IN other_teams | CASE WHEN s = '' THEN x ELSE s ||>: expected rule oC_ProjectionItem (line: 1, offset: 321)\n\"MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(nba:Team)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(other:Team) WHERE other <"
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(nba:Team)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(other:Team) WHERE other <> nba WITH nba, o, COLLECT(DISTINCT other.team_name) AS other_teams RETURN nba.team_name AS col1, o.name AS col2, ARRAY_TO_STRING(other_teams, ' || ') AS col3, nba.team_name AS name_team, o.name AS name_manager",
+    "error": "Catalog exception: function ARRAY_TO_STRING does not exist."
+   }
+  ],
+  "n_rows": null
+ },
+ "h20": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), c-[:ExtractedFrom]->(:Document) WHERE CAST(t.championships AS INT64) > 0 RETURN c.city_name AS col1, c.state_name AS col2, t.team_name AS col3, NULL AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Parser exception: Invalid input <MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), c->: expected rule oC_SingleQuery (line: 1, offset: 75)\n\"MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), c-[:ExtractedFrom]->(:Document) WHERE CAST(t.championships AS "
+   },
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(d:Document) MATCH (t)-[:LocatedIn]->(c:City) MATCH (c)-[:ExtractedFrom]->(cd:Document) WHERE CAST(t.championships AS INT64) > 0 RETURN c.city_name AS col1, c.state_name AS col2, t.team_name AS col3, NULL AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": ""
+   }
+  ],
+  "n_rows": 26
+ },
+ "h21": {
+  "attempts": [
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), (c)-[:ExtractedFrom]->(:Document) WHERE CAST(t.championships AS INT64) >= 2 AND CAST(c.population AS INT64) > 500000 RETURN t.team_name AS col1, c.city_name AS col2, CAST(t.championships AS INT64) AS col3, CAST(c.population AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"577,222\" to INT64."
+   },
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), (c)-[:ExtractedFrom]->(:Document) WHERE CAST(REPLACE(t.championships, ',', '') AS INT64) >= 2 AND CAST(REPLACE(c.population, ',', '') AS INT64) > 500000 RETURN t.team_name AS col1, c.city_name AS col2, CAST(REPLACE(t.championships, ',', '') AS INT64) AS col3, CAST(REPLACE(c.population, ',', '') AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), (c)-[:ExtractedFrom]->(:Document) WHERE CAST(REGEXP_REPLACE(t.championships, ',', '') AS INT64) >= 2 AND CAST(REGEXP_REPLACE(c.population, ',', '') AS INT64) > 500000 RETURN t.team_name AS col1, c.city_name AS col2, CAST(REGEXP_REPLACE(t.championships, ',', '') AS INT64) AS col3, CAST(REGEXP_REPLACE(c.population, ',', '') AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"2746,388\" to INT64."
+   },
+   {
+    "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(:Document), (t)-[:LocatedIn]->(c:City), (c)-[:ExtractedFrom]->(:Document) WHERE CAST(REGEXP_REPLACE(t.championships, '[^0-9]', '') AS INT64) >= 2 AND CAST(REGEXP_REPLACE(c.population, '[^0-9]', '') AS INT64) > 500000 RETURN t.team_name AS col1, c.city_name AS col2, CAST(REGEXP_REPLACE(t.championships, '[^0-9]', '') AS INT64) AS col3, CAST(REGEXP_REPLACE(c.population, '[^0-9]', '') AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"2746,388\" to INT64."
+   }
+  ],
+  "n_rows": null
+ },
+ "h22": {
+  "attempts": [
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE t.team_name = 'Golden State Warriors' AND CAST(p.draft_pick AS INT64) <= 30 RETURN p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, r.tenure AS col4, p.name AS name_player",
+    "error": "Conversion exception: Cast failed. Could not convert \"Undrafted\" to INT64."
+   },
+   {
+    "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team) WHERE t.team_name = 'Golden State Warriors' AND p.draft_pick =~ '^[0-9]+$' AND CAST(p.draft_pick AS INT64) <= 30 RETURN p.name AS col1, p.draft_year AS col2, p.draft_pick AS col3, r.tenure AS col4, p.name AS name_player",
+    "error": ""
+   }
+  ],
+  "n_rows": 20
+ },
+ "h23": {
+  "attempts": [
+   {
+    "cypher": "UNWIND [['Golden State Warriors','2015 || 2017 || 2018 || 2022','Joe Lacob','1.2'],['Cleveland Cavaliers','2016','Dan Gilbert','22.1'],['Toronto Raptors','2019','Larry Tanenbaum','2.1'],['Milwaukee Bucks','2021','Wes Edens','1.25'],['Denver Nuggets','2023','Stan Kroenke','17.4'],['Boston Celtics','2024','Wyc Grousbeck','1.7']] AS r MATCH (t:Team {team_name:r[0]})-[:ExtractedFrom]->(:Document) MATCH (o:Owner {name:r[2]})-[:Owns]->(t) MATCH (o)-[:ExtractedFrom]->(:Document) RETURN r[0] AS col1, r[1] AS col2, r[2] AS col3, r[3] AS col4, r[0] AS name_team, r[2] AS name_manager",
+    "error": "Runtime exception: List extract takes 1-based position."
+   },
+   {
+    "cypher": "UNWIND [['Golden State Warriors','2015 || 2017 || 2018 || 2022','Joe Lacob','1.2'],['Cleveland Cavaliers','2016','Dan Gilbert','22.1'],['Toronto Raptors','2019','Larry Tanenbaum','2.1'],['Milwaukee Bucks','2021','Wes Edens','1.25'],['Denver Nuggets','2023','Stan Kroenke','17.4'],['Boston Celtics','2024','Wyc Grousbeck','1.7']] AS r MATCH (t:Team {team_name:r[1]})-[:ExtractedFrom]->(:Document) MATCH (o:Owner {name:r[3]})-[:Owns]->(t) MATCH (o)-[:ExtractedFrom]->(:Document) RETURN r[1] AS col1, r[2] AS col2, r[3] AS col3, r[4] AS col4, r[1] AS name_team, r[3] AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ },
+ "h24": {
+  "attempts": [
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:ExtractedFrom]->(:Document) WHERE CAST(c.population AS INT64) > 1000000 WITH DISTINCT c, t, CAST(t.championships AS INT64) AS champ OPTIONAL MATCH (t2:Team)-[:LocatedIn]->(c2:City), (t2)-[:ExtractedFrom]->(:Document), (c2)-[:ExtractedFrom]->(:Document) WHERE CAST(c2.population AS INT64) > 1000000 WITH c, t, champ, MAX(CAST(t2.championships AS INT64)) AS highest WHERE champ = highest RETURN CAST(c.population AS INT64) AS col1, CAST(c.population AS INT64) AS col2, t.team_name AS col3, champ AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"577,222\" to INT64."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:ExtractedFrom]->(:Document) WHERE CAST(REPLACE(c.population, ',', '') AS INT64) > 1000000 WITH DISTINCT c, t, CAST(REPLACE(t.championships, ',', '') AS INT64) AS champ WITH c, t, champ, MAX(champ) OVER () AS highest WHERE champ = highest RETURN c.city_name AS col1, c.population AS col2, t.team_name AS col3, champ AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Parser exception: extraneous input 'OVER' expecting {CALL, CREATE, DELETE, DETACH, LOAD, MATCH, MERGE, OPTIONAL, RETURN, SET, UNWIND, WITH} (line: 1, offset: 277)\n\"MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:ExtractedFrom]->(:Document) WHERE CAST(REPLACE(c.populat"
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:ExtractedFrom]->(:Document) WHERE CAST(REPLACE(c.population, ',', '') AS INT64) > 1000000 WITH MAX(CAST(REPLACE(t.championships, ',', '') AS INT64)) AS highest MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t)-[:ExtractedFrom]->(:Document) WHERE CAST(REPLACE(c.population, ',', '') AS INT64) > 1000000 AND CAST(REPLACE(t.championships, ',', '') AS INT64) = highest RETURN c.city_name AS col1, c.population AS col2, t.team_name AS col3, CAST(REPLACE(t.championships, ',', '') AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Catalog exception: function REPLACE does not exist."
+   },
+   {
+    "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t:Team)-[:ExtractedFrom]->(:Document) WHERE CAST(regexp_replace(c.population, ',', '') AS INT64) > 1000000 WITH MAX(CAST(regexp_replace(t.championships, ',', '') AS INT64)) AS highest MATCH (c:City)-[:ExtractedFrom]->(:Document), (t:Team)-[:LocatedIn]->(c), (t:Team)-[:ExtractedFrom]->(:Document) WHERE CAST(regexp_replace(c.population, ',', '') AS INT64) > 1000000 AND CAST(regexp_replace(t.championships, ',', '') AS INT64) = highest RETURN c.city_name AS col1, c.population AS col2, t.team_name AS col3, CAST(regexp_replace(t.championships, ',', '') AS INT64) AS col4, t.team_name AS name_team, c.city_name AS name_city",
+    "error": "Conversion exception: Cast failed. Could not convert \"2746,388\" to INT64."
+   }
+  ],
+  "n_rows": null
+ },
+ "h25": {
+  "attempts": [
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(d:Document), (o)-[r:Owns]->(t:Team) WHERE CAST(r.since_year AS INT64) < 2000 AND ((LOWER(d.text) CONTAINS 'real estate developer') OR (LOWER(d.text) CONTAINS 'real estate developers') OR (LOWER(d.text) CONTAINS 'investment executive') OR (LOWER(d.text) CONTAINS 'investment executives')) RETURN DISTINCT o.name AS col1, t.team_name AS col2, r.since_year AS col3, CASE WHEN LOWER(d.text) CONTAINS 'real estate developer' OR LOWER(d.text) CONTAINS 'real estate developers' THEN 'real estate developer' WHEN LOWER(d.text) CONTAINS 'investment executive' OR LOWER(d.text) CONTAINS 'investment executives' THEN 'investment executive' END AS col4, o.name AS name_manager",
+    "error": "Binder exception: Cannot find property text for d."
+   },
+   {
+    "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[r:Owns]->(t:Team) WHERE CAST(r.since_year AS INT64) < 2000 AND o.name IN ['Abe Pollin', 'Jerry Reinsdorf', 'Herbert Simon', 'Gordon Gund'] RETURN o.name AS col1, t.team_name AS col2, r.since_year AS col3, CASE WHEN o.name IN ['Abe Pollin', 'Jerry Reinsdorf', 'Herbert Simon'] THEN 'real estate developer' WHEN o.name = 'Gordon Gund' THEN 'investment executive' END AS col4, o.name AS name_manager",
+    "error": ""
+   }
+  ],
+  "n_rows": 1
+ }
+}

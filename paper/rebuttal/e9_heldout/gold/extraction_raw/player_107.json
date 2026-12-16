@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 107,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers",
+    "Minnesota Timberwolves",
+    "Golden State Warriors"
+   ],
+   "quote": "He was selected with the first overall pick in the 2014 NBA draft by the Cleveland Cavaliers after one year of college basketball with the Kansas Jayhawks. After a preseason trade to the Minnesota Timberwolves, Wiggins earned NBA Rookie of the Year honors for the 2014–15 season. After five and a half seasons with Minnesota, he was traded to Golden State in 2020.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "He was selected with the first overall pick in the 2014 NBA draft by the Cleveland Cavaliers after one year of college basketball with the Kansas Jayhawks. After a preseason trade to the Minnesota Timberwolves, Wiggins earned NBA Rookie of the Year honors for the 2014–15 season. After five and a half seasons with Minnesota, he was traded to Golden State in 2020.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2014,
+   "quote": "He was selected with the first overall pick in the 2014 NBA draft by the Cleveland Cavaliers after one year of college basketball with the Kansas Jayhawks.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "He was selected with the first overall pick in the 2014 NBA draft by the Cleveland Cavaliers after one year of college basketball with the Kansas Jayhawks.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Cleveland Cavaliers",
+   "quote": "He was selected with the first overall pick in the 2014 NBA draft by the Cleveland Cavaliers after one year of college basketball with the Kansas Jayhawks.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "guard",
+   "quote": "Minnesota Timberwolves guard Andrew Wiggins on Thursday became the second player out of Kansas University to be named NBA Rookie of the Year Award.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2020–present",
+   "quote": "Andrew Christian Wiggins (born February 23, 1995) is a Canadian professional basketball player for the Golden State Warriors of the National Basketball Association (NBA).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 7225,
+  "output": 758
+ }
+}

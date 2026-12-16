@@ -1,0 +1,47 @@
+{
+ "type": "team",
+ "id": 18,
+ "facts": {
+  "home_arena": {
+   "value": "Target Center",
+   "quote": "The Timberwolves play their home games at Target Center, their home since 1990.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Timberwolves compete in the National Basketball Association (NBA) as a member of the Northwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Minneapolis",
+   "quote": "The Minnesota Timberwolves are an American professional basketball team based in Minneapolis.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1989,
+   "quote": "The team was founded in 1989.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "championship_years": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Glen Taylor"
+   ],
+   "quote": "Its majority owner is Glen Taylor, who also owns the WNBA's Minnesota Lynx.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 11373,
+  "output": 298
+ }
+}

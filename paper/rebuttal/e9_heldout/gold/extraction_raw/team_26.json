@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 26,
+ "facts": {
+  "home_arena": {
+   "value": "Golden 1 Center",
+   "quote": "The team plays its home games at the Golden 1 Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Kings compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Sacramento",
+   "quote": "The Sacramento Kings are an American professional basketball team based in Sacramento, California.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1923,
+   "quote": "The franchise began with the Rochester Seagrams (a semi-professional team) from Rochester, New York, that formed in 1923 and hosted a number of teams there over the next 20 years.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "It is the only NBA championship in the franchise's history.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1951"
+   ],
+   "quote": "The Royals won the NBA title in 1951 by defeating the New York Knicks 4–3.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Vivek Ranadivé"
+   ],
+   "quote": "On May 16, 2013, the Maloof family reached agreement to sell the Kings to a group led by Silicon Valley tech entrepreneur Vivek Ranadivé for a then-record NBA franchise valuation of $535 million.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15939,
+  "output": 267
+ }
+}

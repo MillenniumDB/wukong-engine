@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 42,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "St. Louis Hawks",
+    "New York Knicks",
+    "Syracuse Nationals"
+   ],
+   "quote": "After graduating from NYU with a degree in business, Ramsey entered the 1959 NBA draft where the St. Louis Hawks selected him with the 13th overall pick. At a height of 6’4”, Ramsey was short to play the forward position during that era, but was not a strong enough ball handler to play guard. This limited his career, and he only played 11 games in his rookie season with the Hawks (he also played for the New York Knicks). The following season, he played in two games with the Syracuse Nationals.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "This limited his career, and he only played 11 games in his rookie season with the Hawks (he also played for the New York Knicks). The following season, he played in two games with the Syracuse Nationals.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1959,
+   "quote": "After graduating from NYU with a degree in business, Ramsey entered the 1959 NBA draft where the St. Louis Hawks selected him with the 13th overall pick.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 13,
+   "quote": "After graduating from NYU with a degree in business, Ramsey entered the 1959 NBA draft where the St. Louis Hawks selected him with the 13th overall pick.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "St. Louis Hawks",
+   "quote": "After graduating from NYU with a degree in business, Ramsey entered the 1959 NBA draft where the St. Louis Hawks selected him with the 13th overall pick.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "forward",
+   "quote": "At NYU, he played with future hall of famer Thomas “Satch” Sanders. Over three years, he averaged 20.2 points per game and 17.5 rebounds. in his senior year, 1958, Ramsey was named as an All-American. When he died, he still held the school record for rebounds in a game, with 34 against Boston College. As of 2018, he was 11th on NYU's all-time scoring list.\nAfter graduating from NYU with a degree in business, Ramsey entered the 1959 NBA draft where the St. Louis Hawks selected him with the 13th overall pick. At a height of 6’4”, Ramsey was short to play the forward position during that era, but was not a strong enough ball handler to play guard.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1360,
+  "output": 731
+ }
+}

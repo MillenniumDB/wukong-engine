@@ -1,0 +1,93 @@
+{
+  "tool": "neo4j-graphrag + E1 guidance",
+  "versions": {
+    "neo4j-graphrag": "1.22.0",
+    "openai": "3.27.0",
+    "neo4j": "6.4.0",
+    "pydantic": "2.14.0"
+  },
+  "data": "data/docs",
+  "knowledge_model": "/Users/juan/Investigacion/WUKONG/wukong-engine/paper/uda-nba/workspace-x6-s5/knowledge_model.json",
+  "settings": {
+    "llm": {
+      "class": "OpenAILLM",
+      "model_name": "gpt-4.1-mini",
+      "model_params": {},
+      "rate_limit_handler": {
+        "class": "RetryRateLimitHandler",
+        "max_attempts": 6,
+        "min_wait": 1.0,
+        "max_wait": 60.0
+      }
+    },
+    "splitter": {
+      "class": "FixedSizeSplitter",
+      "chunk_size": 4000,
+      "chunk_overlap": 200,
+      "approximate": true,
+      "unit": "characters"
+    },
+    "extractor": {
+      "class": "LLMEntityRelationExtractor",
+      "prompt_template": "ERExtractionTemplate default text + E1 guidance block",
+      "use_structured_output": true,
+      "create_lexical_graph": true,
+      "max_concurrency_per_doc": 5,
+      "on_error": "IGNORE-equivalent: failed chunks dropped, counted in failed_chunks"
+    },
+    "pruning": "GraphPruning (default), all additional_* = False",
+    "resolver": "Python port of SinglePropertyExactMatchResolver(resolve_property=\"name\") + apoc.refactor.mergeNodes(properties:\"discard\", mergeRels:true)",
+    "chunk_embedder": "skipped (only adds chunk embeddings; does not affect extraction)",
+    "writer": "none (no Neo4j database)",
+    "doc_concurrency": 8,
+    "max_inflight_llm_calls": 16
+  },
+  "n_docs": 216,
+  "n_chunks": 2044,
+  "failed_chunks": [],
+  "n_failed_chunks": 0,
+  "wall_seconds": 402.3,
+  "wall_note": "this invocation only; cached documents are not re-extracted",
+  "llm_calls_this_invocation": 2044,
+  "pruned_by_graph_pruning": {
+    "nodes": 1,
+    "relationships": 39,
+    "properties": 0
+  },
+  "pre_resolution": {
+    "nodes": 9585,
+    "edges": 5906
+  },
+  "post_resolution": {
+    "nodes": 2268,
+    "edges": 3617,
+    "nodes_by_type": {
+      "City": 74,
+      "Owner": 183,
+      "Player": 1690,
+      "Team": 321
+    },
+    "edges_by_label": {
+      "LocatedIn": 249,
+      "Owns": 208,
+      "PlaysFor": 3160
+    }
+  },
+  "e1_guidance": {
+    "builder": "paper/rebuttal/scripts/e1/neo4j_guided_build.py wrapping baselines/neo4j_graphrag_build.py (unchanged)",
+    "schema_descriptions": "PropertyType.description = guidance.field_text; RelationshipType.description = description + instructions; NodeType.description unchanged",
+    "prompt_template": "stock ERExtractionTemplate + guidance.article_block after {schema}; prompts/template_<article>.txt",
+    "article_type": "told (from document id); binding information given as text, not enforced",
+    "enforcement": "none added: options/regex/applicability are prompt text only",
+    "template_sha": {
+      "player": "9631145b449c80ac",
+      "team": "46ad85830d9ca4b9",
+      "city": "88136781f607f998",
+      "owner": "b3e5e0ce9f9ca7c8"
+    },
+    "guidance_py_sha": "176c34988b7a5d61",
+    "knowledge_model_sha": "c76fb01b05c03433",
+    "requests_logged": "runs/neo4j-graphrag-guid-mini-r1/requests.jsonl",
+    "responses_logged": false
+  }
+}

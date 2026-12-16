@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 125,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Minnesota Timberwolves",
+    "Chicago Bulls"
+   ],
+   "quote": "LaVine was selected by the Minnesota Timberwolves with the 13th overall pick in the 2014 NBA draft. ... On June 22, 2017, LaVine was traded, along with Kris Dunn and the rights to Lauri Markkanen (the 7th pick in the 2017 NBA draft), to the Chicago Bulls in exchange for Jimmy Butler and the rights to Justin Patton (the 16th pick in the 2017 NBA draft).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "LaVine was selected by the Minnesota Timberwolves with the 13th overall pick in the 2014 NBA draft. ... On June 22, 2017, LaVine was traded, along with Kris Dunn and the rights to Lauri Markkanen (the 7th pick in the 2017 NBA draft), to the Chicago Bulls in exchange for Jimmy Butler and the rights to Justin Patton (the 16th pick in the 2017 NBA draft).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "He was selected in the first round of the 2014 NBA draft with the 13th overall pick by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2014,
+   "quote": "He was selected in the first round of the 2014 NBA draft with the 13th overall pick by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 13,
+   "quote": "He was selected in the first round of the 2014 NBA draft with the 13th overall pick by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Minnesota Timberwolves",
+   "quote": "He was selected in the first round of the 2014 NBA draft with the 13th overall pick by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Playing point guard, he was their primary ball handler.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 7470,
+  "output": 523
+ }
+}

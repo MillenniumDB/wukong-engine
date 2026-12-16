@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 51,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Memphis Grizzlies"
+   ],
+   "quote": "Memphis Grizzlies (2013–2015)",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "Memphis Grizzlies (2013–2015)",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "Despite his commitment to play in Greece, he was still selected in the second round of the 2009 NBA draft by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2009,
+   "quote": "Despite his commitment to play in Greece, he was still selected in the second round of the 2009 NBA draft by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Minnesota Timberwolves",
+   "quote": "Despite his commitment to play in Greece, he was still selected in the second round of the 2009 NBA draft by the Minnesota Timberwolves.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "At 6 ft 6 in (1.98 m), he could play the positions of point guard, shooting guard, and small forward.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 3561,
+  "output": 421
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 131,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Portland Trail Blazers",
+    "San Antonio Spurs"
+   ],
+   "quote": "He was drafted by the Sacramento Kings with the 10th overall pick in the 2017 NBA draft and was traded to the Portland Trail Blazers on draft night.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "He joined the Spurs as a free agent in August 2021.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2017,
+   "quote": "He was drafted by the Sacramento Kings with the 10th overall pick in the 2017 NBA draft and was traded to the Portland Trail Blazers on draft night.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 10,
+   "quote": "He was drafted by the Sacramento Kings with the 10th overall pick in the 2017 NBA draft and was traded to the Portland Trail Blazers on draft night.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Sacramento Kings",
+   "quote": "He was drafted by the Sacramento Kings with the 10th overall pick in the 2017 NBA draft and was traded to the Portland Trail Blazers on draft night.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "As a freshman at Gonzaga, Collins usually played off the bench as a center, working in rotation – and occasionally in tandem – with fifth-year senior center Przemek Karnowski.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 2816,
+  "output": 434
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 10,
+ "facts": {
+  "state_or_province": {
+   "value": "Oregon",
+   "quote": "Portland (/ˈpɔːrtlənd/ PORT-lənd) is the most populous city in the U.S. state of Oregon, located in the Pacific Northwest region.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 652503,
+   "quote": "As of 2020,[update] Portland's population was 652,503, making it the 26th-most populous city in the United States, the sixth-most populous on the West Coast, and the second-most populous in the Pacific Northwest, after Seattle.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "As of 2020,[update] Portland's population was 652,503, making it the 26th-most populous city in the United States, the sixth-most populous on the West Coast, and the second-most populous in the Pacific Northwest, after Seattle.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Portland Trail Blazers"
+   ],
+   "quote": "Portland is home to three major league sports franchises: the Portland Trail Blazers of the NBA, the Portland Timbers of Major League Soccer (MLS), and the Portland Thorns FC of the National Women's Soccer League.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16822,
+  "output": 248
+ }
+}

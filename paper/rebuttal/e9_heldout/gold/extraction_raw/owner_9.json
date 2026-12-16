@@ -1,0 +1,53 @@
+{
+ "type": "owner",
+ "id": 9,
+ "facts": {
+  "nba_team": {
+   "value": "Indiana Pacers",
+   "quote": "Herbert Simon (born October 23, 1934) is an American real estate developer. He resides in Indianapolis, Indiana. He was educated at the City College of New York and is the owner of the Indiana Pacers and Indiana Fever, and chairman emeritus of the shopping mall developer Simon Property Group.",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "real estate development",
+   "quote": "Herbert Simon (born October 23, 1934) is an American real estate developer.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 4.7,
+   "quote": "Forbes estimated his net worth to be around US$4.7 billion in early 2024.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "Forbes estimated his net worth to be around US$4.7 billion in early 2024.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": "Indiana Fever",
+   "quote": "He and nephew David (Mel's son) are also the owners of the WNBA's Indiana Fever, and formerly owned the USL's now defunct Reno 1868 FC.",
+   "quote_found": true
+  },
+  "other_professional_teams": {
+   "value": [
+    "Indiana Fever",
+    "Reno 1868 FC"
+   ],
+   "quote": "He and nephew David (Mel's son) are also the owners of the WNBA's Indiana Fever, and formerly owned the USL's now defunct Reno 1868 FC.",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 1983,
+   "quote": "In 1983, Simon and his brother, Mel (1927–2009), purchased the NBA's Indiana Pacers from Sam Nassi and Frank Mariani.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "Herbert Simon (born October 23, 1934) is an American real estate developer.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 1014,
+  "output": 375
+ }
+}

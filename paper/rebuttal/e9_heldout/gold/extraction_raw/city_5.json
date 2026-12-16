@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 5,
+ "facts": {
+  "state_or_province": {
+   "value": "Texas",
+   "quote": "San Antonio (/ˌsæn ænˈtoʊnioʊ/ SAN an-TOH-nee-oh; Spanish for \"Saint Anthony\"), officially the City of San Antonio, is a city in the U.S. state of Texas",
+   "quote_found": true
+  },
+  "population": {
+   "value": 1434625,
+   "quote": "The U.S. Census Bureau's 2020 census determined San Antonio had a population of 1,434,625 residents in 2020.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "The U.S. Census Bureau's 2020 census determined San Antonio had a population of 1,434,625 residents in 2020.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "San Antonio Spurs"
+   ],
+   "quote": "It is home to the five-time National Basketball Association (NBA) champion San Antonio Spurs.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 14280,
+  "output": 259
+ }
+}

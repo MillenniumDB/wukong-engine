@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 89,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks",
+    "Milwaukee Hawks"
+   ],
+   "quote": "He played for two seasons, one for the Knicks and the other for the Milwaukee Hawks.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "He played for two seasons, one for the Knicks and the other for the Milwaukee Hawks.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1952,
+   "quote": "Surhoff was selected in the 1952 NBA draft by the New York Knicks after a collegiate career at Long Island and John Marshall College.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "Surhoff was selected in the 1952 NBA draft by the New York Knicks after a collegiate career at Long Island and John Marshall College.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 792,
+  "output": 306
+ }
+}

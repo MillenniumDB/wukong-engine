@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 16,
+ "facts": {
+  "home_arena": {
+   "value": "Kaseya Center",
+   "quote": "The club plays its home games at Kaseya Center, and has won three NBA championships.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Heat compete in the National Basketball Association (NBA) as a member of the Southeast Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Miami",
+   "quote": "The Miami Heat are an American professional basketball team based in Miami.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1988,
+   "quote": "The franchise began play in the 1988–89 season as an expansion team.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 3,
+   "quote": "The club plays its home games at Kaseya Center, and has won three NBA championships.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "2006",
+    "2012",
+    "2013"
+   ],
+   "quote": "The Heat won their first NBA title in 2006, after Riley named himself head coach for a second stint.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 11141,
+  "output": 298
+ }
+}

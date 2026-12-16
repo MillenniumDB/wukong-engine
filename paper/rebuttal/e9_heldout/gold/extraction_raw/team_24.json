@@ -1,0 +1,48 @@
+{
+ "type": "team",
+ "id": 24,
+ "facts": {
+  "home_arena": {
+   "value": "Footprint Center",
+   "quote": "The Suns play their home games at the Footprint Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Suns compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Phoenix",
+   "quote": "The Phoenix Suns are an American professional basketball team based in Phoenix, Arizona.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1968,
+   "quote": "The franchise began play in 1968 as an expansion team.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 0,
+   "quote": "The Suns own the NBA's fifth-best all-time winning percentage, have the second highest winning percentage of any team to have never won an NBA championship, and have the most NBA Finals appearances (three) without a championship.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [],
+   "quote": "The Suns own the NBA's fifth-best all-time winning percentage, have the second highest winning percentage of any team to have never won an NBA championship, and have the most NBA Finals appearances (three) without a championship.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Mat Ishbia",
+    "Justin"
+   ],
+   "quote": "Sarver eventually accepted the purchase of both teams to United Wholesale Mortgage's CEO Mat Ishbia and his brother Justin for a record-high $4 billion purchasing price on December 20, 2022, with the move being made official on February 7, 2023.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16536,
+  "output": 579
+ }
+}

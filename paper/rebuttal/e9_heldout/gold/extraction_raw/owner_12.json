@@ -1,0 +1,60 @@
+{
+ "type": "owner",
+ "id": 12,
+ "facts": {
+  "nba_team": {
+   "value": "Denver Nuggets",
+   "quote": "In 2000, Kroenke became full owner of both the National Basketball Association's Denver Nuggets and the National Hockey League's Colorado Avalanche, purchasing the teams from Charlie Lyons's Ascent Entertainment Group.",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "real estate development",
+   "quote": "He founded the Kroenke Group in 1983, a real estate development firm that has built shopping centers and apartment buildings.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 10.7,
+   "quote": "Kroenke was estimated to be worth US$10.7 billion by Forbes in 2022.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "Enos Stanley Kroenke (/ˈkrɒŋki/; born July 29, 1947) is an American billionaire businessman.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": [
+    "Arsenal F.C.",
+    "Arsenal W.F.C.",
+    "Los Angeles Rams",
+    "Colorado Avalanche",
+    "Colorado Rapids",
+    "Colorado Mammoth",
+    "Los Angeles Gladiators",
+    "Los Angeles Guerrillas",
+    "Colorado Crush"
+   ],
+   "quote": "He is the owner of Kroenke Sports & Entertainment, which is the holding company of Arsenal F.C. of the Premier League and Arsenal W.F.C. of the WSL, the Los Angeles Rams of the NFL, Denver Nuggets of the NBA, Colorado Avalanche of the NHL, Colorado Rapids of Major League Soccer, Colorado Mammoth of the National Lacrosse League, the Los Angeles Gladiators of the Overwatch League, and the Los Angeles Guerrillas of the Call of Duty League.",
+   "quote_found": true
+  },
+  "acquisition_year": {
+   "value": 2000,
+   "quote": "In 2000, Kroenke became full owner of both the National Basketball Association's Denver Nuggets and the National Hockey League's Colorado Avalanche, purchasing the teams from Charlie Lyons's Ascent Entertainment Group.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "He founded the Kroenke Group in 1983, a real estate development firm that has built shopping centers and apartment buildings.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 3653,
+  "output": 534
+ }
+}

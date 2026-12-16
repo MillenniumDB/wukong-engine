@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 17,
+ "facts": {
+  "state_or_province": {
+   "value": "Ontario",
+   "quote": "Toronto is the most populous city in Canada and the capital city of the Canadian province of Ontario.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 2794356,
+   "quote": "With a population of 2,794,356 in 2021, it is the fourth-most populous city in North America.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2021,
+   "quote": "In the 2021 Census of Population conducted by Statistics Canada, Toronto had a population of 2,794,356 living in 1,160,892 of its 1,253,238 total private dwellings",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Toronto Raptors"
+   ],
+   "quote": "The Toronto Raptors basketball team entered the NBA in 1995 and has since earned eleven playoff spots and five Atlantic Division titles in 24 seasons.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 19298,
+  "output": 176
+ }
+}

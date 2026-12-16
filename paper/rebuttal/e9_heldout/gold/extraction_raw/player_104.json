@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 104,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cleveland Cavaliers",
+    "Boston Celtics",
+    "Brooklyn Nets",
+    "Dallas Mavericks"
+   ],
+   "quote": "After another Finals appearance in 2017, Irving requested a trade and was dealt to the Boston Celtics. He played with the Celtics for two seasons, after which Irving signed with the Brooklyn Nets as a free agent in 2019. After four seasons with the Nets, he requested a trade and was dealt to the Dallas Mavericks in 2023",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "After another Finals appearance in 2017, Irving requested a trade and was dealt to the Boston Celtics. He played with the Celtics for two seasons, after which Irving signed with the Brooklyn Nets as a free agent in 2019. After four seasons with the Nets, he requested a trade and was dealt to the Dallas Mavericks in 2023",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2011,
+   "quote": "He was named the Rookie of the Year after being selected by the Cleveland Cavaliers with the first overall pick in the 2011 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "He was named the Rookie of the Year after being selected by the Cleveland Cavaliers with the first overall pick in the 2011 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Cleveland Cavaliers",
+   "quote": "He was named the Rookie of the Year after being selected by the Cleveland Cavaliers with the first overall pick in the 2011 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Fans chose Irving to be the starting point guard for the Eastern Conference in the 2014 NBA All-Star game.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 24258,
+  "output": 484
+ }
+}

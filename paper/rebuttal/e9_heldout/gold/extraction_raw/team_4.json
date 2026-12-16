@@ -1,0 +1,48 @@
+{
+ "type": "team",
+ "id": 4,
+ "facts": {
+  "home_arena": {
+   "value": "Spectrum Center",
+   "quote": "The team plays its home games at the Spectrum Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Hornets compete in the National Basketball Association (NBA) as a member of the Southeast Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Charlotte",
+   "quote": "The Charlotte Hornets are an American professional basketball team based in Charlotte, North Carolina.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1988,
+   "quote": "The original Charlotte Hornets franchise was established in 1988 as an expansion team owned by George Shinn.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "championship_years": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Gabe Plotkin",
+    "Rick Schnall"
+   ],
+   "quote": "In August 2023, Jordan sold his majority stake in the Hornets to a group of investors led by Gabe Plotkin and Rick Schnall.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 11034,
+  "output": 277
+ }
+}

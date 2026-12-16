@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 28,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Los Angeles Lakers"
+   ],
+   "quote": "Johnson spent his entire career with the Los Angeles Lakers in the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "Johnson spent his entire career with the Los Angeles Lakers in the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1979,
+   "quote": "Johnson was selected first overall in the 1979 NBA draft by the Lakers",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "Johnson was drafted first overall in 1979 by the Los Angeles Lakers.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Los Angeles Lakers",
+   "quote": "Johnson was drafted first overall in 1979 by the Los Angeles Lakers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": 17707,
+   "quote": "In 905 NBA games, Johnson tallied 17,707 points, 6,559 rebounds, and 10,141 assists",
+   "quote_found": true
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Often regarded as the greatest point guard of all time",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 23941,
+  "output": 362
+ }
+}

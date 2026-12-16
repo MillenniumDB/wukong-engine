@@ -1,0 +1,33 @@
+{
+ "type": "city",
+ "id": 6,
+ "facts": {
+  "state_or_province": {
+   "value": "California",
+   "quote": "Los Angeles,[a] often referred to by its initials L.A., is the most populous city in the U.S. state of California.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 3792621,
+   "quote": "The 2010 U.S. census reported Los Angeles had a population of 3,792,621.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2010,
+   "quote": "The 2010 U.S. census reported Los Angeles had a population of 3,792,621.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Los Angeles Lakers",
+    "Los Angeles Clippers"
+   ],
+   "quote": "These teams include the Los Angeles Dodgers and Los Angeles Angels of Major League Baseball (MLB), the Los Angeles Rams and Los Angeles Chargers of the National Football League (NFL), the Los Angeles Lakers and Los Angeles Clippers of the National Basketball Association (NBA), the Los Angeles Kings and Anaheim Ducks of the National Hockey League (NHL), the Los Angeles Galaxy and Los Angeles FC of Major League Soccer (MLS), the Los Angeles Sparks of the Women's National Basketball Association (WNBA), the SoCal Lashings of Minor League Cricket (MiLC) and the Los Angeles Knight Riders of Major League Cricket (MLC).",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15772,
+  "output": 323
+ }
+}

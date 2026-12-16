@@ -1,0 +1,282 @@
+{
+ "player": {
+  "name": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": false,
+   "description": "name of the player",
+   "is_fixed": false
+  },
+  "nba_teams": {
+   "value_type": "multi_str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "nba teams",
+   "is_fixed": false
+  },
+  "nba_team_count": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "nba team count",
+   "is_fixed": false
+  },
+  "draft_round": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "draft round",
+   "is_fixed": false
+  },
+  "draft_year": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "draft year",
+   "is_fixed": false
+  },
+  "draft_position": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "draft position",
+   "is_fixed": false
+  },
+  "drafting_team": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "drafting team",
+   "is_fixed": false
+  },
+  "career_points": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "career points",
+   "is_fixed": false
+  },
+  "position": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "position",
+   "is_fixed": false
+  },
+  "bucks_tenure": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "bucks tenure",
+   "is_fixed": false
+  },
+  "warriors_tenure": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "warriors tenure",
+   "is_fixed": false
+  }
+ },
+ "team": {
+  "team_name": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": false,
+   "description": "name of the team",
+   "is_fixed": false
+  },
+  "home_arena": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "home arena",
+   "is_fixed": false
+  },
+  "conference": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "conference",
+   "is_fixed": false
+  },
+  "home_city": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "home city",
+   "is_fixed": false
+  },
+  "founded_year": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "founded year",
+   "is_fixed": false
+  },
+  "nba_championships": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "nba championships",
+   "is_fixed": false
+  },
+  "championship_years": {
+   "value_type": "multi_str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "championship years",
+   "is_fixed": false
+  },
+  "championships_2020s": {
+   "value_type": "multi_str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "championships 2020s",
+   "is_fixed": false
+  },
+  "championships_since_2015": {
+   "value_type": "multi_str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "championships since 2015",
+   "is_fixed": false
+  }
+ },
+ "city": {
+  "city_name": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": false,
+   "description": "name of the city",
+   "is_fixed": false
+  },
+  "state_or_province": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "state or province",
+   "is_fixed": false
+  },
+  "population": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "population",
+   "is_fixed": false
+  },
+  "census_year": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "census year",
+   "is_fixed": false
+  },
+  "nba_teams": {
+   "value_type": "multi_str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "nba teams",
+   "is_fixed": false
+  }
+ },
+ "manager": {
+  "name": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": false,
+   "description": "name of the manager",
+   "is_fixed": false
+  },
+  "nba_team": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "nba team",
+   "is_fixed": false
+  },
+  "principal_business": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "principal business",
+   "is_fixed": false
+  },
+  "net_worth_billion_usd": {
+   "value_type": "float",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "net worth billion usd",
+   "is_fixed": false
+  },
+  "billionaire": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "billionaire",
+   "is_fixed": false
+  },
+  "wnba_team": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "wnba team",
+   "is_fixed": false
+  },
+  "other_professional_teams": {
+   "value_type": "multi_str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "other professional teams",
+   "is_fixed": false
+  },
+  "acquisition_year": {
+   "value_type": "int",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "acquisition year",
+   "is_fixed": false
+  },
+  "real_estate_or_investment": {
+   "value_type": "str",
+   "usage": "general",
+   "modality": "text",
+   "is_nullable": true,
+   "description": "real estate or investment",
+   "is_fixed": false
+  }
+ }
+}

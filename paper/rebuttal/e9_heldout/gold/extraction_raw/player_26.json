@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 26,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia 76ers",
+    "Indiana Pacers"
+   ],
+   "quote": "Philadelphia 76ers (2011–2014)\n\n...\n\nIndiana Pacers (2014–2017)",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "Philadelphia 76ers (2011–2014)\n\n...\n\nIndiana Pacers (2014–2017)",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "The Sixers were not overly concerned with the injury, as they drafted him in the second round with the 50th pick on June 23.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2011,
+   "quote": "He was selected in the second round, 50th overall pick in the 2011 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 50,
+   "quote": "He was selected in the second round, 50th overall pick in the 2011 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Philadelphia 76ers",
+   "quote": "He was selected in the second round, 50th overall pick in the 2011 NBA draft by the Philadelphia 76ers.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "Coach Doug Collins named him the starting center in the playoff opener against the Bulls.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 4527,
+  "output": 441
+ }
+}

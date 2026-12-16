@@ -1,0 +1,47 @@
+{
+ "type": "team",
+ "id": 29,
+ "facts": {
+  "home_arena": {
+   "value": "Delta Center",
+   "quote": "Since the 1991–92 season, the team has played its home games at Delta Center, an arena they will share with the Utah Hockey Club starting the 2024–25 NHL season.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Jazz compete in the National Basketball Association (NBA) as a member of the Northwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Salt Lake City",
+   "quote": "The Utah Jazz are an American professional basketball team based in Salt Lake City.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1974,
+   "quote": "The franchise began as an expansion team in the 1974–75 season as the New Orleans Jazz (as a tribute to New Orleans' history of originating jazz music).",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "championship_years": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Ryan Smith"
+   ],
+   "quote": "On October 28, 2020, the Utah Jazz organization announced that Ryan Smith, an Oregon native (now based in Utah) and the billionaire co-founder of Qualtrics, had purchased the team from the Miller family.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 14685,
+  "output": 410
+ }
+}

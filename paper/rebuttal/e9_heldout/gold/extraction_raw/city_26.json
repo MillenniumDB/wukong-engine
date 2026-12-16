@@ -1,0 +1,33 @@
+{
+ "type": "city",
+ "id": 26,
+ "facts": {
+  "state_or_province": {
+   "value": "New York",
+   "quote": "New York City is situated in the northeastern United States, in southeastern New York State, approximately halfway between Washington, D.C. and Boston.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 8804190,
+   "quote": "New York City is the most populous city in the United States, with 8,804,190 residents as of the 2020 United States census, its highest decennial count ever, incorporating more immigration into the city than outmigration since the 2010 census.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "New York City is the most populous city in the United States, with 8,804,190 residents as of the 2020 United States census, its highest decennial count ever, incorporating more immigration into the city than outmigration since the 2010 census.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "New York Knicks",
+    "Brooklyn Nets"
+   ],
+   "quote": "The city's National Basketball Association teams are the New York Knicks, who play at Madison Square Garden, and the Brooklyn Nets, who play at the Barclays Center.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 21584,
+  "output": 285
+ }
+}

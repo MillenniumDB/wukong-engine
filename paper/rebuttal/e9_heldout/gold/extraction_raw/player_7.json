@@ -1,0 +1,64 @@
+{
+ "type": "player",
+ "id": 7,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Detroit Pistons",
+    "Brooklyn Nets",
+    "Orlando Magic"
+   ],
+   "quote": "Hall played in the 2019 NBA Summer League as a member of the Detroit Pistons roster\n\nOn July 10, 2020, Hall signed with the Brooklyn Nets as a substitute player for the remainder of the season.\n\nHall averaged 5.6 points and 4.8 rebounds per game in 13 games for the Magic.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 3,
+   "quote": "Hall played in four games with the Pistons and averaged 1.5 points and 3.8 rebounds in 12.0 minutes per game.\n\nHall averaged 6.6 points, 4.6 rebounds and 1.0 blocks in 17.0 minutes played over five seeding games with the Nets in the 2020 NBA Bubble.\n\nHall averaged 5.6 points and 4.8 rebounds per game in 13 games for the Magic.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1915,
+  "output": 558
+ }
+}

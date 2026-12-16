@@ -1,0 +1,68 @@
+{
+ "type": "player",
+ "id": 139,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New Orleans Hornets",
+    "Los Angeles Clippers",
+    "Houston Rockets",
+    "Oklahoma City Thunder",
+    "Phoenix Suns",
+    "Golden State Warriors",
+    "San Antonio Spurs"
+   ],
+   "quote": "Paul was selected as the fourth overall pick in the 2005 NBA draft by the New Orleans Hornets, where he developed into one of the league's best players... He was instead dealt to the Los Angeles Clippers later that year.\n\nIn 2017, Paul was traded to the Houston Rockets... Paul played one more season in Houston before being traded to the Oklahoma City Thunder... Paul was traded to the Phoenix Suns in 2020... After three seasons in Phoenix, Paul was traded and spent one season with the Golden State Warriors... He later signed with the Spurs in 2024.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 7,
+   "quote": "Paul was traded to the Phoenix Suns in 2020, where he reached the NBA Finals for the first time in his career in 2021. The following season, Paul helped the team win a franchise-record 64 games. After three seasons in Phoenix, Paul was traded and spent one season with the Golden State Warriors, where he came off the bench for the first time in his career. He later signed with the Spurs in 2024.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Paul was selected as the fourth overall pick in the 2005 NBA draft by the New Orleans Hornets.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2005,
+   "quote": "Paul was selected as the fourth overall pick in the 2005 NBA draft by the New Orleans Hornets.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 4,
+   "quote": "Paul was selected as the fourth overall pick in the 2005 NBA draft by the New Orleans Hornets.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "New Orleans Hornets",
+   "quote": "Paul was selected as the fourth overall pick in the 2005 NBA draft by the New Orleans Hornets.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "Standing 6 ft 0 in (1.83 m) tall and weighing 175 pounds (79 kg), Paul exclusively plays the point guard position.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 17718,
+  "output": 624
+ }
+}

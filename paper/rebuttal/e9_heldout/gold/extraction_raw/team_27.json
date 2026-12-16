@@ -1,0 +1,51 @@
+{
+ "type": "team",
+ "id": 27,
+ "facts": {
+  "home_arena": {
+   "value": "Frost Bank Center",
+   "quote": "The team plays its home games at Frost Bank Center in San Antonio.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Spurs compete in the National Basketball Association (NBA) as a member of the Southwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "San Antonio",
+   "quote": "The San Antonio Spurs are an American professional basketball team based in San Antonio.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "nba_championships": {
+   "value": 5,
+   "quote": "The franchise has won NBA championships in 1999, 2003, 2005, 2007, and 2014.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1999",
+    "2003",
+    "2005",
+    "2007",
+    "2014"
+   ],
+   "quote": "The franchise has won NBA championships in 1999, 2003, 2005, 2007, and 2014.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 14031,
+  "output": 294
+ }
+}

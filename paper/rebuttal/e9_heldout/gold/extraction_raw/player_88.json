@@ -1,0 +1,66 @@
+{
+ "type": "player",
+ "id": 88,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Houston Rockets",
+    "Golden State Warriors",
+    "Washington Bullets",
+    "San Antonio Spurs",
+    "Milwaukee Bucks"
+   ],
+   "quote": "Lucas initially played for the Rockets for two years before NBA commissioner Larry O'Brien awarded him to the Golden State Warriors as compensation for the Rockets signing Rick Barry as a free agent.\nAfter signing with the Washington Bullets as a free agent, Lucas continued to miss practices with the Bullets.\nLucas played professional tennis and minor league basketball before returning to the NBA with the San Antonio Spurs and then moving on to Houston.\nLucas was given another chance in January 1987 when he was signed to a ten-day contract by the Milwaukee Bucks that led to a full contract for the rest of the season.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 5,
+   "quote": "Lucas initially played for the Rockets for two years before NBA commissioner Larry O'Brien awarded him to the Golden State Warriors as compensation for the Rockets signing Rick Barry as a free agent.\nAfter signing with the Washington Bullets as a free agent, Lucas continued to miss practices with the Bullets.\nLucas played professional tennis and minor league basketball before returning to the NBA with the San Antonio Spurs and then moving on to Houston.\nLucas was given another chance in January 1987 when he was signed to a ten-day contract by the Milwaukee Bucks that led to a full contract for the rest of the season.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "Lucas was the first overall pick of the 1976 NBA draft, selected by the Houston Rockets.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1976,
+   "quote": "Lucas was the first overall pick of the 1976 NBA draft, selected by the Houston Rockets.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "Lucas was the first overall pick of the 1976 NBA draft, selected by the Houston Rockets.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Houston Rockets",
+   "quote": "Lucas was the first overall pick of the 1976 NBA draft, selected by the Houston Rockets.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 2345,
+  "output": 726
+ }
+}

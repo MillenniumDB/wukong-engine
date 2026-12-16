@@ -1,0 +1,19 @@
+system,build,all,n,unparsed
+Wukong,1,0.2925,25,2
+Wukong,2,0.2569,25,3
+Wukong,3,0.2844,25,2
+Neo4j,1,0.0763,25,6
+Neo4j,2,0.153,25,5
+Neo4j,3,0.121,25,7
+LlamaIndex,1,0.122,25,2
+LlamaIndex,2,0.0528,25,5
+LlamaIndex,3,0.1415,25,3
+OntoGPT,1,0.2559,25,4
+OntoGPT,2,0.178,25,5
+OntoGPT,3,0.2333,25,4
+Neo4j +guid,1,0.2082,25,3
+Neo4j +guid,2,0.1861,25,4
+Neo4j +guid,3,0.1621,25,4
+LlamaIndex +guid,1,0.1287,25,2
+LlamaIndex +guid,2,0.0889,25,3
+LlamaIndex +guid,3,0.092,25,3

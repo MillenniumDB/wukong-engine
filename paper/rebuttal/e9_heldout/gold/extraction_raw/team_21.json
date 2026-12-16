@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 21,
+ "facts": {
+  "home_arena": {
+   "value": "Paycom Center",
+   "quote": "The team plays its home games at Paycom Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Thunder compete in the National Basketball Association (NBA) as a member of the Northwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Oklahoma City",
+   "quote": "The Oklahoma City Thunder are an American professional basketball team based in Oklahoma City.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1967,
+   "quote": "The Thunder's previous incarnation, the Seattle SuperSonics were formed in 1967.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "The franchise's titles include three Western Conference championships (1978, 1979 and 1996) and one NBA title in 1979.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1979"
+   ],
+   "quote": "The franchise's titles include three Western Conference championships (1978, 1979 and 1996) and one NBA title in 1979.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Clay Bennett"
+   ],
+   "quote": "According to majority owner Clay Bennett, the team's logo takes several of its elements from other Oklahoma sports teams, such as the Oklahoma Sooners and Oklahoma State Cowboys and Cowgirls.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 9564,
+  "output": 370
+ }
+}

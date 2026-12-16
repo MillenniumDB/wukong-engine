@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 9,
+ "facts": {
+  "state_or_province": {
+   "value": "California",
+   "quote": "Inglewood is a city in southwestern Los Angeles County, California, United States, in the Los Angeles metropolitan area.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 107762,
+   "quote": "As of the 2020 U.S. Census, the city had a population of 107,762.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "As of the 2020 U.S. Census, the city had a population of 107,762.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Los Angeles Clippers"
+   ],
+   "quote": "The Los Angeles Clippers of the National Basketball Association will begin play at the Intuit Dome in 2024.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 8371,
+  "output": 277
+ }
+}

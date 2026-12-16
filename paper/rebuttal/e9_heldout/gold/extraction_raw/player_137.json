@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 137,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Orlando Magic",
+    "Los Angeles Lakers",
+    "Miami Heat",
+    "Phoenix Suns",
+    "Cleveland Cavaliers",
+    "Boston Celtics"
+   ],
+   "quote": "He is a 7-foot-1-inch (2.16 m) and 325-pound (147 kg) center who played for six teams over his 19-year career in the National Basketball Association (NBA) and is a four-time NBA champion.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "He is a 7-foot-1-inch (2.16 m) and 325-pound (147 kg) center who played for six teams over his 19-year career in the National Basketball Association (NBA) and is a four-time NBA champion.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1992,
+   "quote": "The Orlando Magic drafted O'Neal with the 1st overall pick in the 1992 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 1,
+   "quote": "The Orlando Magic drafted O'Neal with the 1st overall pick in the 1992 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Orlando Magic",
+   "quote": "The Orlando Magic drafted O'Neal with the 1st overall pick in the 1992 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "He is a 7-foot-1-inch (2.16 m) and 325-pound (147 kg) center who played for six teams over his 19-year career in the National Basketball Association (NBA) and is a four-time NBA champion.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 34432,
+  "output": 516
+ }
+}

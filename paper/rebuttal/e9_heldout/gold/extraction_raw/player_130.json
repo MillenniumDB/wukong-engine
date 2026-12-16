@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 130,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Golden State Warriors"
+   ],
+   "quote": "Draymond Jamal Green (born March 4, 1990) is an American professional basketball player for the Golden State Warriors of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "Draymond Jamal Green (born March 4, 1990) is an American professional basketball player for the Golden State Warriors of the National Basketball Association (NBA).",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2012,
+   "quote": "He was drafted 35th overall in the 2012 NBA draft by the Golden State Warriors and later played a key role on the Warriors' 2015, 2017, 2018 and 2022 championship teams.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 35,
+   "quote": "Green was selected with the 35th overall pick in the 2012 NBA draft by the Golden State Warriors.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Golden State Warriors",
+   "quote": "Green was selected with the 35th overall pick in the 2012 NBA draft by the Golden State Warriors.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "Green, who plays primarily at the power forward position, is a four-time NBA champion, a four-time NBA All-Star, a two-time member of the All-NBA Team, and a two-time Olympic gold medalist.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2012–present",
+   "quote": "He was drafted 35th overall in the 2012 NBA draft by the Golden State Warriors and later played a key role on the Warriors' 2015, 2017, 2018 and 2022 championship teams.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 16251,
+  "output": 562
+ }
+}

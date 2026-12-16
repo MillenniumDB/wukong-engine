@@ -1,0 +1,65 @@
+{
+ "type": "player",
+ "id": 39,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Portland Trail Blazers",
+    "San Antonio Spurs",
+    "New Jersey Nets",
+    "Houston Rockets"
+   ],
+   "quote": "He spent three seasons in the NBA, from 1986 to 1989, with the Trail Blazers, Spurs, New Jersey Nets, and Houston Rockets.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 4,
+   "quote": "He spent three seasons in the NBA, from 1986 to 1989, with the Trail Blazers, Spurs, New Jersey Nets, and Houston Rockets.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1986,
+   "quote": "Berry was selected by the Portland Trail Blazers with the 14th overall pick in the 1986 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 14,
+   "quote": "Berry was selected by the Portland Trail Blazers with the 14th overall pick in the 1986 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Portland Trail Blazers",
+   "quote": "Berry was selected by the Portland Trail Blazers with the 14th overall pick in the 1986 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "power forward",
+   "quote": "Berry played the power forward position.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1147,
+  "output": 359
+ }
+}

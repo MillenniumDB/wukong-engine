@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 27,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Philadelphia Warriors"
+   ],
+   "quote": "Dahler was selected in the second round (14th overall) of the 1950 NBA draft by the Philadelphia Warriors",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He played for the Warriors in 14 total games in 1951–52.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 2,
+   "quote": "Dahler was selected in the second round (14th overall) of the 1950 NBA draft by the Philadelphia Warriors",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1950,
+   "quote": "Dahler was selected in the second round (14th overall) of the 1950 NBA draft by the Philadelphia Warriors",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 14,
+   "quote": "Dahler was selected in the second round (14th overall) of the 1950 NBA draft by the Philadelphia Warriors",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Philadelphia Warriors",
+   "quote": "Dahler was selected in the second round (14th overall) of the 1950 NBA draft by the Philadelphia Warriors",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "1951–52",
+   "quote": "He played for the Warriors in 14 total games in 1951–52.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 761,
+  "output": 397
+ }
+}

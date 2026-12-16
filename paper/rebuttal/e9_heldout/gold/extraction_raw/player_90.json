@@ -1,0 +1,60 @@
+{
+ "type": "player",
+ "id": 90,
+ "facts": {
+  "nba_teams": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 3,
+   "quote": "He was drafted with the tenth pick in the third round of the 1968 NBA draft by the Boston Celtics.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1968,
+   "quote": "He was drafted with the tenth pick in the third round of the 1968 NBA draft by the Boston Celtics.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 10,
+   "quote": "He was drafted with the tenth pick in the third round of the 1968 NBA draft by the Boston Celtics.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Boston Celtics",
+   "quote": "He was drafted with the tenth pick in the third round of the 1968 NBA draft by the Boston Celtics.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 758,
+  "output": 374
+ }
+}

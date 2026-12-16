@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 87,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks"
+   ],
+   "quote": "as a member of the New York Knicks (1972)",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "as a member of the New York Knicks (1972)",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 8,
+   "quote": "he was drafted by the Knicks during the eighth round of the 1970 NBA draft",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1970,
+   "quote": "he was drafted by the Knicks during the eighth round of the 1970 NBA draft",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "he was drafted by the Knicks during the eighth round of the 1970 NBA draft",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "is a retired professional basketball center",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 755,
+  "output": 298
+ }
+}

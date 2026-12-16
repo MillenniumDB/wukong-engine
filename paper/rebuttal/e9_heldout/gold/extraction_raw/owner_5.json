@@ -1,0 +1,50 @@
+{
+ "type": "owner",
+ "id": 5,
+ "facts": {
+  "nba_team": {
+   "value": "Dallas Mavericks",
+   "quote": "He is the former principal owner and current minority owner of the Dallas Mavericks of the National Basketball Association (NBA)",
+   "quote_found": true
+  },
+  "principal_business": {
+   "value": "business",
+   "quote": "Mark Cuban (born July 31, 1958) is an American businessman and television personality.",
+   "quote_found": true
+  },
+  "net_worth_billion_usd": {
+   "value": 3.9,
+   "quote": "In 2018, Cuban was no. 190 on Forbes' list of \"World's Richest People\", with a net worth of $3.9 billion.",
+   "quote_found": true
+  },
+  "billionaire": {
+   "value": "yes",
+   "quote": "In 2018, Cuban was no. 190 on Forbes' list of \"World's Richest People\", with a net worth of $3.9 billion.",
+   "quote_found": true
+  },
+  "wnba_team": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "other_professional_teams": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "acquisition_year": {
+   "value": 2000,
+   "quote": "On January 4, 2000, Cuban purchased a majority stake in the NBA's Dallas Mavericks for $285 million from H. Ross Perot Jr.",
+   "quote_found": true
+  },
+  "real_estate_or_investment": {
+   "value": "yes",
+   "quote": "Cuban's investments span various industries, from technology and media to sports and entertainment.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 8518,
+  "output": 578
+ }
+}

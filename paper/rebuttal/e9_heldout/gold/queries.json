@@ -1,0 +1,647 @@
+[
+ {
+  "uid": "h01",
+  "type": "Select",
+  "class": "Select",
+  "sql": "SELECT team_name, home_arena, conference FROM team;",
+  "output_columns": [
+   "team_name",
+   "home_arena",
+   "conference"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "team"
+  ],
+  "pred_columns": [
+   "team_name",
+   "home_arena",
+   "conference"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h02",
+  "type": "Select",
+  "class": "Select",
+  "sql": "SELECT city_name, state_or_province, nba_teams FROM city;",
+  "output_columns": [
+   "city_name",
+   "state_or_province",
+   "nba_teams"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "city"
+  ],
+  "pred_columns": [
+   "city_name",
+   "state_or_province",
+   "nba_teams"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h03",
+  "type": "Select",
+  "class": "Select",
+  "sql": "SELECT name, nba_team, principal_business FROM manager;",
+  "output_columns": [
+   "name",
+   "nba_team",
+   "principal_business"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "manager"
+  ],
+  "pred_columns": [
+   "name",
+   "nba_team",
+   "principal_business"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h04",
+  "type": "Filter",
+  "class": "Filter",
+  "sql": "SELECT name, draft_year, draft_position, drafting_team FROM player WHERE draft_round = 1;",
+  "output_columns": [
+   "name",
+   "draft_year",
+   "draft_position",
+   "drafting_team"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "player"
+  ],
+  "pred_columns": [
+   "name",
+   "draft_year",
+   "draft_position",
+   "drafting_team"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h05",
+  "type": "Filter",
+  "class": "Filter",
+  "sql": "SELECT team_name, nba_championships, championship_years FROM team WHERE nba_championships >= 3;",
+  "output_columns": [
+   "team_name",
+   "nba_championships",
+   "championship_years"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "team"
+  ],
+  "pred_columns": [
+   "team_name",
+   "nba_championships",
+   "championship_years"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h06",
+  "type": "Filter",
+  "class": "Filter",
+  "sql": "SELECT city_name, census_year, population FROM city WHERE population >= 500000;",
+  "output_columns": [
+   "city_name",
+   "census_year",
+   "population"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "city"
+  ],
+  "pred_columns": [
+   "city_name",
+   "census_year",
+   "population"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h07",
+  "type": "Filter",
+  "class": "Filter",
+  "sql": "SELECT name, nba_team, net_worth_billion_usd FROM manager WHERE billionaire = 'yes';",
+  "output_columns": [
+   "name",
+   "nba_team",
+   "net_worth_billion_usd"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "manager"
+  ],
+  "pred_columns": [
+   "name",
+   "nba_team",
+   "net_worth_billion_usd"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h08",
+  "type": "Filter",
+  "class": "Filter",
+  "sql": "SELECT name, nba_team_count, nba_teams FROM player WHERE nba_team_count >= 3;",
+  "output_columns": [
+   "name",
+   "nba_team_count",
+   "nba_teams"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "player"
+  ],
+  "pred_columns": [
+   "name",
+   "nba_team_count",
+   "nba_teams"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h09",
+  "type": "Filter",
+  "class": "Filter",
+  "sql": "SELECT team_name, championships_2020s FROM team WHERE championships_2020s IS NOT NULL;",
+  "output_columns": [
+   "team_name",
+   "championships_2020s"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "team"
+  ],
+  "pred_columns": [
+   "team_name",
+   "championships_2020s"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h10",
+  "type": "Agg",
+  "class": "Agg",
+  "sql": "SELECT conference, COUNT(*) AS team_count FROM team GROUP BY conference;",
+  "output_columns": [
+   "conference",
+   "team_count"
+  ],
+  "primary_keys": [
+   "conference"
+  ],
+  "query_type": "aggregation",
+  "tables": [
+   "team"
+  ],
+  "pred_columns": [
+   "conference",
+   "team_count"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h11",
+  "type": "Filter",
+  "class": "Agg",
+  "sql": "SELECT city_name, census_year, population FROM city WHERE population = (SELECT MAX(population) FROM city);",
+  "output_columns": [
+   "city_name",
+   "census_year",
+   "population"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "city"
+  ],
+  "pred_columns": [
+   "city_name",
+   "census_year",
+   "population"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h12",
+  "type": "Agg",
+  "class": "Agg",
+  "sql": "SELECT conference, AVG(founded_year) AS avg_founded_year FROM team GROUP BY conference;",
+  "output_columns": [
+   "conference",
+   "avg_founded_year"
+  ],
+  "primary_keys": [
+   "conference"
+  ],
+  "query_type": "aggregation",
+  "tables": [
+   "team"
+  ],
+  "pred_columns": [
+   "conference",
+   "avg_founded_year"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h13",
+  "type": "Agg",
+  "class": "Agg",
+  "sql": "SELECT conference, SUM(nba_championships) AS sum_championships FROM team GROUP BY conference;",
+  "output_columns": [
+   "conference",
+   "sum_championships"
+  ],
+  "primary_keys": [
+   "conference"
+  ],
+  "query_type": "aggregation",
+  "tables": [
+   "team"
+  ],
+  "pred_columns": [
+   "conference",
+   "sum_championships"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h14",
+  "type": "Filter",
+  "class": "Agg",
+  "sql": "SELECT name, career_points FROM player WHERE career_points = (SELECT MAX(career_points) FROM player);",
+  "output_columns": [
+   "name",
+   "career_points"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "player"
+  ],
+  "pred_columns": [
+   "name",
+   "career_points"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h15",
+  "type": "Filter",
+  "class": "Agg",
+  "sql": "SELECT name, wnba_team FROM manager WHERE wnba_team IS NOT NULL;",
+  "output_columns": [
+   "name",
+   "wnba_team"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "manager"
+  ],
+  "pred_columns": [
+   "name",
+   "wnba_team"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h16",
+  "type": "Join",
+  "class": "Join",
+  "sql": "SELECT team.team_name, city.city_name, city.state_or_province, team.home_arena FROM team JOIN city ON team.home_city = city.city_name;",
+  "output_columns": [
+   "team_name",
+   "city_name",
+   "state_or_province",
+   "home_arena"
+  ],
+  "primary_keys": [
+   "team.id",
+   "city.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "city"
+  ],
+  "pred_columns": [
+   "team.team_name",
+   "city.city_name",
+   "city.state_or_province",
+   "team.home_arena"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h17",
+  "type": "Join",
+  "class": "Join",
+  "sql": "SELECT team.team_name, manager.name, manager.acquisition_year, manager.principal_business FROM team JOIN manager ON manager.nba_team = team.team_name;",
+  "output_columns": [
+   "team_name",
+   "name",
+   "acquisition_year",
+   "principal_business"
+  ],
+  "primary_keys": [
+   "team.id",
+   "manager.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "manager"
+  ],
+  "pred_columns": [
+   "team.team_name",
+   "manager.name",
+   "manager.acquisition_year",
+   "manager.principal_business"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h18",
+  "type": "Filter",
+  "class": "Join",
+  "sql": "SELECT name, bucks_tenure, position FROM player WHERE bucks_tenure IS NOT NULL;",
+  "output_columns": [
+   "name",
+   "bucks_tenure",
+   "position"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "player"
+  ],
+  "pred_columns": [
+   "name",
+   "bucks_tenure",
+   "position"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h19",
+  "type": "Join",
+  "class": "Join",
+  "sql": "SELECT team.team_name, manager.name, manager.other_professional_teams FROM team JOIN manager ON manager.nba_team = team.team_name WHERE manager.other_professional_teams IS NOT NULL;",
+  "output_columns": [
+   "team_name",
+   "name",
+   "other_professional_teams"
+  ],
+  "primary_keys": [
+   "team.id",
+   "manager.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "manager"
+  ],
+  "pred_columns": [
+   "team.team_name",
+   "manager.name",
+   "manager.other_professional_teams"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h20",
+  "type": "Join",
+  "class": "Join",
+  "sql": "SELECT city.city_name, city.state_or_province, team.team_name, team.championship_years FROM team JOIN city ON team.home_city = city.city_name WHERE team.nba_championships >= 1;",
+  "output_columns": [
+   "city_name",
+   "state_or_province",
+   "team_name",
+   "championship_years"
+  ],
+  "primary_keys": [
+   "team.id",
+   "city.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "city"
+  ],
+  "pred_columns": [
+   "city.city_name",
+   "city.state_or_province",
+   "team.team_name",
+   "team.championship_years"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h21",
+  "type": "Join",
+  "class": "Mixed",
+  "sql": "SELECT team.team_name, city.city_name, team.nba_championships, city.population FROM team JOIN city ON team.home_city = city.city_name WHERE team.nba_championships >= 2 AND city.population > 500000;",
+  "output_columns": [
+   "team_name",
+   "city_name",
+   "nba_championships",
+   "population"
+  ],
+  "primary_keys": [
+   "team.id",
+   "city.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "city"
+  ],
+  "pred_columns": [
+   "team.team_name",
+   "city.city_name",
+   "team.nba_championships",
+   "city.population"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h22",
+  "type": "Filter",
+  "class": "Mixed",
+  "sql": "SELECT name, draft_year, draft_position, warriors_tenure FROM player WHERE draft_round = 1 AND warriors_tenure IS NOT NULL;",
+  "output_columns": [
+   "name",
+   "draft_year",
+   "draft_position",
+   "warriors_tenure"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "player"
+  ],
+  "pred_columns": [
+   "name",
+   "draft_year",
+   "draft_position",
+   "warriors_tenure"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h23",
+  "type": "Join",
+  "class": "Mixed",
+  "sql": "SELECT team.team_name, team.championships_since_2015, manager.name, manager.net_worth_billion_usd FROM team JOIN manager ON manager.nba_team = team.team_name WHERE team.championships_since_2015 IS NOT NULL AND manager.billionaire = 'yes';",
+  "output_columns": [
+   "team_name",
+   "championships_since_2015",
+   "name",
+   "net_worth_billion_usd"
+  ],
+  "primary_keys": [
+   "team.id",
+   "manager.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "manager"
+  ],
+  "pred_columns": [
+   "team.team_name",
+   "team.championships_since_2015",
+   "manager.name",
+   "manager.net_worth_billion_usd"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h24",
+  "type": "Join",
+  "class": "Mixed",
+  "sql": "SELECT city.city_name, city.population, team.team_name, team.nba_championships FROM team JOIN city ON team.home_city = city.city_name WHERE city.population > 1000000 AND team.nba_championships = (SELECT MAX(t.nba_championships) FROM team t JOIN city c ON t.home_city = c.city_name WHERE c.population > 1000000);",
+  "output_columns": [
+   "city_name",
+   "population",
+   "team_name",
+   "nba_championships"
+  ],
+  "primary_keys": [
+   "team.id",
+   "city.id"
+  ],
+  "query_type": "join",
+  "tables": [
+   "team",
+   "city"
+  ],
+  "pred_columns": [
+   "city.city_name",
+   "city.population",
+   "team.team_name",
+   "team.nba_championships"
+  ],
+  "scorable": true,
+  "in_m1": true
+ },
+ {
+  "uid": "h25",
+  "type": "Filter",
+  "class": "Mixed",
+  "sql": "SELECT name, nba_team, acquisition_year, principal_business FROM manager WHERE acquisition_year < 2000 AND real_estate_or_investment = 'yes';",
+  "output_columns": [
+   "name",
+   "nba_team",
+   "acquisition_year",
+   "principal_business"
+  ],
+  "primary_keys": [
+   "id"
+  ],
+  "query_type": "select_filter",
+  "tables": [
+   "manager"
+  ],
+  "pred_columns": [
+   "name",
+   "nba_team",
+   "acquisition_year",
+   "principal_business"
+  ],
+  "scorable": true,
+  "in_m1": true
+ }
+]

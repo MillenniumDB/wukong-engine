@@ -1,0 +1,50 @@
+{
+ "type": "team",
+ "id": 7,
+ "facts": {
+  "home_arena": {
+   "value": "American Airlines Center",
+   "quote": "The team plays its home games at the American Airlines Center, which it shares with the National Hockey League's Dallas Stars.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Mavericks compete in the National Basketball Association (NBA) as a member of the Southwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Dallas",
+   "quote": "The Dallas Mavericks (often referred to as the Mavs) are an American professional basketball team based in Dallas.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1980,
+   "quote": "At the 1980 NBA All-Star Game, league owners voted to admit the new team",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "Since the Mavericks' inaugural 1980–81 season, the Mavericks have won five division titles (1987, 2007, 2010, 2021, 2024), three conference championships (2006, 2011, 2024) and one NBA championship (2011).",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "2011"
+   ],
+   "quote": "Since the Mavericks' inaugural 1980–81 season, the Mavericks have won five division titles (1987, 2007, 2010, 2021, 2024), three conference championships (2006, 2011, 2024) and one NBA championship (2011).",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Miriam Adelson",
+    "Patrick Dumont"
+   ],
+   "quote": "On December 27, 2023, casino magnates Miriam Adelson and Patrick Dumont acquired a 69% majority stake in the team at a franchise valuation of between $3.8 billion and $3.9 billion.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 21615,
+  "output": 434
+ }
+}

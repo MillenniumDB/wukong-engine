@@ -1,0 +1,70 @@
+{
+ "type": "player",
+ "id": 61,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "New York Knicks",
+    "San Antonio Spurs",
+    "Portland Trail Blazers",
+    "Washington Bullets/Wizards",
+    "Miami Heat",
+    "Minnesota Timberwolves",
+    "Orlando Magic",
+    "Toronto Raptors",
+    "Houston Rockets"
+   ],
+   "quote": "New York Knicks (1988–1990)\n\nSan Antonio Spurs (1990–1992)\n\nPortland Trail Blazers (1992–1996)\n\nWashington Bullets/Wizards (1996–2001)\n\nStrickland returned to the Portland Trail Blazers in 2001. He finished his playing career with the Miami Heat, Minnesota Timberwolves, Orlando Magic, Toronto Raptors, and the Houston Rockets.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 9,
+   "quote": "New York Knicks (1988–1990)\n\nSan Antonio Spurs (1990–1992)\n\nPortland Trail Blazers (1992–1996)\n\nWashington Bullets/Wizards (1996–2001)\n\nStrickland returned to the Portland Trail Blazers in 2001. He finished his playing career with the Miami Heat, Minnesota Timberwolves, Orlando Magic, Toronto Raptors, and the Houston Rockets.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "He was selected in the first round of the 1988 NBA draft by his hometown New York Knicks, where he backed up point guard Mark Jackson, the 1988 NBA Rookie of the Year.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1988,
+   "quote": "He was selected in the first round of the 1988 NBA draft by his hometown New York Knicks, where he backed up point guard Mark Jackson, the 1988 NBA Rookie of the Year.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "New York Knicks",
+   "quote": "He was selected in the first round of the 1988 NBA draft by his hometown New York Knicks, where he backed up point guard Mark Jackson, the 1988 NBA Rookie of the Year.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "point guard",
+   "quote": "He was selected in the first round of the 1988 NBA draft by his hometown New York Knicks, where he backed up point guard Mark Jackson, the 1988 NBA Rookie of the Year.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 3371,
+  "output": 845
+ }
+}

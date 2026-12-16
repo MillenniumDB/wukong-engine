@@ -1,0 +1,62 @@
+{
+ "type": "player",
+ "id": 94,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Cincinnati Royals"
+   ],
+   "quote": "He played 66 games for the Royals in 1958–1959, averaging 4.0 points per game.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 1,
+   "quote": "He played one season professionally with the Cincinnati Royals before turning to private business and becoming a Big Eight basketball official.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": 10,
+   "quote": "He was drafted by the Cincinnati Royals in the 10th round of the 1958 NBA draft.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 1958,
+   "quote": "He was drafted by the Cincinnati Royals in the 10th round of the 1958 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "drafting_team": {
+   "value": "Cincinnati Royals",
+   "quote": "He was drafted by the Cincinnati Royals in the 10th round of the 1958 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1022,
+  "output": 327
+ }
+}

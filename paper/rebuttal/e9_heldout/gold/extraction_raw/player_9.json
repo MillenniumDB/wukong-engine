@@ -1,0 +1,63 @@
+{
+ "type": "player",
+ "id": 9,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "San Francisco Warriors",
+    "Phoenix Suns"
+   ],
+   "quote": "In 1967, Lattin left Texas Western College after he was drafted as the number ten pick by the NBA’s San Francisco Warriors. ... He went on to play with the Phoenix Suns, the Pittsburgh Condors, and the Memphis Tams, ending his professional career with the Harlem Globe Trotters from 1973 to 1976.",
+   "quote_found": true
+  },
+  "nba_team_count": {
+   "value": 2,
+   "quote": "In 1967, Lattin left Texas Western College after he was drafted as the number ten pick by the NBA’s San Francisco Warriors. ... He went on to play with the Phoenix Suns, the Pittsburgh Condors, and the Memphis Tams, ending his professional career with the Harlem Globe Trotters from 1973 to 1976.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 1967,
+   "quote": "In 1967, Lattin left Texas Western College after he was drafted as the number ten pick by the NBA’s San Francisco Warriors.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 10,
+   "quote": "In 1967, Lattin left Texas Western College after he was drafted as the number ten pick by the NBA’s San Francisco Warriors.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "San Francisco Warriors",
+   "quote": "In 1967, Lattin left Texas Western College after he was drafted as the number ten pick by the NBA’s San Francisco Warriors.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "He was the starting center for the Texas Western Miners in their NCAA championship year in 1966.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 1231,
+  "output": 521
+ }
+}

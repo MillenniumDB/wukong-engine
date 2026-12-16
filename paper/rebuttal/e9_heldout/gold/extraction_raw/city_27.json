@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 27,
+ "facts": {
+  "state_or_province": {
+   "value": "Oklahoma",
+   "quote": "Oklahoma City (/ˌoʊkləˈhoʊmə -/ ⓘ), officially the City of Oklahoma City, and often shortened to OKC, is the capital and most populous city of the U.S. state of Oklahoma.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 681054,
+   "quote": "The population grew following the 2010 census and reached 681,054 in the 2020 census.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "The population grew following the 2010 census and reached 681,054 in the 2020 census.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Oklahoma City Thunder"
+   ],
+   "quote": "Oklahoma City is home to several professional sports teams, including the Oklahoma City Thunder of the National Basketball Association.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 13458,
+  "output": 230
+ }
+}

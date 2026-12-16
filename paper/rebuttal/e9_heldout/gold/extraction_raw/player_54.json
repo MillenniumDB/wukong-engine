@@ -1,0 +1,66 @@
+{
+ "type": "player",
+ "id": 54,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Seattle SuperSonics",
+    "Oklahoma City Thunder",
+    "Golden State Warriors",
+    "Brooklyn Nets",
+    "Phoenix Suns"
+   ],
+   "quote": "Durant was selected as the second overall pick by the Seattle SuperSonics in the 2007 NBA draft. He played nine seasons with the franchise (which became the Oklahoma City Thunder in 2008) and led them to a Finals appearance in 2012. He later signed with the Golden State Warriors in 2016, who won a record 73 regular season games the previous year. After sustaining an Achilles injury in the 2019 NBA Finals, Durant joined the Brooklyn Nets as a free agent that summer. Following disagreements with the Nets' front office, he requested a trade during the 2022 offseason and was traded to the Suns the following year.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 5,
+   "quote": "Durant was selected as the second overall pick by the Seattle SuperSonics in the 2007 NBA draft. He played nine seasons with the franchise (which became the Oklahoma City Thunder in 2008) and led them to a Finals appearance in 2012. He later signed with the Golden State Warriors in 2016, who won a record 73 regular season games the previous year. After sustaining an Achilles injury in the 2019 NBA Finals, Durant joined the Brooklyn Nets as a free agent that summer. Following disagreements with the Nets' front office, he requested a trade during the 2022 offseason and was traded to the Suns the following year.",
+   "quote_found": false
+  },
+  "draft_round": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "draft_year": {
+   "value": 2007,
+   "quote": "Durant was selected as the second overall pick by the Seattle SuperSonics in the 2007 NBA draft.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 2,
+   "quote": "Durant was selected as the second overall pick by the Seattle SuperSonics in the 2007 NBA draft.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Seattle SuperSonics",
+   "quote": "Durant was selected as the second overall pick by the Seattle SuperSonics in the 2007 NBA draft.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "small forward",
+   "quote": "Durant's height is officially listed as 6 ft 11 in (2.11 m) and his primary position is small forward.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": "2016–2019",
+   "quote": "He later signed with the Golden State Warriors in 2016, who won a record 73 regular season games the previous year. After sustaining an Achilles injury in the 2019 NBA Finals, Durant joined the Brooklyn Nets as a free agent that summer.",
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 26983,
+  "output": 909
+ }
+}

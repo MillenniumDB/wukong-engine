@@ -1,0 +1,32 @@
+{
+ "type": "city",
+ "id": 2,
+ "facts": {
+  "state_or_province": {
+   "value": "Massachusetts",
+   "quote": "Boston (US: /ˈbɔːstən/ ⓘ) is the capital and most populous city in the Commonwealth of Massachusetts in the United States.",
+   "quote_found": true
+  },
+  "population": {
+   "value": 675647,
+   "quote": "It has an area of 48.4 sq mi (125 km2) and a population of 675,647 as of the 2020 census, making it the third-largest city in the Northeast after New York City and Philadelphia.",
+   "quote_found": true
+  },
+  "census_year": {
+   "value": 2020,
+   "quote": "It has an area of 48.4 sq mi (125 km2) and a population of 675,647 as of the 2020 census, making it the third-largest city in the Northeast after New York City and Philadelphia.",
+   "quote_found": true
+  },
+  "nba_teams": {
+   "value": [
+    "Boston Celtics"
+   ],
+   "quote": "The Boston Celtics of the National Basketball Association play at TD Garden.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 15103,
+  "output": 279
+ }
+}

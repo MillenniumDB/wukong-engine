@@ -1,0 +1,47 @@
+{
+ "type": "team",
+ "id": 15,
+ "facts": {
+  "home_arena": {
+   "value": "FedExForum",
+   "quote": "The Grizzlies play their home games at FedExForum.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Western",
+   "quote": "The Grizzlies compete in the National Basketball Association (NBA) as a member of the Southwest Division of the Western Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Memphis",
+   "quote": "The Memphis Grizzlies (referred to locally as the Grizz) are an American professional basketball team based in Memphis, Tennessee.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1995,
+   "quote": "The team was established in 1995, along with the Toronto Raptors, as part of the NBA's expansion into Canada.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "championship_years": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "owners": {
+   "value": [
+    "Robert J. Pera"
+   ],
+   "quote": "On October 25, Robert Pera was officially approved as the owner of the Memphis Grizzlies.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 7818,
+  "output": 356
+ }
+}

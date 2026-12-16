@@ -1,0 +1,67 @@
+{
+ "type": "player",
+ "id": 99,
+ "facts": {
+  "nba_teams": {
+   "value": [
+    "Detroit Pistons",
+    "Cleveland Cavaliers",
+    "Los Angeles Lakers",
+    "Philadelphia 76ers",
+    "Brooklyn Nets",
+    "Chicago Bulls"
+   ],
+   "quote": "A center, he was selected by the Detroit Pistons in the first round of the 2012 NBA draft with the ninth overall pick. He was traded to the Cleveland Cavaliers in 2020. After reaching a buyout agreement with Cleveland in 2021, he joined the Los Angeles Lakers for the remainder of the 2020–21 season. Drummond has also played for the Brooklyn Nets and Chicago Bulls.",
+   "quote_found": false
+  },
+  "nba_team_count": {
+   "value": 6,
+   "quote": "He was traded to the Cleveland Cavaliers in 2020. After reaching a buyout agreement with Cleveland in 2021, he joined the Los Angeles Lakers for the remainder of the 2020–21 season. Drummond has also played for the Brooklyn Nets and Chicago Bulls.",
+   "quote_found": true
+  },
+  "draft_round": {
+   "value": 1,
+   "quote": "A center, he was selected by the Detroit Pistons in the first round of the 2012 NBA draft with the ninth overall pick.",
+   "quote_found": true
+  },
+  "draft_year": {
+   "value": 2012,
+   "quote": "A center, he was selected by the Detroit Pistons in the first round of the 2012 NBA draft with the ninth overall pick.",
+   "quote_found": true
+  },
+  "draft_position": {
+   "value": 9,
+   "quote": "A center, he was selected by the Detroit Pistons in the first round of the 2012 NBA draft with the ninth overall pick.",
+   "quote_found": true
+  },
+  "drafting_team": {
+   "value": "Detroit Pistons",
+   "quote": "A center, he was selected by the Detroit Pistons in the first round of the 2012 NBA draft with the ninth overall pick.",
+   "quote_found": true
+  },
+  "career_points": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "position": {
+   "value": "center",
+   "quote": "A center, he was selected by the Detroit Pistons in the first round of the 2012 NBA draft with the ninth overall pick.",
+   "quote_found": true
+  },
+  "bucks_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  },
+  "warriors_tenure": {
+   "value": null,
+   "quote": null,
+   "quote_found": false
+  }
+ },
+ "usage": {
+  "input": 8393,
+  "output": 514
+ }
+}

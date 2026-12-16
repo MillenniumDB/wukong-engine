@@ -1,0 +1,47 @@
+{
+ "type": "team",
+ "id": 3,
+ "facts": {
+  "home_arena": {
+   "value": "Barclays Center",
+   "quote": "The team plays its home games at Barclays Center.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Nets compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Brooklyn",
+   "quote": "The Brooklyn Nets are an American professional basketball team based in the New York City borough of Brooklyn.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1967,
+   "quote": "The club was established in 1967 as a charter franchise of the NBA's rival league, the American Basketball Association (ABA).",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 0,
+   "quote": "Led by star point guard Jason Kidd, the Nets reached the NBA Finals in two consecutive NBA seasons (2001–02 and 2002–03), but failed to win a championship.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [],
+   "quote": "Led by star point guard Jason Kidd, the Nets reached the NBA Finals in two consecutive NBA seasons (2001–02 and 2002–03), but failed to win a championship.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Joseph Tsai"
+   ],
+   "quote": "On September 18, 2019, Joseph Tsai, the executive vice chairman of the Alibaba Group, completed the acquisition of full ownership of the Brooklyn Nets.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 7072,
+  "output": 394
+ }
+}

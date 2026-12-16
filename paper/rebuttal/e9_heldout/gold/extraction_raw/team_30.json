@@ -1,0 +1,49 @@
+{
+ "type": "team",
+ "id": 30,
+ "facts": {
+  "home_arena": {
+   "value": "Capital One Arena",
+   "quote": "The team plays its home games at Capital One Arena, in the Chinatown neighborhood of Washington, D.C.",
+   "quote_found": true
+  },
+  "conference": {
+   "value": "Eastern",
+   "quote": "The Wizards compete in the National Basketball Association (NBA) as a member of the Southeast Division of the Eastern Conference.",
+   "quote_found": true
+  },
+  "home_city": {
+   "value": "Washington, D.C.",
+   "quote": "The Washington Wizards are an American professional basketball team based in Washington, D.C.",
+   "quote_found": true
+  },
+  "founded_year": {
+   "value": 1961,
+   "quote": "The franchise was established in 1961 as the Chicago Packers in Chicago, Illinois; they were renamed the Chicago Zephyrs in the following season.",
+   "quote_found": true
+  },
+  "nba_championships": {
+   "value": 1,
+   "quote": "It remains the only NBA title won by the team as of 2024.",
+   "quote_found": true
+  },
+  "championship_years": {
+   "value": [
+    "1978"
+   ],
+   "quote": "The Wizards have played in four NBA Finals; they won in 1978.",
+   "quote_found": true
+  },
+  "owners": {
+   "value": [
+    "Ted Leonsis"
+   ],
+   "quote": "The team is owned by Ted Leonsis through Monumental Sports & Entertainment.",
+   "quote_found": true
+  }
+ },
+ "usage": {
+  "input": 27480,
+  "output": 234
+ }
+}
