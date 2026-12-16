@@ -1,0 +1,228 @@
+You write evaluation questions for a question-answering benchmark over a database built from a corpus of English Wikipedia articles. You see the list of article titles and a few full articles. You do not know how the database is structured; ask what a basketball analyst would want to know from these articles.
+
+The corpus has 216 articles in four groups:
+- players (141): 1; 10; 100; 101; 102; 103; 104; 105; 106; 107; 108; 109; 11; 110; 111; 112; 113; 114; 115; 116; 117; 118; 119; 12; 120; 121; 122; 123; 124; 125; 126; 127; 128; 129; 13; 130; 131; 132; 133; 134; 135; 136; 137; 138; 139; 14; 140; 141; 15; 16; 17; 18; 19; 2; 20; 21; 22; 23; 24; 25; 26; 27; 28; 29; 3; 30; 31; 32; 33; 34; 35; 36; 37; 38; 39; 4; 40; 41; 42; 43; 44; 45; 46; 47; 48; 49; 5; 50; 51; 52; 53; 54; 55; 56; 57; 58; 59; 6; 60; 61; 62; 63; 64; 65; 66; 67; 68; 69; 7; 70; 71; 72; 73; 74; 75; 76; 77; 78; 79; 8; 80; 81; 82; 83; 84; 85; 86; 87; 88; 89; 9; 90; 91; 92; 93; 94; 95; 96; 97; 98; 99
+- NBA teams (30): 1; 10; 11; 12; 13; 14; 15; 16; 17; 18; 19; 2; 20; 21; 22; 23; 24; 25; 26; 27; 28; 29; 3; 30; 4; 5; 6; 7; 8; 9
+- cities that host NBA teams (29): 1; 10; 11; 12; 13; 14; 15; 16; 17; 18; 19; 2; 20; 21; 22; 23; 24; 25; 26; 27; 28; 29; 3; 4; 5; 6; 7; 8; 9
+- team owners (16): 1; 10; 11; 12; 13; 14; 15; 16; 2; 3; 4; 5; 6; 7; 8; 9
+
+Here are a few full articles, truncated, to show what they contain:
+
+=== player: 60 ===
+
+Shawn Respert
+
+Shawn Christopher Respert (born February 6, 1972) is an American professional basketball coach and former player. He attended Bishop Borgess High School, and he came to prominence while playing college basketball at Michigan State. He played professionally in the National Basketball Association (NBA) for four seasons from 1995 to 1999. He is being inducted into the Michigan Sports Hall of Fame in October 2024.
+
+College career
+
+Respert was a standout at Michigan State. He and point guard Eric Snow combined to form one of the nation's most prolific backcourt tandems for head coach Jud Heathcote's Spartans. Respert was the team's leading scorer all four seasons at Michigan State and finished his career second all-time in scoring among Big Ten players with 2,531 points (trailing only Calbert Cheaney) and first in Big Ten games with 1,545 points scored. He capped a brilliant career by being named a unanimous first team All-American and Big Ten Player of the Year and Sporting News and NABC National Player of the Year with a 25.6 scoring average during his 1994–95 senior season. He left East Lansing as the Spartans all-time leading scorer and began the tradition of out-going seniors kissing the logo at center court during their final home game.
+
+College statistics
+
+
+Professional career
+
+Respert was selected by the Portland Trail Blazers in the 1st round, with the 8th overall pick, of the 1995 NBA draft. The Blazers traded his NBA rights to the Milwaukee Bucks for the rights to Gary Trent and a first-round pick. Respert was traded to Toronto in his second year, where he scored 5.6 points a game. He next played briefly in Dallas the next season and then had a second stint with the Raptors. Respert finished his career in Phoenix during the 1998–99 season. He was under contract with Los Angeles Lakers for a brief period in October 2000 but was waived before playing in any NBA games for them. In his NBA career, Respert played in 172 games and scored a total of 851 points on averages of 4.9 points in 13.7 minutes per game.
+He played professionally in Italy for Adecco Milano (1999–2000) and Fillattice Imola (2001–2002). He also played in Poland for Spójnia Stargard Szczeciński (2002–2003).
+Respert had stomach cancer but did not admit it until 2005. He started being bothered with stomach cramps towards the end of his rookie season. He noticed a lump below his belly button even after changing his diet. Respert was diagnosed with cancer after undergoing a series of tests at Milwaukee's St. Joseph Regional Medical Center in May 1996. After confirmation through a second opinion, he underwent daily radiation therapy for three consecutive months, losing twenty pounds in the process. The only people who knew about this treatment were the Bucks' trainers, doctors, his coach Mike Dunleavy, Sr. and Michigan State backcourt partner Eric Snow. He only told a select few; not even his family and girlfriend knew, because "people don't want to hear excuses in pro sports, even if the excuse is cancer."
+
+NBA career statistics
+
+
+Coaching career
+
+Respert became a volunteer coach at Prairie View A&M in Texas in 2004. In early 2005, he was hired to be director of basketball operations at Rice University for 21⁄2 years. He then spent two years as the director of player development of the NBA's minor league, the NBA Development League. In September 2008, he was hired by the Houston Rockets as the director of player programs. On December 6, 2011, Respert was hired by the Minnesota Timberwolves as a player development coach. He was named an assistant coach by the Memphis Grizzlies in September 2013. Respert then moved to the Chicago Bulls as a director of player development in 2018. His tenure with the Bulls lasted until the end of the 2019–20 season when his contract expired.
+
+Notes
+
+a  Respert's listed height has ranged from 6 ft 1 in (1.85 m) to 6 ft 3 in (1.91 m).
+
+References
+
+
+External links
+
+
+Contents
+
+
+
+=== player: 69 ===
+
+Steve Kerr
+
+This is the latest accepted revision, reviewed on 11 August 2024.
+For the Scottish footballer, see Steven Kerr. For the Scottish politician, see Stephen Kerr.
+Stephen Douglas Kerr (born September 27, 1965) is an American professional basketball coach and former player who is the head coach for the Golden State Warriors of the National Basketball Association (NBA) and the U.S. national team. He is known as one of the most accurate three-point shooters in NBA history and holds the record for highest three-point percentage. Kerr is also a nine-time NBA champion, having won five titles as a player and four as head coach of the Warriors. He was named one of the 15 Greatest Coaches in NBA History.
+Kerr played college basketball for the Arizona Wildcats. He was a two-time first-team all-conference player in the Pac-10 (now known as the Pac-12) and earned All-American honors as a senior in 1988. In the 1987–88 season, Kerr set the NCAA single-season three-point field goal percentage record (57.3%). Selected by the Phoenix Suns in the second round of the 1988 NBA draft, Kerr played 15 seasons in the NBA. He won five NBA championships as a player—three with the Chicago Bulls and two with the San Antonio Spurs—and retired as the all-time NBA leader in single-season three-point shooting percentage and career three-point shooting percentage.
+Following his retirement as a player, Kerr became a minority owner of the Phoenix Suns as part of a group led by Robert Sarver that purchased the team in 2004. In June 2007, Phoenix named Kerr the team's president of basketball operations and general manager. Kerr announced he was leaving the position in June 2010. After stepping down from his post with the Suns, Kerr worked as a color commentator for NBA on TNT until 2014.
+In May 2014, Kerr was named head coach of the Golden State Warriors. Under his leadership, the franchise entered the most successful period in its history, reaching the NBA Finals six times and winning four championships (in 2015, 2017, 2018, and 2022). The 2015–16 Warriors won an unprecedented 73 games, breaking the record for the most wins in an NBA season, which was formerly held by the 1995–96 Bulls which he also played for.
+
+Early life and international play
+
+Kerr was born in Beirut, Lebanon, to Malcolm H. Kerr, a Lebanese-born American academic who specialized in the Middle East, and his wife, Ann (Zwicker). He has three siblings. His grandfather, Stanley Kerr, volunteered with the Near East Relief after the Armenian genocide and rescued women and orphans in Aleppo and Marash before eventually settling in Beirut. Kerr spent much of his childhood in Lebanon and other Middle Eastern countries. While in Beirut in the summer of 1983, he met a number of US Marines who were later killed in the Beirut barracks bombings. Kerr attended Cairo American College in Egypt, the American Community School in Beirut, Lebanon, and Palisades High School (now Palisades Charter High School) in Los Angeles, graduating in 1983.
+Malcolm Kerr was killed by members of the Islamic Jihad on January 18, 1984 at the age of 52 while he was serving as president of the American University of Beirut. Malcolm Kerr was shot twice in the back of his head by gunmen using suppressed handguns in the hallway outside his office. Steve was only 18 years old at the time, and a college freshman; regarding his father's death, Kerr has said: "Before my father was killed, my life was impenetrable. Bad things happened to other people."
+In the summer of 1986, Kerr was named to U.S. national team that competed in the FIBA World Championship in Spain. The team won the title for the first time since 1954, and was the last American men's senior squad not to feature NBA players that had won a major international tournament. Kerr suffered a knee injury during the competition.
+
+College career
+
+Kerr in 1987 Minimally recruited out of high school, Kerr played basketball at the University of Arizona from 1983 to 1988. Kerr injured his knee playing in the 1986 FIBA World Championship, forcing him to miss the Wildcats' entire 1986–87 season.
+During pre-game warmups at arch-rival Arizona State University in 1988, Kerr was taunted by Sun Devils fans with chants that included "PLO" and "Where’s your father?" Though tearful, Kerr led the Wildcats to victory, scoring 20 points in the first half, making all six of his three-point attempts. Arizona State athletic director Charles Harris sent a letter of apology to Kerr a few days later. Along with fellow All-American teammate Sean Elliott, Kerr helped the Wildcats reach the Final Four of the 1988 NCAA tournament. A two-time first-team All-Pac-10 selection, he also set an NCAA single-season record for 3-point percentage (57.3%, 114–199) in 1987–88.[a] The NCAA introduced the three-point shot while he was redshirting. In his only collegiate season with the three-point shot, he established standards that formerly stood as Pac-12 records for nearly two decades: single-season three-point shots made (114; stood until Salim Stoudamire posted 120 in 2005), Pac-12 tournament run three-point field goal percentage (.750, min 5 made; Marcus Williams, .833, 2006). Kerr led the Pac-10 in free throw shooting in 1985–86 (89.9%).
+Kerr graduated from the University of Arizona in 1988 with a Bachelor of General Studies, with an emphasis on history, sociology, and English.
+
+Professional career
+
+
+Phoenix Suns (1988–1989)
+
+Kerr was selected by the Phoenix Suns in the second round of the 1988 NBA draft. He was chosen as the 50th overall pick. He averaged 2.6 points per game for the Suns in his rookie season.
+
+Cleveland Cavaliers (1989–1992)
+
+In 1989, Kerr was traded to the Cleveland Cavaliers for draft consideration. In more than three seasons with the Cavaliers, he set the team's franchise single-season (.507, 1989–90) and career three-point field goal percentage (.472) records.
+
+Orlando Magic (1992–1993)
+
+In December 1992, Kerr was traded to the Orlando Magic for 
+
+=== team: 10 ===
+
+Golden State Warriors
+
+The Golden State Warriors are an American professional basketball team based in San Francisco. The Warriors compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference. Founded in 1946 in Philadelphia, the Warriors moved to the San Francisco Bay Area in 1962 and took the city's name before changing its geographic moniker to Golden State in 1971.[a][b] The club plays its home games at the Chase Center.
+The Warriors won the inaugural Basketball Association of America (BAA) championship in 1947,[c] and won again in 1956, led by Hall of Fame trio Paul Arizin, Tom Gola, and Neil Johnston. After the trade of star Wilt Chamberlain in January 1965, the team finished the 1964–65 season with the NBA's worst record (17–63). Their rebuilding period was brief due largely to the Warriors' drafting of Rick Barry four months after the trade. In 1975, star players Barry and Jamaal Wilkes powered the Warriors to their third championship, widely considered one of the biggest upsets in NBA history.
+The team struggled in the 1980s, then became playoff regulars at the turn of the decade with stars Tim Hardaway, Mitch Richmond, and Chris Mullin, nicknamed "Run TMC". Led by Stephen Curry, Klay Thompson, and Draymond Green, the team returned to championship glory in 2015, with defensive swingman Andre Iguodala being named Finals MVP. In 2016, the Warriors set the record for best regular season record at 73–9 before losing the Finals to the Cleveland Cavaliers (against whom they played a record four straight finals) and becoming the first team to lose a series after leading 3–1 in the Finals. After signing former MVP Kevin Durant, the team won back-to-back championships in 2017 and 2018 (Durant winning both Finals MVPs). They lost the 2019 Finals to the Toronto Raptors, a series that saw Durant and Thompson suffer serious Achilles and ACL injuries, respectively; Durant left that off-season. After missing the playoffs the following two seasons, the Warriors returned to the playoffs with a healthy Thompson and a new supporting cast that included All-Star Andrew Wiggins and key scorer Jordan Poole; they defeated the Boston Celtics in the 2022 Finals, where Curry won his first Finals MVP. The Warriors' dynasty has seen the team win four titles in eight seasons, as well as reach five consecutive Finals from 2015 to 2019 (six Finals in eight years); Curry, Green, Thompson, and Iguodala were on all four 21st-century championship teams, Shaun Livingston and Kevon Looney were on three each.
+Nicknamed the "Dubs" as a shortening of "W's", the Warriors hold several NBA records: best regular season, most wins in a season (regular season and postseason combined), and best postseason run. Curry and Thompson are generally considered among the greatest backcourts of all time. The Warriors have the third most NBA championships and have the third most Finals appearances; only the Los Angeles Lakers and Boston Celtics have more. Wilt Chamberlain and Stephen Curry have been named the NBA's MVPs while playing for the Warriors, for a total of three MVP awards.
+
+Franchise history
+
+
+1946–1962: Early years in Philadelphia
+
+Joe Fulks was the league's first scoring champion. The Warriors were founded in 1946 as the Philadelphia Warriors, a charter member of the Basketball Association of America. They were owned by Peter A. Tyrrell, who also owned the Philadelphia Rockets of the American Hockey League. Tyrrell hired Eddie Gottlieb, a longtime basketball promoter in the Philadelphia area, as coach and general manager. The owners named the team after the Philadelphia Warriors, an old basketball team who played in the American Basketball League in 1925.
+Led by early scoring sensation Joe Fulks, the team won the championship in the league's inaugural 1946–47 season by defeating the Chicago Stags, four games to one. The NBA, which was created by a 1949 merger, officially recognizes that as its own first championship.[c] Gottlieb bought the team in 1951.
+The Warriors won its next championship in Philadelphia in the 1955–56 season, defeating the Fort Wayne Pistons four games to one. The Warrior stars of this era were future Hall of Famers Paul Arizin, Tom Gola and Neil Johnston.
+
+1959–1965: The Wilt Chamberlain era
+
+Wilt Chamberlain averaged 41.5 points per game and 25.1 rebounds per game during his five and a half seasons with the Warriors. In 1959, the team signed draft pick Wilt Chamberlain. Known as "Wilt the Stilt", he led the team in scoring six times, quickly began shattering NBA scoring records and changed the NBA style of play forever. On March 2, 1962, in a Warrior "home" game played on a neutral court in Hershey, Pennsylvania, Chamberlain scored 100 points against the New York Knicks, a single-game record the NBA ranks among its finest moments.
+In 1962, Franklin Mieuli purchased the majority shares of the team and relocated the franchise to the San Francisco Bay Area, renaming them the San Francisco Warriors. The Warriors played most of their home games at the Cow Palace in Daly City (the facility lies just south of the San Francisco city limits) from 1962 to 1964 and the San Francisco Civic Auditorium from 1964 to 1966, though occasionally playing home games in nearby cities such as Oakland and San Jose. They also played frequently at The University of San Francisco gymnasium.
+Prior to the 1963–64 NBA season, the Warriors drafted big man Nate Thurmond to go along with Chamberlain. The Warriors won the Western Division crown that season, but lost the 1964 NBA Finals to the Boston Celtics, four games to one. In the 1964–65 season, the Warriors traded Chamberlain to the Philadelphia 76ers for Connie Dierking, Lee Shaffer, Paul Neumann and $150,000 and won only 17 games.
+
+1965–1978: The Thurmond and Barry era
+
+Nate Thurmond averaged over 20 points per game during five different seasons and over 20 rebounds per game during two seasons while with the Warriors. In 1
+
+=== team: 17 ===
+
+Milwaukee Bucks
+
+The Milwaukee Bucks are an American professional basketball team based in Milwaukee. The Bucks compete in the National Basketball Association (NBA) as a member of the Central Division of the Eastern Conference. The team was founded in 1968 as an expansion team, and play home games at Fiserv Forum. Former U.S. Senator Herb Kohl was the long-time owner of the team, but on April 16, 2014, a group led by billionaire hedge fund managers Wes Edens and Marc Lasry agreed to purchase a majority interest in the team from Kohl, a sale which was approved by the owners of the NBA and its Board of Governors one month later on May 16. The team is managed by Jon Horst,  the team's former director of basketball operations, who took over for John Hammond.
+The Bucks have won two league championships (1971, 2021), three conference titles (Western: 1971, 1974, Eastern: 2021), and 19 division titles (1971–1974, 1976, 1980–1986, 2001, 2019–2024). They have featured such notable players as Kareem Abdul-Jabbar, Oscar Robertson, Bob Dandridge, Sidney Moncrief, Bob Lanier, Terry Cummings,  Glenn Robinson, Ray Allen, Michael Redd, Giannis Antetokounmpo, Khris Middleton, Jrue Holiday, and Damian Lillard among others. Abdul-Jabbar and Antetokounmpo have been named the NBA's Most Valuable Player while playing for the Bucks, for a total of five MVP awards. They both are also the only players to win Finals MVP for the franchise. The Bucks are the only NBA team to have won a championship in both the Eastern and Western Conference.
+
+Franchise history
+
+
+1968–1969: Team creation
+
+On January 22, 1968, the NBA awarded a franchise to Milwaukee Professional Sports and Services, Inc. (Milwaukee Pro), a group headed by Wesley Pavalon and Marvin Fishman. A fan contest was held to name the new team, with over 40,000 fans participating. While the most-voted fan entry was the Robins, named for Wisconsin's state bird, the contest judges went with the second-most popular choice, the Bucks, which was a reference to Wisconsin's official wild animal, the white-tailed deer. One fan, R. D. Trebilcox, was awarded a new car for his part in reasoning why the Bucks was a good nickname, saying that bucks were "spirited, good jumpers, fast and agile." The Bucks marked a return of the NBA to Milwaukee after 13 years; their previous team, the Hawks, played for four seasons in the early 1950s before moving to St. Louis in 1955 (they are now based in Atlanta). In October, the Bucks played their first NBA regular-season game against the Chicago Bulls before a Milwaukee Arena crowd of 8,467. As is typical with expansion teams, the Bucks' first season (1968–69) was a struggle. Their first victory came in their sixth game as the Bucks beat the Detroit Pistons 134–118; they won only 26 more games in their first year. That year, the Bucks' record earned them a coin flip against their expansion cousins, the Phoenix Suns, to see who would get the first pick in the upcoming draft. It was considered a foregone conclusion that the first pick in the draft would be Lew Alcindor of UCLA. The Bucks won the coin flip, but had to win a bidding war with the New York Nets of the upstart American Basketball Association (ABA) to secure him.
+
+1969–1975: The Kareem Abdul-Jabbar era
+
+During his six seasons with the Bucks, Kareem Abdul-Jabbar averaged 30.4 points and 15.3 rebounds per game.
+With the addition of Alcindor, the Bucks finished with a 56–26 record in 1969–70, second-best in the league behind the New York Knicks. Not only was this a near-reversal of their inaugural season, but the 29-game improvement was the best in league history – a record which would stand for ten years until the Boston Celtics jumped from 29 wins in 1978–79 to 61 in 1979–80. The Bucks defeated the Philadelphia 76ers in five games in the Eastern Conference semifinals, only to be dispatched in five by the Knicks in the Eastern finals. Alcindor was a runaway selection for NBA Rookie of the Year.
+The following season, the Bucks traded for Cincinnati Royals guard Oscar Robertson to complement Alcindor. Subsequently, the Bucks, now in the Western Conference, finished 66–16, the second-most wins in NBA history at the time, and still a franchise record. During the regular season, the Bucks recorded a then-NBA record 20-game win streak. Posting a 12–2 record in the playoffs, they won their first NBA championship on April 30, 1971, by sweeping the Baltimore Bullets in four games. By winning the championship in only their third season, the Bucks became one of the fastest true expansion teams in North American professional sports history to win a league championship.
+The Bucks remained a powerhouse for the first half of the 1970s. In 1972, Alcindor, who had already privately converted to Islam and changed his name, publicly announced his name change to Kareem Abdul-Jabbar. The Bucks reached the division/conference finals for the third year in a row, but lost to the Los Angeles Lakers in six games. In 1973, they recorded their third consecutive 60-win season, the first NBA team to do so, but injuries resulted in an early playoff exit. The Bucks were back in the 1974 NBA Finals against the Celtics. In game six of the series, Abdul-Jabbar made his famous "sky hook" shot in a classic double-overtime victory. However, the Bucks then lost in game seven, and did not return to the NBA Finals until 2021.
+As the 1974–1975 season began, Abdul-Jabbar suffered a hand injury and the Bucks got off to a 3–13 start. After his return, other injuries befell the team, sending them to the bottom of their division with a 38-44 record. When the season ended, Abdul-Jabbar announced that he no longer wished to play for the Bucks and wanted to play in a larger market, either Los Angeles or New York. After the front office was unable to convince him to stay, the Bucks obliged Abdul-Jabbar's request by trading him to the Lakers on June 16, 1975, for Elmore Smith, Junior Bridgeman, Brian Winters, and David Meyers. T
+
+=== city: 24 ===
+
+Memphis, Tennessee
+
+
+Memphis, Tennessee
+
+
+Memphis, Tennessee
+
+Memphis is a city in the U.S. state of Tennessee. It is the county seat of Shelby County, in the southwesternmost part of the state, and is situated along the Mississippi River. With a population of 633,104 at the 2020 U.S. census, Memphis is the second-most populous city in Tennessee after Nashville.
+Memphis is the fifth-most populous city in the Southeast, the nation's 28th-most populous overall, as well as the largest city bordering the Mississippi River and third largest metropolitan statistical area behind Greater St. Louis and the Twin Cities on the Mississippi River. The Memphis metropolitan area includes West Tennessee and the greater Mid-South region, which includes portions of neighboring Arkansas, Mississippi and the Missouri Bootheel. One of the more historic and culturally significant cities of the Southern United States, Memphis has a wide variety of landscapes and distinct neighborhoods.
+The first European explorer to visit the area of present-day Memphis was Spanish conquistador Hernando de Soto in 1541. The high Chickasaw Bluffs protecting the location from the waters of the Mississippi was contested by European settlers as Memphis developed. By 1819, when modern Memphis was founded, it was part of the United States territory. John Overton, James Winchester, and Andrew Jackson founded the city. Based on the wealth of cotton plantations and river traffic along the Mississippi, Memphis grew into one of the largest cities of the Antebellum South. After the Civil War and the end of slavery, the city continued to grow into the 20th century. It became among the largest world markets for cotton and hardwood.
+Home to Tennessee's largest African-American population, Memphis played a prominent role in the American Civil Rights Movement. Dr. Martin Luther King Jr. was assassinated in 1968 after activities supporting a strike by the city's maintenance workers. The National Civil Rights Museum was established there and is a Smithsonian affiliate institution.
+Since the civil rights era, Memphis has become one of the nation's leading commercial centers in transportation and logistics. The largest employer is FedEx, which maintains its global air hub at Memphis International Airport. In 2021, Memphis was the world's second-busiest cargo airport. The International Port of Memphis also hosts the fifth-busiest inland water port in the U.S. The Globalization and World Cities Research Network considers Memphis a "Sufficiency" level global city as of 2020.
+Memphis is a center for media and entertainment, notably a historic music scene. With blues clubs on Beale Street originating the unique Memphis blues sound, the city has been nicknamed the "Home of the Blues". Its music has continued to be shaped by a multicultural mix of influences: country, rock and roll, soul, and hip-hop.
+The city is home to a major professional sports team, the Grizzlies of the NBA. Other attractions include Graceland, the Memphis Pyramid, Sun Studio, the Blues Hall of Fame and Stax Museum of American Soul Music. Memphis-style barbecue has achieved international prominence, and the city hosts the annual World Championship Barbecue Cooking Contest, which attracts more than 100,000 visitors each year. Higher-level educational institutions include the University of Memphis, Christian Brothers University and Rhodes College.
+
+History
+
+For a chronological guide, see Timeline of Memphis, Tennessee.
+
+Early history
+
+Occupying a substantial bluff rising from the Mississippi River, the site of Memphis has been a natural location for human settlement by varying indigenous cultures over thousands of years. In the first millennium A.D. people of the Mississippian culture were prominent; the culture influenced a network of communities throughout the Mississippi River Valley and its tributaries. The hierarchical societies built complexes with large earthwork ceremonial and burial mounds as expressions of their sophisticated culture. The Chickasaw people, believed to be their descendants, later inhabited this site and a large territory in the Southeast.
+French explorers led by René-Robert Cavelier, Sieur de La Salle, and Spanish explorer Hernando de Soto encountered the historic Chickasaw in this area in the 16th century.
+J. D. L. Holmes, writing in Hudson's Four Centuries of Southern Indians (2007), notes that this site was a third strategic point in the late 18th century through which European powers could control United States encroachment beyond the Appalachians and their interference with Indian matters—after Fort Nogales (present-day Vicksburg) and Fort Confederación (present-day Epes, Alabama): "Chickasaw Bluffs, located on the Mississippi River at the present-day location of Memphis. Spain and the United States vied for control of this site, which was a favorite of the Chickasaws.": 71 
+In 1795 the Spanish Governor-General of Louisiana, Francisco Luis Héctor de Carondelet, sent his lieutenant governor, Manuel Gayoso de Lemos, to negotiate and secure consent from the local Chickasaw so that a Spanish fort could be erected on the bluff; Fort San Fernando De Las Barrancas was the result.: 71  Holmes notes that consent was reached despite opposition from "disappointed Americans and a pro-American faction of the Chickasaws" when the "pro-Spanish faction signed the Chickasaw Bluffs Cession and Spain provided the Chickasaws with a trading post".: 71 
+[T]he Treaty of San Lorenzo or Pinckney's Treaty of 1795 [implemented in March 1797], [had as its result that] all of the careful, diplomatic work by Spanish officials in Louisiana and West Florida, which has succeeded for a decade in controlling the Indians [e.g., the Choctaws], was undone. The United States gained the right to navigate the Mississippi River and won control over the Yazoo Strip north of the thirty-first parallel.: 75, 71 
+The Spanish dismantled the fort, shipping its lumber and iron to their locations in Ark
+
+=== owner: 9 ===
+
+Herb Simon (businessman)
+
+For the American political scientist, see Herbert A. Simon.
+New York City, U.S.
+Herbert Simon (born October 23, 1934) is an American real estate developer. He resides in Indianapolis, Indiana. He was educated at the City College of New York and is the owner of the Indiana Pacers and Indiana Fever, and chairman emeritus of the shopping mall developer Simon Property Group.  In 2010, he purchased Kirkus Reviews.
+Forbes estimated his net worth to be around US$4.7 billion in early 2024.
+
+Early life and education
+
+He was born to a Jewish family in Williamsburg, Brooklyn and grew up in the Bronx, the son of Max and Mae Simon. His father was a tailor who had emigrated from Central Europe. His older brother is the late Melvin Simon. His oldest brother is the late Fred Simon, who was the longtime leasing director at Simon Property Group. Herbert Simon graduated from The City College of New York with a B.B.A. in Business.
+
+Personal life
+
+Simon has been married three times. His first wife was Sheila Simon. they have two children.
+In 1981, Simon married Diane Meyer, political staffer for Senator Birch Bayh of Indiana. They divorced in 2000. They have three children.
+In 2002, Simon married Porntip Bui Nakhirunkanok (born February 7, 1969, Bangkok, Thailand), Miss Universe 1988. They have five children.
+
+Indiana Pacers
+
+In 1983, Simon and his brother, Mel (1927–2009), purchased the NBA's Indiana Pacers from Sam Nassi and Frank Mariani. He and nephew David (Mel's son) are also the owners of the WNBA's Indiana Fever, and formerly owned the USL's now defunct Reno 1868 FC.
+On April 6, 2024, the Naismith Memorial Basketball Hall of Fame announced that Simon would be inducted into the Hall later that year as a contributor.
+
+References
+
+
+External links
+
+
+Indiana Pacers
+
+
+Contents
+
+
+
+Write 30 questions, 6 of each of these five types:
+- Select: list a few attributes for every entity of one group (prefer teams, cities or owners, so the answer has at most 30 rows);
+- Filter: entities satisfying one or more conditions on their attributes;
+- Agg: a count, a maximum, a minimum, an average or a sum, possibly grouped;
+- Join: combine two groups (a player and a team, a team and its city, a team and its owner);
+- Mixed: a condition plus a join or an aggregation.
+
+Rules:
+1. Every question must be answerable from these articles alone, with facts stated explicitly in the text. Do not use
+   facts you know from elsewhere. Prefer facts that Wikipedia articles of this kind state routinely (dates, places,
+   numbers, names, positions, awards, teams, coaches, arenas, colleges, draft information, founding years, titles,
+   populations, business background of owners, ...). Do not restrict yourself to any particular set of attributes.
+2. The answer is a set of rows that can be checked line by line against the articles. No opinions, no "why".
+   Prefer answers with 1 to 40 rows; never an empty answer and never "all of them".
+3. One sentence per question, in English, that says which columns the answer has, in the style:
+   "Which players were born outside the United States? For each, give the player's full name and the country of birth."
+4. If a question depends on time (age, current team, current owner), say "as described in the article".
+5. For each question also give: the output columns as short meanings (one per column), and the facts needed per
+   article group, as a list of short attribute names (e.g. player: birth_country; team: head_coach).
+
+Return JSON: {"questions": [{"id": "q01", "type": "Select|Filter|Agg|Join|Mixed", "question": "...",
+"columns": ["...", ...], "needed_facts": {"player": ["..."], "team": ["..."], "city": ["..."], "owner": ["..."]}}, ...]}

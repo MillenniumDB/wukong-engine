@@ -24,7 +24,7 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
 | E1 | Neo4j GraphRAG and LlamaIndex given the XSchema's text (guidance, plus each chunk's article type), three builds each, with QA | done | `e1_guidance/README.md` (results by reviewer question), `e1_guidance/notes.md` (design, text-vs-execution matrix, incidents), `e1_guidance/results/` (Table 3 rows per build, QA per question and summary, paired-test inputs, costs), `e1_guidance/configs/` (effective prompts, frozen hashes) |
 | E2 | QA on the five ablation variants (s0–s3 new, s4 submitted), three builds each; same Cypher replayed on s3 and s4 graphs; reconciliation audit (effective policies, edges, splits, wrong values) | s1–s4 done; s0 QA scored on 1 of 3 builds (r2, r3 scoring) | `e2_ablation/README.md`, `e2_ablation/notes.md`, `e2_ablation/results/` |
-| E9 | Held-out questions | pending | |
+| E9 | Held-out QA questions written without the gold tables, the benchmark's questions or the schema | 30 candidates written by gpt-5.6-luna from the article titles and six sample articles (`scripts/e9_generate.py`); awaiting the authors' selection; gold answers (LLM extraction with evidence quotes, hand-checked) and QA on the existing graphs not started | `e9_heldout/candidates.md`, `candidates.json`, `generation_prompt.txt` |
 
 ## Scripts
 
