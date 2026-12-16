@@ -132,63 +132,69 @@ Cifras de referencia con `gpt-5.6-luna` para comparar:
   14,198 devueltas y 69 relaciones de 4,945 (extremos inválidos); esquema completo, 0–11 entidades y 3–17
   relaciones por corrida. Ninguna llamada fallida ni respuesta indecodificable en esas corridas.
 
-**Corrido el 15 de diciembre: una construcción de NBA con `gpt-4.1-mini`, esquema s4 del paper, configuración de
-la ablación con el modelo como único cambio, motor en `2a94012`.** Puntuada con el código de la tabla 3
-(`nba_quality.py`) junto a las tres construcciones de luna del paper:
+**Corrido el 15 de diciembre: tres construcciones de NBA con `gpt-4.1-mini`, esquema s4 del paper,
+configuración de la ablación con el modelo como único cambio, motor en `2a94012`.** Puntuadas con el código de
+la tabla 3 (`nba_quality.py`) junto a las tres construcciones de luna del paper; se muestra el rango de las tres:
 
-| | gpt-4.1-mini, 1 construcción | gpt-5.6-luna, 3 construcciones |
+| | gpt-4.1-mini, 3 construcciones | gpt-5.6-luna, 3 construcciones (paper) |
 |---|---|---|
-| Entidades encontradas /216, partidas | 213, 22 | 214, 7–9 |
-| Entidades P / R / F1 | 90 / 99 / 94 | 96–97 / 99 / 97.5–98 |
-| Relaciones P / R / F1 | 83 / 96 / 89 | 90.5–92.6 / 91.9–92.6 / 91.2–92.6 |
-| Atributos P / R / F1 | 95 / 92 / 94 | 97.5–97.8 / 90.7–91.4 / 94.0–94.5 |
-| Atributos exactos, recall | 92 | 90.7–91.4 |
-| Relaciones de valor único P / R / F1 | 50 / 79 / 62 | 77.9–79.7 / 89.1–89.9 / 83.1–84.1 |
+| Entidades encontradas /216, partidas | 213, 21–23 | 214, 7–9 |
+| Entidades P / R / F1 | 90.3–90.6 / 98.6 / 94.2–94.5 | 96–97 / 99 / 97.5–98 |
+| Relaciones P / R / F1 | 82.6–83.2 / 94.8–95.6 / 88.3–89.0 | 90.5–92.6 / 91.9–92.6 / 91.2–92.6 |
+| Atributos P / R / F1 | 95.3–95.7 / 92.1–92.6 / 93.7–94.1 | 97.5–97.8 / 90.7–91.4 / 94.0–94.5 |
+| Atributos exactos, recall | 92.1–92.6 | 90.7–91.4 |
+| Relaciones de valor único P / R / F1 | 50.5–56.5 / 79.0–81.5 / 61.6–66.4 | 77.9–79.7 / 89.1–89.9 / 83.1–84.1 |
+| Campo `current_team`: encontrados /119, precisión | 65–68, 100% | 77–78, ≈90% |
 | Conformidad aristas / valores | 100 / 100 | 100 / 100 |
-| Sin respaldo, nombres / valores | 0.0% / 1.1% | 0.0–0.3% / 0.2–0.4% |
-| Nodos, aristas | 2,711, 4,164 | 2,118–2,152, 3,725–3,872 |
-| Llamadas, tokens entrada / salida, tiempo | 4,383, 6.5M / 0.43M, 10.7 min | 4,447, 6.4M / 1.1M, 18 min |
+| Sin respaldo, nombres / valores | 0.0% / 1.1–1.2% | 0.0–0.3% / 0.2–0.4% |
+| Nodos, aristas | 2,676–2,711, 4,000–4,164 | 2,118–2,152, 3,725–3,872 |
+| Llamadas, tokens entrada / salida, tiempo | 4,382–4,385, 6.5M / 0.43M, 9–11 min | 4,447, 6.4M / 1.1M, 18 min |
 
 Lectura: con el modelo chico el grafo sigue conforme al 100% y los atributos quedan igual de bien, incluso con
-más recall exacto; lo que se pierde es precisión en relaciones y en el equipo actual, y la deduplicación (22
-entidades partidas contra 8), es decir, la parte que depende de que el modelo elija bien los extremos y escriba
-la clave igual en cada mención. Las respuestas del modelo son mucho más cortas (0.43M tokens de salida contra 1.1M).
+más recall exacto; lo que se pierde es precisión en relaciones y en el equipo actual como relación, y la
+deduplicación (21–23 entidades partidas contra 7–9), es decir, la parte que depende de que el modelo elija bien
+los extremos y escriba la clave igual en cada mención. El campo `current_team` del jugador sale menos completo
+pero sin errores (65–68 de 119 con precisión 100%, contra 77–78 al ≈90%). Las respuestas del modelo son mucho
+más cortas (0.43M tokens de salida contra 1.1M) y la construcción tarda la mitad.
 
-Rechazos de validación, que es lo que pregunta a5f6 (observaciones rechazadas / propuestas):
+Rechazos de validación, que es lo que pregunta a5f6 (observaciones rechazadas / propuestas; rango de las tres
+construcciones; los conteos por construcción están en `paper/rebuttal/e8_rejections/`):
 
-| | gpt-4.1-mini | luna, construcción del zip (esquema anterior) |
+| | gpt-4.1-mini, 3 construcciones | luna, construcción del zip (esquema anterior) |
 |---|---|---|
-| Relaciones rechazadas | 436 de 7,453 (5.8%): 421 con extremos de tipo inválido (417 PlaysFor), 9 PlaysFor sin `tenure`, 6 con un extremo que no estaba entre los candidatos | 24 de 5,227 (0.5%) |
-| Entidades rechazadas | 16 de 14,243 (0.1%): 13 Owner y 1 City sin nombre, 2 claves que no normalizan | 1 de 13,919 |
-| Valores opcionales anulados | 2 (regex de fecha y de número de draft) | 1 |
+| Relaciones rechazadas | 436–476 de 7,270–7,453 (5.8–6.5%): 417–453 PlaysFor con extremos de tipo inválido, 0–9 PlaysFor sin `tenure`, 4–8 LocatedIn y 1–4 Owns con extremo inválido, 3–6 con un extremo que no estaba entre los candidatos | 24 de 5,227 (0.5%) |
+| Entidades rechazadas | 11–16 de 14,203–14,248 (0.1%): 6–13 Owner y 1 City sin nombre, 2–4 claves que no normalizan | 1 de 13,919 |
+| Valores opcionales anulados | 1–2 (regex de fecha y de número de draft) | 1 |
 | Llamadas fallidas o respuestas indecodificables | 0 | 0 |
 
 Es decir, la validación estricta trabaja más con el modelo chico, casi toda en aristas con extremos del tipo
 equivocado, y es lo que mantiene la conformidad en 100%. Falta la misma cuenta sobre las tres construcciones de
 luna del paper (Juan).
 
-**QA del grafo de `gpt-4.1-mini` con el protocolo original** (el agente Cypher sigue siendo `gpt-5.6-luna` con
+**QA de los grafos de `gpt-4.1-mini` con el protocolo original** (el agente Cypher sigue siendo `gpt-5.6-luna` con
 esfuerzo bajo, hasta 4 intentos, las mismas 101 preguntas y el mismo evaluador; solo cambia el modelo que
-construyó el grafo; costo del QA $0.13):
+construyó el grafo; costo del QA $0.12–0.13 por grafo):
 
 | F1 macro | Select (8) | Filter (49) | Agg (10) | Join (13) | Mixed (21) | Total (101) |
 |---|---|---|---|---|---|---|
-| Wukong con `gpt-4.1-mini`, 1 grafo | 0.67 | 0.49 | 0.80 | 0.21 | 0.46 | **0.49** |
-| Wukong con `gpt-5.6-luna`, media de 3 grafos (paper) | 0.51 | 0.42 | 0.80 | 0.29 | 0.41 | **0.44** (0.43–0.46) |
+| Wukong con `gpt-4.1-mini`, media de 3 grafos | 0.64 (0.63–0.67) | 0.51 (0.49–0.53) | 0.87 (0.80–0.91) | 0.20 (0.19–0.21) | 0.48 (0.46–0.51) | **0.51** (0.49–0.52) |
+| Wukong con `gpt-5.6-luna`, media de 3 grafos (paper) | 0.51 (0.50–0.52) | 0.42 (0.40–0.44) | 0.80 (0.77–0.82) | 0.29 (0.28–0.30) | 0.41 (0.40–0.41) | **0.44** (0.43–0.46) |
 
-Pareado por pregunta, grafo de mini menos la media de los tres grafos de luna: +0.05, IC 95% [−0.00, +0.10],
-gana 51 / empata 8 / pierde 42. Contra cada grafo de luna por separado: +0.03 [−0.02, +0.09], +0.06 [+0.00,
-+0.11], +0.05 [−0.01, +0.11]. Contra los demás sistemas del paper: OntoGPT +0.15 [+0.09, +0.21], LLM solo +0.24
-[+0.16, +0.32], LightRAG mix +0.32, Neo4j +0.36, GraphRAG local +0.40, LlamaIndex +0.40 (todos significativos).
-2 respuestas no se pudieron interpretar (4 en la corrida de luna que reproduje).
+Pareado por pregunta (puntaje de cada pregunta promediado sobre los tres grafos de cada modelo, como hace
+`paired.py` con las corridas del paper), grafos de mini menos grafos de luna: +0.06, IC 95% [+0.02, +0.11],
+gana 52 / empata 6 / pierde 43. Por grafo de mini: +0.03 [−0.02, +0.09], +0.08 [+0.03, +0.12], +0.07 [+0.02,
++0.12]. Contra los demás sistemas del paper: OntoGPT +0.17 [+0.11, +0.22], LLM solo +0.26 [+0.18, +0.33],
+LightRAG mix +0.33, Neo4j +0.37, GraphRAG local +0.41, LlamaIndex +0.41 (todos significativos). Respuestas que no
+se pudieron interpretar: 2, 4 y 3 por grafo (4 en la corrida de luna que reproduje).
 
-Lectura: para consultar el grafo, el modelo chico no pierde nada; la diferencia con luna no es significativa y el
-grafo sigue muy por encima de todos los demás sistemas. La peor precisión en el equipo actual (tabla de arriba,
-50 contra 79) no se traslada a las preguntas: en las 23 que piden el equipo actual (o el último), el grafo de
-mini da 0.49 contra 0.35 de luna; en las otras 78, 0.49 contra 0.47. No tengo diagnosticado por qué (el
-evaluador acepta "equipo actual o último", lo que puede perdonar un equipo anterior de más). Join baja (0.21
-contra 0.29), que es donde se cruzan relaciones. Es una sola construcción con mini; si queremos el rango, dos más
-cuestan ~$1 cada una.
+Lectura: para consultar el grafo, el modelo chico no pierde nada; con tres grafos la diferencia pareada queda a
+su favor y fuera del cero, y el grafo sigue muy por encima de todos los demás sistemas. La peor precisión en
+las relaciones de valor único (tabla de arriba, 50–57 contra 78–80) no se traslada a las preguntas: en las 23 que
+piden el equipo actual (o el último), los grafos de mini dan 0.49 contra 0.35 de luna; en las otras 78, 0.52
+contra 0.47. Una hipótesis, no verificada: el agente responde esas preguntas con el campo `current_team`, que en
+mini no tiene errores aunque esté menos completo, y el evaluador acepta "equipo actual o último". Join baja
+(0.20 contra 0.29), que es donde se cruzan relaciones. Para el rebuttal basta decir "igual o mejor"; no hace
+falta explicar la diferencia.
 
 ## 4. E1: una construcción por herramienta primero
 

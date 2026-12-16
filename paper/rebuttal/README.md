@@ -17,10 +17,10 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | Label | What | Status | Files |
 |---|---|---|---|
 | E3 | QA counting only the first Cypher attempt, recounted from the stored traces | done | `e3_one_attempt/one_attempt.txt`, per-question scores `e3_one_attempt/*.json` |
-| E4 | NBA build with a smaller model, `gpt-4.1-mini`, schema and configuration of the paper (model is the only change) | build 1 done, builds 2–3 and their QA running; open-weight model pending (needs a GPU) | `e4_small_model/` (config, Table 3 row `e4-mini-r1.quality.csv`, build log, `qa/` answers and scores) |
+| E4 | NBA build with a smaller model, `gpt-4.1-mini`, schema and configuration of the paper (model is the only change) | three builds and their QA done; open-weight model pending (needs a GPU) | `e4_small_model/` (config, Table 3 rows `e4-mini-r{1,2,3}.quality.csv`, build logs, `qa/` answers and per-question scores of each build) |
 | E6 | Error breakdown of the three ontology-only Text2KGBench builds | done | `e6_error_breakdown/e6_report_r{1,2,3}_primary.md` |
 | E7 | Query-usable recall of LightRAG and GraphRAG (three levels) | done; KGGen pending its graph | `e7_strict_recall/strict_recall.txt` |
-| E8 | Validation rejections by reason | Text2KGBench (9 builds) and NBA small model done; the paper's three NBA builds need their staging DBs | `e8_rejections/` |
+| E8 | Validation rejections by reason | Text2KGBench (9 builds) and the three NBA small-model builds done; the paper's three NBA builds need their staging DBs | `e8_rejections/` |
 | E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
 | E1, E9, s0/s3 QA | Guidance-matched baselines; held-out questions; s0/s3 exports | pending | |
 

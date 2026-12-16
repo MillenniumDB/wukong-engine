@@ -1,0 +1,30 @@
+{
+ "uid": "mixed_queries_filter_agg_player#6",
+ "rows": null,
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[pf:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(pd:Document), (t)-[:ExtractedFrom]->(td:Document)\nWITH p, t, CAST(p.fiba_world_cup AS INT64) AS fiba_titles, CAST(p.mvp_awards AS INT64) AS mvp_awards, date_diff('year', CAST(p.birth_date AS DATE), DATE '2026-10-14') AS age\nWHERE (fiba_titles < 0 AND mvp_awards <= 0) OR (age < 78 AND fiba_titles >= 0)\nRETURN t.team_name AS col1, MIN(fiba_titles) AS col2",
+   "error": "Parser exception: Invalid input <date_diff('year', CAST(p.birth_date AS DATE), DATE '2026-10-14'>: expected rule oC_ProjectionItem (line: 2, offset: 153)\n\"WITH p, t, CAST(p.fiba_world_cup AS INT64) AS fiba_titles, CAST(p.mvp_awards AS INT64) AS mvp_awards, date_diff('year', CAST(p.birth_date AS DATE), DATE '2026-10-14') AS age\"\n                                                                                                                                                          ^^^^^^^^^^^^",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(:Document), (t)-[:ExtractedFrom]->(:Document)\nWITH t, p, CAST(p.fiba_world_cup AS INT64) AS fiba_titles, CAST(p.mvp_awards AS INT64) AS mvp_awards, 2026 - CAST(SUBSTRING(p.birth_date, 0, 4) AS INT64) AS age\nWHERE (fiba_titles < 0 AND mvp_awards <= 0) OR (age < 78 AND fiba_titles >= 0)\nRETURN t.team_name AS col1, MIN(fiba_titles) AS col2",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(:Document), (t)-[:ExtractedFrom]->(:Document)\nWITH t, p,\n  CASE WHEN p.fiba_world_cup IS NULL OR p.fiba_world_cup = '' THEN NULL ELSE CAST(p.fiba_world_cup AS INT64) END AS fiba_titles,\n  CASE WHEN p.mvp_awards IS NULL OR p.mvp_awards = '' THEN NULL ELSE CAST(p.mvp_awards AS INT64) END AS mvp_awards,\n  CASE WHEN p.birth_date IS NULL OR p.birth_date = '' THEN NULL ELSE 2026 - CAST(SUBSTRING(p.birth_date, 0, 4) AS INT64) END AS age\nWHERE (fiba_titles < 0 AND mvp_awards <= 0) OR (age < 78 AND fiba_titles >= 0)\nRETURN t.team_name AS col1, MIN(fiba_titles) AS col2",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(:Document), (t)-[:ExtractedFrom]->(:Document)\nWHERE p.fiba_world_cup =~ '^-?[0-9]+$' AND p.mvp_awards =~ '^-?[0-9]+$' AND p.birth_date =~ '^[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}$'\nWITH t, CAST(p.fiba_world_cup AS INT64) AS fiba_titles, CAST(p.mvp_awards AS INT64) AS mvp_awards, 2026 - CAST(SPLIT(p.birth_date, '/')[0] AS INT64) AS age\nWHERE (fiba_titles < 0 AND mvp_awards <= 0) OR (age < 78 AND fiba_titles >= 0)\nRETURN t.team_name AS col1, MIN(fiba_titles) AS col2",
+   "error": "Catalog exception: function SPLIT does not exist.",
+   "rows": null
+  }
+ ]
+}

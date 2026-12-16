@@ -1,0 +1,30 @@
+{
+ "uid": "mixed_queries_filter_agg_join#6",
+ "rows": null,
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWITH DISTINCT p\nWHERE p.birth_date IS NOT NULL\n  AND p.position IN ['Frontcourt', 'Backcourt']\n  AND (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\nWITH p.position AS pos,\n     2026 - CAST(split(p.birth_date, '/')[0] AS INT64)\n     - CASE\n         WHEN CAST(split(COALESCE(p.death_date, '2026/10/14'), '/')[1] AS INT64) > 10\n           OR (CAST(split(COALESCE(p.death_date, '2026/10/14'), '/')[1] AS INT64) = 10\n               AND CAST(split(COALESCE(p.death_date, '2026/10/14'), '/')[2] AS INT64) > 14)\n         THEN 1\n         ELSE 0\n       END AS age\nRETURN pos AS col1, AVG(age) AS col2",
+   "error": "Catalog exception: function SPLIT does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.birth_date IS NOT NULL\n  AND p.position IN ['Frontcourt', 'Backcourt']\n  AND (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\nWITH p.position AS position,\n     DATE_DIFF(\n       'year',\n       CAST(REPLACE(p.birth_date, '/', '-') AS DATE),\n       CAST(REPLACE(COALESCE(p.death_date, '2026/10/14'), '/', '-') AS DATE)\n     ) AS age\nRETURN position AS col1, AVG(age) AS col2",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.birth_date IS NOT NULL\n  AND p.position IN ['Frontcourt', 'Backcourt']\n  AND (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\nWITH p.position AS position,\n     CAST(REPLACE(COALESCE(p.death_date, '2026/10/14'), '/', '-') AS DATE) AS end_date,\n     CAST(REPLACE(p.birth_date, '/', '-') AS DATE) AS birth_date\nWITH position,\n     DATE_PART('year', end_date) - DATE_PART('year', birth_date)\n     - CASE\n         WHEN DATE_PART('month', end_date) < DATE_PART('month', birth_date)\n           OR (DATE_PART('month', end_date) = DATE_PART('month', birth_date)\n               AND DATE_PART('day', end_date) < DATE_PART('day', birth_date))\n         THEN 1\n         ELSE 0\n       END AS age\nRETURN position AS col1, AVG(age) AS col2",
+   "error": "Catalog exception: function REPLACE does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.birth_date IS NOT NULL\n  AND p.position IN ['Frontcourt', 'Backcourt']\n  AND (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1)\nWITH p.position AS position,\n     STRPTIME(COALESCE(p.death_date, '2026/10/14'), '%Y/%m/%d') AS end_date,\n     STRPTIME(p.birth_date, '%Y/%m/%d') AS birth_date\nWITH position,\n     DATE_PART('year', end_date) - DATE_PART('year', birth_date)\n     - CASE\n         WHEN DATE_PART('month', end_date) < DATE_PART('month', birth_date)\n           OR (DATE_PART('month', end_date) = DATE_PART('month', birth_date)\n               AND DATE_PART('day', end_date) < DATE_PART('day', birth_date))\n         THEN 1\n         ELSE 0\n       END AS age\nRETURN position AS col1, AVG(age) AS col2",
+   "error": "Catalog exception: function STRPTIME does not exist.",
+   "rows": null
+  }
+ ]
+}

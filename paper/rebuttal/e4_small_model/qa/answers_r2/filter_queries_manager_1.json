@@ -1,0 +1,103 @@
+{
+ "uid": "filter_queries_manager#1",
+ "rows": [
+  {
+   "col1": 71,
+   "col2": "New York Knicks",
+   "col3": "James Lawrence Dolan",
+   "name_manager": "James Lawrence Dolan"
+  },
+  {
+   "col1": 68,
+   "col2": "Miami Heat",
+   "col3": "Mark Cuban",
+   "name_manager": "Mark Cuban"
+  },
+  {
+   "col1": 68,
+   "col2": "Dallas Mavericks",
+   "col3": "Mark Cuban",
+   "name_manager": "Mark Cuban"
+  },
+  {
+   "col1": 62,
+   "col2": "Brooklyn Nets",
+   "col3": "Joseph Tsai",
+   "name_manager": "Joseph Tsai"
+  },
+  {
+   "col1": 79,
+   "col2": "Denver Nuggets",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 62,
+   "col2": "Detroit Pistons",
+   "col3": "Tom Gores",
+   "name_manager": "Tom Gores"
+  },
+  {
+   "col1": 70,
+   "col2": "Los Angeles Clippers",
+   "col3": "Steve Ballmer",
+   "name_manager": "Steve Ballmer"
+  },
+  {
+   "col1": 79,
+   "col2": "New Orleans Pelicans",
+   "col3": "Gayle Marie LaJaunie Bird Benson",
+   "name_manager": "Gayle Marie LaJaunie Bird Benson"
+  },
+  {
+   "col1": 66,
+   "col2": "Oklahoma City Thunder",
+   "col3": "Clayton Ike Bennett",
+   "name_manager": "Clayton Ike Bennett"
+  },
+  {
+   "col1": 90,
+   "col2": "Chicago Bulls",
+   "col3": "Jerry Michael Reinsdorf",
+   "name_manager": "Jerry Michael Reinsdorf"
+  },
+  {
+   "col1": 70,
+   "col2": "Golden State Warriors",
+   "col3": "Joseph Steven Lacob",
+   "name_manager": "Joseph Steven Lacob"
+  },
+  {
+   "col1": 77,
+   "col2": "Miami Heat",
+   "col3": "Micky Arison",
+   "name_manager": "Micky Arison"
+  },
+  {
+   "col1": 61,
+   "col2": "Philadelphia 76ers",
+   "col3": "Joshua Jordan Harris",
+   "name_manager": "Joshua Jordan Harris"
+  },
+  {
+   "col1": 91,
+   "col2": "Indiana Pacers",
+   "col3": "Herbert Simon",
+   "name_manager": "Herbert Simon"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE t.team_name <> 'Cleveland Cavaliers' AND o.birth_date IS NOT NULL RETURN date_diff('year', strptime(o.birth_date, '%Y/%m/%d'), strptime('2026/10/14', '%Y/%m/%d')) AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE t.team_name <> 'Cleveland Cavaliers' AND o.birth_date IS NOT NULL RETURN CAST('2026' AS INT64) - CAST(split_part(o.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(o.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(o.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": null,
+   "rows": 14
+  }
+ ]
+}

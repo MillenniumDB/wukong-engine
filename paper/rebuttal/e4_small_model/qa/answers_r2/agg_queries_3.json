@@ -1,0 +1,27 @@
+{
+ "uid": "agg_queries#3",
+ "rows": [
+  {
+   "col1": "Backcourt",
+   "col2": 47.65217391304348
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 50.660714285714285
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IN ['Frontcourt', 'Backcourt'] AND p.birth_date IS NOT NULL\nWITH p.position AS position, DATE_DIFF('year', DATE(p.birth_date), DATE('2026-10-14')) AS age\nRETURN position AS col1, AVG(age) AS col2",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IN ['Frontcourt', 'Backcourt'] AND p.birth_date IS NOT NULL\nWITH p.position AS position, 2026 - CAST(SUBSTRING(p.birth_date, 1, 4) AS INT64) AS age\nRETURN position AS col1, AVG(age) AS col2",
+   "error": null,
+   "rows": 2
+  }
+ ]
+}

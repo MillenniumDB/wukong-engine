@@ -1,0 +1,30 @@
+{
+ "uid": "mixed_queries_filter_join#6",
+ "rows": null,
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:ExtractedFrom]->(dp:Document), (t)-[:ExtractedFrom]->(dt:Document), (c)-[:ExtractedFrom]->(dc:Document), (o)-[:ExtractedFrom]->(do:Document) WHERE (o.birth_date IS NOT NULL AND (CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) > 1960 OR (CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) = 1960 AND (CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) < 10 OR (CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) = 10 AND CAST(SPLIT_PART(o.birth_date, '/', 3) AS INT64) <= 14)))) OR CAST(p.olympic_gold_medals AS INT64) <= 1 RETURN t.team_name AS col1, o.name AS col2, p.fiba_world_cup AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+   "error": "Parser exception: Invalid input <MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:ExtractedFrom]->(dp:Document), (t)-[:ExtractedFrom]->(dt:Document), (c)-[:ExtractedFrom]->(dc:Document), (o)-[:ExtractedFrom]->(do:Document) WHERE (o.birth_date IS NOT NULL AND (CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) > 1960 OR (CAST(SPLIT_PART(o.birth_date, '/', 1) AS INT64) = 1960 AND (CAST(SPLIT_PART(o.birth_date, '/', 2) AS INT64) < 10 OR (C",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:ExtractedFrom]->(dp:Document), (t)-[:ExtractedFrom]->(dt:Document), (c)-[:ExtractedFrom]->(dc:Document), (o)-[:ExtractedFrom]->(downer:Document) WHERE r.tenure = 'latest' AND (CAST(SUBSTRING(o.birth_date, 0, 4) AS INT64) >= 1961 OR CAST(p.olympic_gold_medals AS INT64) <= 1) RETURN t.team_name AS col1, o.name AS col2, p.fiba_world_cup AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:ExtractedFrom]->(dp:Document), (t)-[:ExtractedFrom]->(dt:Document), (c)-[:ExtractedFrom]->(dc:Document), (o)-[:ExtractedFrom]->(do_:Document) WHERE r.tenure = 'latest' AND (CAST(CASE WHEN o.birth_date IS NULL OR o.birth_date = '' THEN '9999' ELSE SUBSTRING(o.birth_date, 0, 4) END AS INT64) >= 1961 OR CAST(CASE WHEN p.olympic_gold_medals IS NULL OR p.olympic_gold_medals = '' THEN '9999' ELSE p.olympic_gold_medals END AS INT64) <= 1) RETURN t.team_name AS col1, o.name AS col2, p.fiba_world_cup AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City), (o:Owner)-[:Owns]->(t), (p)-[:ExtractedFrom]->(dp:Document), (t)-[:ExtractedFrom]->(dt:Document), (c)-[:ExtractedFrom]->(dc:Document), (o)-[:ExtractedFrom]->(do_:Document) WHERE r.tenure = 'latest' AND (CASE WHEN o.birth_date IS NULL OR TRIM(o.birth_date) = '' THEN FALSE ELSE CAST(SUBSTRING(TRIM(o.birth_date), 0, 4) AS INT64) >= 1961 END OR CASE WHEN p.olympic_gold_medals IS NULL OR TRIM(p.olympic_gold_medals) = '' THEN FALSE ELSE CAST(TRIM(p.olympic_gold_medals) AS INT64) <= 1 END) RETURN t.team_name AS col1, o.name AS col2, p.fiba_world_cup AS col3, c.city_name AS col4, p.name AS name_player, t.team_name AS name_team, o.name AS name_manager, c.city_name AS name_city",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  }
+ ]
+}

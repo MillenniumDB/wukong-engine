@@ -1,0 +1,121 @@
+{
+ "uid": "filter_queries_manager#1",
+ "rows": [
+  {
+   "col1": 71,
+   "col2": "New York Knicks",
+   "col3": "James Lawrence Dolan",
+   "name_manager": "James Lawrence Dolan"
+  },
+  {
+   "col1": 70,
+   "col2": "Golden State Warriors",
+   "col3": "Joseph Steven Lacob",
+   "name_manager": "Joseph Steven Lacob"
+  },
+  {
+   "col1": 79,
+   "col2": "Denver Nuggets",
+   "col3": "Enos Stanley Kroenke",
+   "name_manager": "Enos Stanley Kroenke"
+  },
+  {
+   "col1": 77,
+   "col2": "Miami Heat",
+   "col3": "Micky Arison",
+   "name_manager": "Micky Arison"
+  },
+  {
+   "col1": 91,
+   "col2": "Indiana Pacers",
+   "col3": "Herbert Simon",
+   "name_manager": "Herbert Simon"
+  },
+  {
+   "col1": 61,
+   "col2": "Philadelphia 76ers",
+   "col3": "Joshua Jordan Harris",
+   "name_manager": "Joshua Jordan Harris"
+  },
+  {
+   "col1": 90,
+   "col2": "Chicago Bulls",
+   "col3": "Jerry Michael Reinsdorf",
+   "name_manager": "Jerry Michael Reinsdorf"
+  },
+  {
+   "col1": null,
+   "col2": "Houston Rockets",
+   "col3": "Tilman Joseph Fertitta",
+   "name_manager": "Tilman Joseph Fertitta"
+  },
+  {
+   "col1": null,
+   "col2": "Orlando Magic",
+   "col3": "Daniel G. DeVos",
+   "name_manager": "Daniel G. DeVos"
+  },
+  {
+   "col1": 62,
+   "col2": "Brooklyn Nets",
+   "col3": "Joseph Tsai",
+   "name_manager": "Joseph Tsai"
+  },
+  {
+   "col1": 70,
+   "col2": "Los Angeles Clippers",
+   "col3": "Steve Ballmer",
+   "name_manager": "Steve Ballmer"
+  },
+  {
+   "col1": 79,
+   "col2": "New Orleans Pelicans",
+   "col3": "Gayle Marie LaJaunie Bird Benson",
+   "name_manager": "Gayle Marie LaJaunie Bird Benson"
+  },
+  {
+   "col1": 66,
+   "col2": "Oklahoma City Thunder",
+   "col3": "Clayton Ike Bennett",
+   "name_manager": "Clayton Ike Bennett"
+  },
+  {
+   "col1": 62,
+   "col2": "Detroit Pistons",
+   "col3": "Tom Gores",
+   "name_manager": "Tom Gores"
+  },
+  {
+   "col1": 68,
+   "col2": "Miami Heat",
+   "col3": "Mark Cuban",
+   "name_manager": "Mark Cuban"
+  },
+  {
+   "col1": 68,
+   "col2": "Dallas Mavericks",
+   "col3": "Mark Cuban",
+   "name_manager": "Mark Cuban"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN CASE WHEN o.birth_date IS NULL THEN NULL ELSE 2026 - CAST(split(o.birth_date, '/')[0] AS INT64) - CASE WHEN CAST(split(o.birth_date, '/')[1] AS INT64) > 10 OR (CAST(split(o.birth_date, '/')[1] AS INT64) = 10 AND CAST(split(o.birth_date, '/')[2] AS INT64) > 14) THEN 1 ELSE 0 END END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": "Catalog exception: function SPLIT does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN CASE WHEN o.birth_date IS NULL THEN NULL ELSE 2026 - CAST(SUBSTRING(o.birth_date, 1, 4) AS INT64) - CASE WHEN CAST(SUBSTRING(o.birth_date, 6, 2) AS INT64) > 10 OR (CAST(SUBSTRING(o.birth_date, 6, 2) AS INT64) = 10 AND CAST(SUBSTRING(o.birth_date, 9, 2) AS INT64) > 14) THEN 1 ELSE 0 END END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": "Conversion exception: Cast failed. Could not convert \"5/\" to INT64.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (o:Owner)-[:ExtractedFrom]->(:Document), (o)-[:Owns]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE t.team_name <> 'Cleveland Cavaliers' RETURN CASE WHEN o.birth_date IS NULL THEN NULL ELSE 2026 - CAST(REGEXP_EXTRACT(o.birth_date, '^([0-9]{4})/', 1) AS INT64) - CASE WHEN CAST(REGEXP_EXTRACT(o.birth_date, '^[0-9]{4}/([0-9]{1,2})/', 1) AS INT64) > 10 OR (CAST(REGEXP_EXTRACT(o.birth_date, '^[0-9]{4}/([0-9]{1,2})/', 1) AS INT64) = 10 AND CAST(REGEXP_EXTRACT(o.birth_date, '/([0-9]{1,2})$', 1) AS INT64) > 14) THEN 1 ELSE 0 END END AS col1, t.team_name AS col2, o.name AS col3, o.name AS name_manager",
+   "error": null,
+   "rows": 16
+  }
+ ]
+}

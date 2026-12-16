@@ -1,0 +1,27 @@
+{
+ "uid": "agg_queries#3",
+ "rows": [
+  {
+   "col1": "Backcourt",
+   "col2": 45.044444444444444
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 47.14035087719298
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IS NOT NULL AND p.birth_date IS NOT NULL\nWITH p.position AS position, p,\n     CASE WHEN p.death_date IS NOT NULL THEN DATE(p.death_date) ELSE DATE('2026-10-14') END AS end_date\nRETURN position AS col1, AVG(date_diff('year', DATE(p.birth_date), end_date)) AS col2\nORDER BY col1",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE p.position IS NOT NULL AND p.birth_date IS NOT NULL\nWITH p.position AS position, p, CASE WHEN p.death_date IS NOT NULL THEN DATE(p.death_date) ELSE DATE('2026-10-14') END AS end_date\nRETURN position AS col1,\n       AVG(\n         DATE_PART('year', end_date) - DATE_PART('year', DATE(p.birth_date)) -\n         CASE WHEN DATE_PART('month', end_date) < DATE_PART('month', DATE(p.birth_date))\n                   OR (DATE_PART('month', end_date) = DATE_PART('month', DATE(p.birth_date))\n                       AND DATE_PART('day', end_date) < DATE_PART('day', DATE(p.birth_date)))\n              THEN 1 ELSE 0 END\n       ) AS col2\nORDER BY col1",
+   "error": null,
+   "rows": 2
+  }
+ ]
+}

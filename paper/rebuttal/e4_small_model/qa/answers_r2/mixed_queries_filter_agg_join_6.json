@@ -1,0 +1,25 @@
+{
+ "uid": "mixed_queries_filter_agg_join#6",
+ "rows": [
+  {
+   "col1": "Backcourt",
+   "col2": 45.083333333333336
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 42.486486486486484
+  },
+  {
+   "col1": null,
+   "col2": 40.833333333333336
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE (CAST(p.nba_championships AS INT64) <= 2 OR CAST(p.mvp_awards AS INT64) < 1) AND p.birth_date IS NOT NULL WITH p.position AS position, 2026 - CAST(split_part(p.birth_date, '/', 1) AS INT64) - CASE WHEN CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) > 14) THEN 1 ELSE 0 END AS age RETURN position AS col1, AVG(age) AS col2 ORDER BY col1",
+   "error": null,
+   "rows": 3
+  }
+ ]
+}

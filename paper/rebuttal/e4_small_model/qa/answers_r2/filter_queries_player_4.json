@@ -1,0 +1,37 @@
+{
+ "uid": "filter_queries_player#4",
+ "rows": [
+  {
+   "col1": 32,
+   "col2": "1994/4/25",
+   "col3": "Cedevita Olimpija",
+   "name_player": "Nikola Radi\u010devi\u0107"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[:PlaysFor]->(t:Team {team_name: 'Cedevita Olimpija'}) WHERE p.birth_date IS NOT NULL RETURN date_diff('year', CAST(REPLACE(p.birth_date, '/', '-') AS DATE), DATE('2026-10-14')) - CASE WHEN date_part('month', DATE('2026-10-14')) < date_part('month', CAST(REPLACE(p.birth_date, '/', '-') AS DATE)) OR (date_part('month', DATE('2026-10-14')) = date_part('month', CAST(REPLACE(p.birth_date, '/', '-') AS DATE)) AND date_part('day', DATE('2026-10-14')) < date_part('day', CAST(REPLACE(p.birth_date, '/', '-') AS DATE))) THEN 1 ELSE 0 END AS col1, p.birth_date AS col2, t.team_name AS col3, p.name AS name_player",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[:PlaysFor]->(t:Team {team_name: 'Cedevita Olimpija'}) WHERE p.birth_date IS NOT NULL WITH p, t, CAST(REPLACE(p.birth_date, '/', '-') AS DATE) AS birth_date, DATE('2026-10-14') AS today RETURN date_part('year', today) - date_part('year', birth_date) - CASE WHEN date_part('month', today) < date_part('month', birth_date) OR (date_part('month', today) = date_part('month', birth_date) AND date_part('day', today) < date_part('day', birth_date)) THEN 1 ELSE 0 END AS col1, p.birth_date AS col2, t.team_name AS col3, p.name AS name_player",
+   "error": "Catalog exception: function REPLACE does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[:PlaysFor]->(t:Team {team_name: 'Cedevita Olimpija'}) WHERE p.birth_date IS NOT NULL WITH p, t, CAST(p.birth_date AS DATE) AS birth_date, DATE('2026-10-14') AS today RETURN date_part('year', today) - date_part('year', birth_date) - CASE WHEN date_part('month', today) < date_part('month', birth_date) OR (date_part('month', today) = date_part('month', birth_date) AND date_part('day', today) < date_part('day', birth_date)) THEN 1 ELSE 0 END AS col1, p.birth_date AS col2, t.team_name AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 0
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document) WHERE p.current_team = 'Cedevita Olimpija' AND p.birth_date IS NOT NULL WITH p, CAST(split_part(p.birth_date, '/', 1) AS INT64) AS birth_year, CAST(split_part(p.birth_date, '/', 2) AS INT64) AS birth_month, CAST(split_part(p.birth_date, '/', 3) AS INT64) AS birth_day RETURN 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS col1, p.birth_date AS col2, p.current_team AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 1
+  }
+ ]
+}

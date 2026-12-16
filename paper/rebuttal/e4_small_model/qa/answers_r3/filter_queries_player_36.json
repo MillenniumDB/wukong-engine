@@ -1,0 +1,61 @@
+{
+ "uid": "filter_queries_player#36",
+ "rows": [
+  {
+   "col1": "American",
+   "col2": "1930/8/29",
+   "col3": 96,
+   "name_player": "Jim Walsh"
+  },
+  {
+   "col1": "Slovenian",
+   "col2": "1984/2/21",
+   "col3": 42,
+   "name_player": "Erazem Lorbek"
+  },
+  {
+   "col1": "American",
+   "col2": "1925/3/5",
+   "col3": 101,
+   "name_player": "Leroy Chollet"
+  },
+  {
+   "col1": "American",
+   "col2": "1945/9/17",
+   "col3": 81,
+   "name_player": "Phil Jackson"
+  },
+  {
+   "col1": "American",
+   "col2": "1937/7/13",
+   "col3": 89,
+   "name_player": "Cal Ramsey"
+  },
+  {
+   "col1": "American",
+   "col2": "1935/9/1",
+   "col3": 91,
+   "name_player": "Guy Rodgers"
+  },
+  {
+   "col1": "American",
+   "col2": "1927/4/26",
+   "col3": 99,
+   "name_player": "Harry Gallatin"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE ((p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND CAST(p.birth_date AS DATE) < DATE '1948-10-14'))\nRETURN p.nationality AS col1, p.birth_date AS col2, date_part('year', DATE '2026-10-14') - date_part('year', CAST(p.birth_date AS DATE)) - CASE WHEN date_part('month', CAST(p.birth_date AS DATE)) > 10 OR (date_part('month', CAST(p.birth_date AS DATE)) = 10 AND date_part('day', CAST(p.birth_date AS DATE)) > 14) THEN 1 ELSE 0 END AS col3, p.name AS name_player",
+   "error": "Parser exception: Invalid input <MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE ((p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND CAST(p.birth_date AS DATE) < DATE '1948-10-14'>: expected rule oC_SingleQuery (line: 2, offset: 150)\n\"WHERE ((p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND CAST(p.birth_date AS DATE) < DATE '1948-10-14'))\"\n                                    ",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6')\n   OR (CAST(p.nba_championships AS INT64) <= 2 AND CAST(p.birth_date AS DATE) < CAST('1948-10-14' AS DATE))\nRETURN p.nationality AS col1,\n       p.birth_date AS col2,\n       date_part('year', CAST('2026-10-14' AS DATE)) - date_part('year', CAST(p.birth_date AS DATE)) - CASE WHEN date_part('month', CAST(p.birth_date AS DATE)) > 10 OR (date_part('month', CAST(p.birth_date AS DATE)) = 10 AND date_part('day', CAST(p.birth_date AS DATE)) > 14) THEN 1 ELSE 0 END AS col3,\n       p.name AS name_player",
+   "error": null,
+   "rows": 7
+  }
+ ]
+}

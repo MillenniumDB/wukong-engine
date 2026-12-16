@@ -1,0 +1,30 @@
+{
+ "uid": "filter_queries_player#14",
+ "rows": null,
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nWHERE (p.draft_year IS NOT NULL AND CAST(p.draft_year AS INT64) <= 2018)\n   OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) >= 0)\nRETURN p.draft_year AS col1,\n       date_diff('year', DATE(replace(p.birth_date, '/', '-')), DATE('2026-10-14')) AS col2,\n       p.fiba_world_cup AS col3,\n       p.name AS name_player",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nWHERE (p.draft_year IS NOT NULL AND CAST(p.draft_year AS INT64) <= 2018)\n   OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) >= 0)\nRETURN p.draft_year AS col1,\n       date_part('year', DATE('2026-10-14')) - date_part('year', DATE(replace(p.birth_date, '/', '-')))\n       - CASE\n           WHEN date_part('month', DATE(replace(p.birth_date, '/', '-'))) > date_part('month', DATE('2026-10-14'))\n             OR (date_part('month', DATE(replace(p.birth_date, '/', '-'))) = date_part('month', DATE('2026-10-14'))\n                 AND date_part('day', DATE(replace(p.birth_date, '/', '-'))) > date_part('day', DATE('2026-10-14')))\n           THEN 1 ELSE 0\n         END AS col2,\n       p.fiba_world_cup AS col3,\n       p.name AS name_player",
+   "error": "Catalog exception: function REPLACE does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nWHERE (p.draft_year IS NOT NULL AND CAST(p.draft_year AS INT64) <= 2018)\n   OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) >= 0)\nWITH p, DATE(substring(p.birth_date, 1, 4) || '-' || substring(p.birth_date, 6, 1) || '-' || substring(p.birth_date, 8, 1)) AS birth\nRETURN p.draft_year AS col1,\n       date_part('year', DATE('2026-10-14')) - date_part('year', birth)\n       - CASE\n           WHEN date_part('month', birth) > 10\n             OR (date_part('month', birth) = 10 AND date_part('day', birth) > 14)\n           THEN 1 ELSE 0\n         END AS col2,\n       p.fiba_world_cup AS col3,\n       p.name AS name_player",
+   "error": "Parser exception: Invalid input <DATE(substring(p.birth_date, 1, 4) ||>: expected rule oC_ProjectionItem (line: 4, offset: 44)\n\"WITH p, DATE(substring(p.birth_date, 1, 4) || '-' || substring(p.birth_date, 6, 1) || '-' || substring(p.birth_date, 8, 1)) AS birth\"\n                                             ^",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document)\nWHERE (p.draft_year IS NOT NULL AND CAST(p.draft_year AS INT64) <= 2018)\n   OR (p.olympic_gold_medals IS NOT NULL AND CAST(p.olympic_gold_medals AS INT64) >= 0)\nRETURN p.draft_year AS col1,\n       2026 - CAST(split_part(p.birth_date, '/', 0) AS INT64)\n       - CASE\n           WHEN CAST(split_part(p.birth_date, '/', 1) AS INT64) > 10\n             OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) = 10\n                 AND CAST(split_part(p.birth_date, '/', 2) AS INT64) > 14)\n           THEN 1 ELSE 0\n         END AS col2,\n       p.fiba_world_cup AS col3,\n       p.name AS name_player",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  }
+ ]
+}

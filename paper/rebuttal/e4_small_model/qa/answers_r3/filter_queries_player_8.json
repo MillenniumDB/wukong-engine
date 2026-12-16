@@ -1,0 +1,109 @@
+{
+ "uid": "filter_queries_player#8",
+ "rows": [
+  {
+   "col1": "Backcourt",
+   "col2": 0,
+   "col3": 1,
+   "name_player": "Dennis Schr\u00f6der"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 1,
+   "col3": 1,
+   "name_player": "Steve Smith"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 4,
+   "col3": 2,
+   "name_player": "Stephen Curry"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 1,
+   "col3": 1,
+   "name_player": "Kyrie Irving"
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 2,
+   "col3": 1,
+   "name_player": "Kevin Durant"
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 1,
+   "col3": 1,
+   "name_player": "Kevin Love"
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 0,
+   "col3": 1,
+   "name_player": "Kyle Anderson"
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 0,
+   "col3": 1,
+   "name_player": "Darnell Hillman"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 9,
+   "col3": 1,
+   "name_player": "Steve Kerr"
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": null,
+   "col3": 1,
+   "name_player": "Andre Drummond"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 0,
+   "col3": 1,
+   "name_player": "Jaden Ivey"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 0,
+   "col3": 1,
+   "name_player": "Cade Cunningham"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 0,
+   "col3": 1,
+   "name_player": "Mark Price"
+  },
+  {
+   "col1": "Frontcourt",
+   "col2": 1,
+   "col3": 1,
+   "name_player": "Anthony Davis"
+  },
+  {
+   "col1": null,
+   "col2": null,
+   "col3": 1,
+   "name_player": "Austin Reaves"
+  },
+  {
+   "col1": "Backcourt",
+   "col2": 1,
+   "col3": 1,
+   "name_player": "Jaylen Brown"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document)\nWHERE CAST(p.fiba_world_cup AS INT64) > 0\n  AND p.nationality <> 'Azerbaijani'\nRETURN p.position AS col1, CAST(p.nba_championships AS INT64) AS col2, CAST(p.fiba_world_cup AS INT64) AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 16
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "uid": "join_queries#4",
+ "rows": null,
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document), (p)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City) WHERE r.tenure = 'latest' WITH p, t, c, strptime(p.birth_date, '%Y/%m/%d') AS birth_date, DATE '2026-10-14' AS reference_date RETURN p.nationality AS col1, date_diff('year', birth_date, reference_date) - CASE WHEN date_part('month', reference_date) < date_part('month', birth_date) OR (date_part('month', reference_date) = date_part('month', birth_date) AND date_part('day', reference_date) < date_part('day', birth_date)) THEN 1 ELSE 0 END AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+   "error": "Parser exception: extraneous input ''2026-10-14'' expecting {CALL, CREATE, DELETE, DETACH, LOAD, MATCH, MERGE, OPTIONAL, RETURN, SET, UNWIND, WITH} (line: 1, offset: 194)\n\"MATCH (p:Player)-[:ExtractedFrom]->(d:Document), (p)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City) WHERE r.tenure = 'latest' WITH p, t, c, strptime(p.birth_date, '%Y/%m/%d') AS birth_date, DATE '2026-10-14' AS reference_date RETURN p.nationality AS col1, date_diff('year', birth_date, reference_date) - CASE WHEN date_part('mont",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City) WHERE r.tenure = 'latest' WITH p, t, c, DATE(REPLACE(p.birth_date, '/', '-')) AS birth_date, DATE('2026-10-14') AS reference_date RETURN p.nationality AS col1, DATE_DIFF('year', birth_date, reference_date) AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+   "error": "Catalog exception: function REPLACE does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City) WHERE r.tenure = 'latest' WITH p, t, c, strptime(p.birth_date, '%Y/%m/%d') AS birth_date, strptime('2026/10/14', '%Y/%m/%d') AS reference_date RETURN p.nationality AS col1, DATE_DIFF('year', birth_date, reference_date) AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+   "error": "Catalog exception: function STRPTIME does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[r:PlaysFor]->(t:Team)-[:LocatedIn]->(c:City) WHERE r.tenure = 'latest' WITH p, t, c, CAST(SUBSTRING(p.birth_date, 0, 4) AS INT64) AS birth_year, CAST(SUBSTRING(p.birth_date, 5, 1) AS INT64) AS birth_month, CAST(SUBSTRING(p.birth_date, 7, 1) AS INT64) AS birth_day RETURN p.nationality AS col1, 2026 - birth_year - CASE WHEN birth_month > 10 OR (birth_month = 10 AND birth_day > 14) THEN 1 ELSE 0 END AS col2, c.city_name AS col3, t.team_name AS col4, p.name AS name_player, t.team_name AS name_team",
+   "error": "Conversion exception: Cast failed. Could not convert \"\" to INT64.",
+   "rows": null
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "uid": "mixed_queries_filter_agg_join#3",
+ "rows": [],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[pf:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(pd:Document), (t)-[:ExtractedFrom]->(td:Document) WHERE p.college = 'Michigan State University' AND date_diff('year', strptime(p.birth_date, '%Y/%m/%d'), DATE('2026-10-14')) <= 62 RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS DOUBLE)) AS col2",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(pd:Document), (t)-[:ExtractedFrom]->(td:Document) WHERE p.college = 'Michigan State University' AND strptime(p.birth_date, '%Y/%m/%d') >= DATE('1963-10-15') RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS DOUBLE)) AS col2",
+   "error": "Catalog exception: function STRPTIME does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:PlaysFor {tenure: 'latest'}]->(t:Team), (p)-[:ExtractedFrom]->(pd:Document), (t)-[:ExtractedFrom]->(td:Document) WHERE p.college = 'Michigan State University' AND (CAST(split_part(p.birth_date, '/', 1) AS INT64) > 1963 OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) = 1963 AND (CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) >= 15)))) RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS DOUBLE)) AS col2",
+   "error": null,
+   "rows": 0
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(pd:Document), (t:Team)-[:ExtractedFrom]->(td:Document) WHERE p.college = 'Michigan State University' AND p.current_team = t.team_name AND (CAST(split_part(p.birth_date, '/', 1) AS INT64) > 1963 OR (CAST(split_part(p.birth_date, '/', 1) AS INT64) = 1963 AND (CAST(split_part(p.birth_date, '/', 2) AS INT64) > 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) >= 15)))) RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS DOUBLE)) AS col2",
+   "error": null,
+   "rows": 0
+  }
+ ]
+}

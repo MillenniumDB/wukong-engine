@@ -1,0 +1,35 @@
+{
+ "uid": "mixed_queries_filter_agg_join#3",
+ "rows": [
+  {
+   "col1": "Golden State Warriors",
+   "col2": 0.0
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE p.college = 'Michigan State University' AND date_diff('year', DATE(p.birth_date), DATE('2026-10-14')) <= 62 RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS INT64)) AS col2",
+   "error": "Catalog exception: function DATE_DIFF does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (p)-[:PlaysFor {tenure: 'latest'}]->(t:Team)-[:ExtractedFrom]->(:Document) WHERE p.college = 'Michigan State University' AND DATE(p.birth_date) >= DATE('1963-10-15') RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS INT64)) AS col2",
+   "error": null,
+   "rows": 0
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (t:Team)-[:ExtractedFrom]->(:Document) WHERE p.college = 'Michigan State University' AND p.current_team = t.team_name AND p.birth_date >= '1963/10/15' RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS INT64)) AS col2",
+   "error": null,
+   "rows": 0
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(:Document), (t:Team)-[:ExtractedFrom]->(:Document) WHERE p.college CONTAINS 'Michigan State' AND p.current_team = t.team_name AND p.birth_date >= '1963/10/15' RETURN t.team_name AS col1, AVG(CAST(p.mvp_awards AS INT64)) AS col2",
+   "error": null,
+   "rows": 1
+  }
+ ]
+}

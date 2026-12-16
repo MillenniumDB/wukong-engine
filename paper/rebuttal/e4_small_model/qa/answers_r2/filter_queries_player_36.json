@@ -1,0 +1,61 @@
+{
+ "uid": "filter_queries_player#36",
+ "rows": [
+  {
+   "col1": "American",
+   "col2": "1925/10/8",
+   "col3": 101,
+   "name_player": "Sid Tanenbaum"
+  },
+  {
+   "col1": "American",
+   "col2": "1930/8/29",
+   "col3": 96,
+   "name_player": "Jim Walsh"
+  },
+  {
+   "col1": "Slovenian",
+   "col2": "1984/2/21",
+   "col3": 42,
+   "name_player": "Erazem Lorbek"
+  },
+  {
+   "col1": "American",
+   "col2": "1935/9/1",
+   "col3": 91,
+   "name_player": "Guy Rodgers"
+  },
+  {
+   "col1": "American",
+   "col2": "1925/3/5",
+   "col3": 101,
+   "name_player": "Leroy Chollet"
+  },
+  {
+   "col1": "American",
+   "col2": "1945/9/17",
+   "col3": 81,
+   "name_player": "Phil Jackson"
+  },
+  {
+   "col1": "American",
+   "col2": "1927/4/26",
+   "col3": 99,
+   "name_player": "Harry Gallatin"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document) WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND strptime(p.birth_date, '%Y/%m/%d') < DATE('1948-10-14')) RETURN p.nationality AS col1, p.birth_date AS col2, date_diff('year', strptime(p.birth_date, '%Y/%m/%d'), DATE('2026-10-14')) AS col3, p.name AS name_player",
+   "error": "Catalog exception: function STRPTIME does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (p:Player)-[:ExtractedFrom]->(d:Document) WITH p, CASE WHEN CAST(split_part(p.birth_date, '/', 2) AS INT64) < 10 OR (CAST(split_part(p.birth_date, '/', 2) AS INT64) = 10 AND CAST(split_part(p.birth_date, '/', 3) AS INT64) <= 14) THEN 2026 - CAST(split_part(p.birth_date, '/', 1) AS INT64) ELSE 2025 - CAST(split_part(p.birth_date, '/', 1) AS INT64) END AS age WHERE (p.nationality = 'Slovenian' AND p.birth_date <> '1994/6/6') OR (CAST(p.nba_championships AS INT64) <= 2 AND age > 78) RETURN p.nationality AS col1, p.birth_date AS col2, age AS col3, p.name AS name_player",
+   "error": null,
+   "rows": 7
+  }
+ ]
+}

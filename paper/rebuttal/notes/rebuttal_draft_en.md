@@ -14,17 +14,19 @@ graph with a smaller extraction model, (ii) recounted several quantities on the 
 submission without new LLM calls, and (iii) checked every implementation question against the code. We summarize
 the new evidence here and answer each reviewer below.
 
-**1. A smaller extraction model (dqEG W2/Q1, a5f6 W3/Q2).** We rebuilt the NBA graph with `gpt-4.1-mini`, with
-the submitted schema and configuration and the model as the only change (3 builds **[PENDING: builds 2–3 running;
-numbers below are build 1]**). Table 3 columns, small model vs. the paper's model: entities F1 94 vs. 98, relations
-89 vs. 92, attribute values 94 vs. 94 (exact recall 92 vs. 91), single-valued relations 62 vs. 84, edge and value
-conformance 100/100 vs. 100/100, unsupported names/values 0.0%/1.1% vs. 0.1%/0.3%. Strict validation does more
-work with the weaker model: 5.8% of the proposed relations are rejected (0.5% with the paper's model), almost all
-`PlaysFor` edges whose endpoint has the wrong type, and that is what keeps conformance at 100%. Downstream QA with
-the unchanged protocol (same questions, same Cypher agent): macro F1 0.49 vs. 0.44, paired difference over the 101
-questions +0.05 [−0.00, +0.10], i.e. indistinguishable from the paper's model, and still above every other
-system (closest: OntoGPT, +0.15 [+0.09, +0.21]). The build is also cheaper: 0.43M output tokens vs. 1.1M.
-**[PENDING: the same with an open-weight model, gpt-oss-120b, served locally.]**
+**1. A smaller extraction model (dqEG W2/Q1, a5f6 W3/Q2).** We rebuilt the NBA graph three times with
+`gpt-4.1-mini`, with the submitted schema and configuration and the model as the only change. Table 3 columns,
+small model vs. the paper's model (ranges over three builds): entities F1 94 vs. 98, relations 88–89 vs. 91–93,
+attribute values 94 vs. 94 (exact recall 92–93 vs. 91), single-valued relations 62–66 vs. 83–84, edge and value
+conformance 100/100 vs. 100/100, unsupported names/values 0.0%/1.1–1.2% vs. 0.1–0.3%/0.2–0.4%, split entities
+21–23 vs. 7–9. Strict validation does more work with the weaker model: 5.8–6.5% of the proposed relations are
+rejected (0.5% with the paper's model), almost all `PlaysFor` edges whose endpoint has the wrong type, and that is
+what keeps conformance at 100%. Downstream QA with the unchanged protocol (same questions, same Cypher agent):
+macro F1 0.51 (0.49–0.52) vs. 0.44 (0.43–0.46); paired over the 101 questions, +0.06 [+0.02, +0.11] in favour of
+the small model's graphs, which remain far above every other system (closest: OntoGPT, +0.17 [+0.11, +0.22]).
+The build is also cheaper and faster: 0.43M output tokens vs. 1.1M, 9–11 min vs. 18. So a smaller model costs
+precision in relations and deduplication, which the validation layer partly absorbs, and costs nothing in
+query-answering. **[PENDING: the same with an open-weight model, gpt-oss-120b, served locally.]**
 
 **2. Query-usable recall of the schema-free graphs (dqEG W3/Q3).** Over the same 955 gold attribute values, we
 report three levels: the value is anywhere in the text attached to the matched entity (the paper's count), the
@@ -53,9 +55,9 @@ and the entity examples, while keeping type conformance at 0.94 (prompting 0.87,
 **5. How often strict validation blocks Stage 2 (a5f6 W4/Q4).** In every schema we ran, the only required
 entity field is the primary key. Entities rejected for a missing required value: 5 of 14,198 returned
 observations (Text2KGBench, ontology only), 0–11 of ~12,500 per build (full schema), 1 of 13,919 (NBA, paper's
-model) and 16 of 14,243 (NBA, small model). Relations rejected because an endpoint was not among the chunk's
-candidates: 6 of 7,453 (small model) **[PENDING: paper's three builds]**. The upper bound on relations lost to
-required-field rejection is therefore well under 1%.
+model, one build) and 7–14 of ~14,200 (NBA, small model, three builds). Relations rejected because an endpoint
+was not among the chunk's candidates: 3–6 of 7,270–7,453 (small model) **[PENDING: paper's three builds]**. The
+upper bound on relations lost to required-field rejection is therefore well under 1%.
 
 **6. Pending at submission of this response.** **[PENDING: Neo4j GraphRAG and LlamaIndex with the schema's
 instructions and examples placed in their property descriptions (a5f6 Q1); Wukong s0 and s3 downstream QA (a5f6

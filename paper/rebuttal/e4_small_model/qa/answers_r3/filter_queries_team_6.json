@@ -1,0 +1,115 @@
+{
+ "uid": "filter_queries_team#6",
+ "rows": [
+  {
+   "col1": "James Lawrence Dolan",
+   "col2": "1946",
+   "col3": "2",
+   "name_team": "New York Knicks"
+  },
+  {
+   "col1": "Joseph Steven Lacob",
+   "col2": "1946",
+   "col3": "7",
+   "name_team": "Golden State Warriors"
+  },
+  {
+   "col1": "Enos Stanley Kroenke",
+   "col2": "1967",
+   "col3": "1",
+   "name_team": "Denver Nuggets"
+  },
+  {
+   "col1": "Micky Arison",
+   "col2": "1988",
+   "col3": "3",
+   "name_team": "Miami Heat"
+  },
+  {
+   "col1": "Herbert Simon",
+   "col2": "1967",
+   "col3": "3",
+   "name_team": "Indiana Pacers"
+  },
+  {
+   "col1": "Joshua Jordan Harris",
+   "col2": "1946",
+   "col3": "3",
+   "name_team": "Philadelphia 76ers"
+  },
+  {
+   "col1": "Jerry Michael Reinsdorf",
+   "col2": "1966",
+   "col3": "6",
+   "name_team": "Chicago Bulls"
+  },
+  {
+   "col1": "Tilman Joseph Fertitta",
+   "col2": "1967",
+   "col3": "2",
+   "name_team": "Houston Rockets"
+  },
+  {
+   "col1": "Daniel G. DeVos",
+   "col2": "1989",
+   "col3": "0",
+   "name_team": "Orlando Magic"
+  },
+  {
+   "col1": "Joseph Tsai",
+   "col2": "1967",
+   "col3": "0",
+   "name_team": "Brooklyn Nets"
+  },
+  {
+   "col1": "Steve Ballmer",
+   "col2": "1970",
+   "col3": "0",
+   "name_team": "Los Angeles Clippers"
+  },
+  {
+   "col1": "Gayle Marie LaJaunie Bird Benson",
+   "col2": "2002",
+   "col3": null,
+   "name_team": "New Orleans Pelicans"
+  },
+  {
+   "col1": "Clayton Ike Bennett",
+   "col2": "1967",
+   "col3": "1",
+   "name_team": "Oklahoma City Thunder"
+  },
+  {
+   "col1": "Dan Gilbert",
+   "col2": "1970",
+   "col3": "1",
+   "name_team": "Cleveland Cavaliers"
+  },
+  {
+   "col1": "Tom Gores",
+   "col2": "1937",
+   "col3": "3",
+   "name_team": "Detroit Pistons"
+  },
+  {
+   "col1": "Mark Cuban",
+   "col2": "1980",
+   "col3": "1",
+   "name_team": "Dallas Mavericks"
+  },
+  {
+   "col1": "Mark Cuban",
+   "col2": "1988",
+   "col3": "3",
+   "name_team": "Miami Heat"
+  }
+ ],
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (t:Team)-[:ExtractedFrom]->(td:Document), (o:Owner)-[:Owns]->(t), (o)-[:ExtractedFrom]->(od:Document) WHERE o.name <> 'Herb Simon' OR CAST(t.championships AS INT64) = 3 RETURN o.name AS col1, t.founded_year AS col2, t.championships AS col3, t.team_name AS name_team",
+   "error": null,
+   "rows": 17
+  }
+ ]
+}

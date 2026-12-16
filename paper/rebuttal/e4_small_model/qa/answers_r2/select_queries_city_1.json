@@ -1,0 +1,30 @@
+{
+ "uid": "select_queries_city#1",
+ "rows": null,
+ "trace": [
+  {
+   "attempt": 1,
+   "cypher": "MATCH (c:City)-[:ExtractedFrom]->(d:Document) RETURN DISTINCT CAST(c.area AS DOUBLE) * 2.58999 AS col1, c.city_name AS col2, CAST(REPLACE(REPLACE(c.gdp, '$', ''), ',', '') AS DOUBLE) / 1000000 AS col3, c.city_name AS name_city",
+   "error": "Catalog exception: function REPLACE does not exist.",
+   "rows": null
+  },
+  {
+   "attempt": 2,
+   "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) RETURN DISTINCT CAST(c.area AS DOUBLE) * 2.58999 AS col1, c.city_name AS col2, CAST(c.gdp AS DOUBLE) / 1000000 AS col3, c.city_name AS name_city",
+   "error": "Conversion exception: Cast failed. over $102 billion in 2020 is not in DOUBLE range.",
+   "rows": null
+  },
+  {
+   "attempt": 3,
+   "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) WITH c, CASE WHEN c.gdp CONTAINS 'billion' THEN CAST(regexp_replace(regexp_replace(c.gdp, '.*?([0-9][0-9,.]*)[ ]+billion.*', '\\1'), ',', '') AS DOUBLE) * 1000 WHEN c.gdp CONTAINS 'million' THEN CAST(regexp_replace(regexp_replace(c.gdp, '.*?([0-9][0-9,.]*)[ ]+million.*', '\\1'), ',', '') AS DOUBLE) ELSE NULL END AS gdp_millions RETURN DISTINCT CAST(c.area AS DOUBLE) * 2.58999 AS col1, c.city_name AS col2, gdp_millions AS col3, c.city_name AS name_city",
+   "error": "Parser exception: Invalid input <CASE WHEN c.gdp CONTAINS 'billion' THEN CAST(regexp_replace(regexp_replace(c.gdp, '.*?([0-9][0-9,.]*)[ ]+billion.*', '>: expected rule oC_ProjectionItem (line: 1, offset: 170)\n\"MATCH (c:City)-[:ExtractedFrom]->(:Document) WITH c, CASE WHEN c.gdp CONTAINS 'billion' THEN CAST(regexp_replace(regexp_replace(c.gdp, '.*?([0-9][0-9,.]*)[ ]+billion.*', '\\1'), ',', '') AS DOUBLE) * 1000 WHEN c.gdp CONTAINS 'million' THEN CAST(regexp_replace(regexp_replace(c.gdp, '.*?([0-9",
+   "rows": null
+  },
+  {
+   "attempt": 4,
+   "cypher": "MATCH (c:City)-[:ExtractedFrom]->(:Document) RETURN DISTINCT CAST(c.area AS DOUBLE) * 2.58999 AS col1, c.city_name AS col2, IF(c.gdp CONTAINS 'billion', CAST(REGEXP_EXTRACT(c.gdp, '[0-9]+([.][0-9]+)?', 0) AS DOUBLE) * 1000, IF(c.gdp CONTAINS 'million', CAST(REGEXP_EXTRACT(c.gdp, '[0-9]+([.][0-9]+)?', 0) AS DOUBLE), NULL)) AS col3, c.city_name AS name_city",
+   "error": "Catalog exception: function IF does not exist.",
+   "rows": null
+  }
+ ]
+}
