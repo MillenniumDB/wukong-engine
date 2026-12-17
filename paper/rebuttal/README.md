@@ -26,7 +26,7 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
 | E1 | Neo4j GraphRAG and LlamaIndex given the XSchema's text (guidance, plus each chunk's article type), three builds each, with QA | done | `e1_guidance/README.md` (results by reviewer question), `e1_guidance/notes.md` (design, text-vs-execution matrix, incidents), `e1_guidance/results/` (Table 3 rows per build, QA per question and summary, paired-test inputs, costs), `e1_guidance/configs/` (effective prompts, frozen hashes) |
 | E2 | QA on the five ablation variants (s0–s3 new, s4 submitted), three builds each; same Cypher replayed on s3 and s4 graphs; reconciliation audit (effective policies, edges, splits, wrong values) | done | `e2_ablation/README.md`, `e2_ablation/notes.md`, `e2_ablation/results/` |
-| E9 | Held-out QA questions written without the gold tables, the benchmark's questions or the schema | done: 25 questions (selection approved), gold extracted from the articles with verified quotes, QA on Wukong and five typed baselines × 3 builds; gold sample hand-check by the authors pending | `e9_heldout/results/README.md`, `e9_heldout/gold/`, `selected.md` |
+| E9 | Held-out QA questions written without the gold tables, the benchmark's questions or the schema | done: 25 questions (selection approved), gold extracted from the articles with verified quotes, QA on Wukong and five typed baselines × 3 builds; gold checked against the benchmark's own tables (two errors found and corrected) | `e9_heldout/results/README.md`, `e9_heldout/gold/`, `selected.md` |
 | E5 | The LLM's schema draft vs the paper's schema (draft not built: its examples leaked gold values) | done; author confirmed `workspace/` is the unedited LLM draft | `e5_schema_draft/README.md` |
 
 ## Scripts
@@ -39,7 +39,7 @@ and `llamaindex_guided_build.py` wrap the unchanged `paper/uda-nba/baselines/*_b
 `nba_quality.py` with the new builds, `run_e1.sh` / `recover_e1.sh` the builds and QA), `e2/` (E2: `qa_variant.py` wraps `m1/sys_wukong.py`, `run_e2.sh`,
 `quality.py`, `reconciliation_audit.py`, `replay.py`, `qa_analysis.py`), `e8_paper_builds.py` (E8 on the paper's NBA builds, tracing
 every rejection to the final graph), `e4/` (E4 baseline: `run_e4_neo4j_guid_mini.sh`, `quality_mini.py`; the E1 builder
-takes `--model`), `e9/` (E9: `gold_extract.py`, `build_gold.py`, `run_e9.sh`, `analysis.py`, `injected.py`). Environments: the engine venv for builds; the M1 harness environment
+takes `--model`), `e9/` (E9: `gold_extract.py`, `build_gold.py`, `gold_crosscheck.py`, `run_e9.sh`, `analysis.py`, `injected.py`). Environments: the engine venv for builds; the M1 harness environment
 (`paper/uda-nba/m1/README.md`) for QA; pandas < 3 is required by UDA-Bench's evaluator.
 
 ## Not in git

@@ -1,29 +1,29 @@
 system builds  all(25)  Select(3)  Filter(6)  Agg(6)  Join(5)  Mixed(5)  expr:full(4)  expr:partial(11)  expr:none(10)
-Wukong            3  0.278  0.237  0.181  0.236  0.322  0.426  0.395  0.350  0.152
-Neo4j             3  0.117  0.020  0.011  0.350  0.104  0.036  0.006  0.069  0.214
-LlamaIndex        3  0.105  0.017  0.013  0.352  0.036  0.043  0.005  0.031  0.228
-OntoGPT           3  0.222  0.333  0.099  0.170  0.307  0.282  0.255  0.303  0.121
+Wukong            3  0.280  0.237  0.181  0.244  0.322  0.426  0.395  0.350  0.157
+Neo4j             3  0.115  0.020  0.011  0.342  0.104  0.036  0.006  0.069  0.210
+LlamaIndex        3  0.103  0.017  0.013  0.340  0.036  0.043  0.005  0.031  0.221
+OntoGPT           3  0.225  0.333  0.099  0.181  0.307  0.282  0.255  0.303  0.127
 Neo4j +guid       3  0.185  0.051  0.072  0.416  0.087  0.225  0.208  0.104  0.267
-LlamaIndex +guid  3  0.103  0.038  0.058  0.243  0.110  0.021  0.015  0.076  0.168
+LlamaIndex +guid  3  0.103  0.038  0.058  0.244  0.110  0.021  0.015  0.076  0.169
 
 paired, Wukong minus each (all 25 questions; per-question mean over builds)
-  Neo4j             all           +0.161 [+0.018, +0.294] 16/6/3 (n=25)
+  Neo4j             all           +0.165 [+0.022, +0.298] 16/6/3 (n=25)
   Neo4j             expr:full     +0.390 [-0.011, +0.790] 2/1/1 (n=4)
   Neo4j             expr:partial  +0.281 [+0.156, +0.405] 9/2/0 (n=11)
-  Neo4j             expr:none     -0.062 [-0.267, +0.125] 5/3/2 (n=10)
-  LlamaIndex        all           +0.173 [+0.030, +0.307] 15/5/5 (n=25)
+  Neo4j             expr:none     -0.053 [-0.262, +0.138] 5/3/2 (n=10)
+  LlamaIndex        all           +0.177 [+0.035, +0.312] 16/5/4 (n=25)
   LlamaIndex        expr:full     +0.390 [-0.011, +0.790] 2/1/1 (n=4)
   LlamaIndex        expr:partial  +0.319 [+0.193, +0.440] 10/1/0 (n=11)
-  LlamaIndex        expr:none     -0.076 [-0.273, +0.104] 3/3/4 (n=10)
-  OntoGPT           all           +0.056 [-0.010, +0.125] 13/6/6 (n=25)
+  LlamaIndex        expr:none     -0.064 [-0.261, +0.113] 4/3/3 (n=10)
+  OntoGPT           all           +0.055 [-0.011, +0.125] 13/6/6 (n=25)
   OntoGPT           expr:full     +0.140 [-0.153, +0.433] 2/1/1 (n=4)
   OntoGPT           expr:partial  +0.047 [-0.013, +0.118] 7/1/3 (n=11)
-  OntoGPT           expr:none     +0.031 [-0.043, +0.119] 4/4/2 (n=10)
-  Neo4j +guid       all           +0.092 [-0.048, +0.210] 16/5/4 (n=25)
+  OntoGPT           expr:none     +0.030 [-0.047, +0.118] 4/4/2 (n=10)
+  Neo4j +guid       all           +0.094 [-0.046, +0.213] 16/5/4 (n=25)
   Neo4j +guid       expr:full     +0.187 [+0.000, +0.375] 2/2/0 (n=4)
   Neo4j +guid       expr:partial  +0.246 [+0.141, +0.354] 10/0/1 (n=11)
-  Neo4j +guid       expr:none     -0.115 [-0.370, +0.102] 4/3/3 (n=10)
-  LlamaIndex +guid  all           +0.175 [+0.051, +0.292] 17/3/5 (n=25)
+  Neo4j +guid       expr:none     -0.110 [-0.370, +0.111] 4/3/3 (n=10)
+  LlamaIndex +guid  all           +0.177 [+0.053, +0.294] 17/3/5 (n=25)
   LlamaIndex +guid  expr:full     +0.380 [-0.030, +0.790] 2/1/1 (n=4)
   LlamaIndex +guid  expr:partial  +0.274 [+0.167, +0.377] 10/1/0 (n=11)
-  LlamaIndex +guid  expr:none     -0.017 [-0.196, +0.131] 5/1/4 (n=10)
+  LlamaIndex +guid  expr:none     -0.012 [-0.193, +0.137] 5/1/4 (n=10)

@@ -1,0 +1,61 @@
+(a) fields shared with the benchmark gold (both non-empty)
+  city.state_or_province vs state_name: 28/28 agree
+  city.population vs population: 23/29 agree
+      ID 6 Los Angeles: E9 '3792621' | benchmark '3,820,914'
+      ID 11 San Francisco: E9 '873965' | benchmark '808988'
+      ID 18 Phoenix: E9 '1608139' | benchmark '1662607'
+      ID 21 Houston: E9 '2304580' | benchmark '2314157'
+      ID 26 New York City: E9 '8804190' | benchmark '8258035'
+      ID 29 Atlanta: E9 '498715' | benchmark '510,823'
+  manager.nba_team vs nba_team: 16/16 agree
+  manager.acquisition_year vs own_year: 14/14 agree
+  player.draft_year vs draft_year: 108/108 agree
+  player.draft_position vs draft_pick: 91/91 agree
+  player.nba_teams vs team: 98/131 agree
+      ID 1 Antonius Cleveland: E9 'Dallas Mavericks||Atlanta Hawks' | benchmark 'Lokomotiv Kuban'
+      ID 3 Nikola Radi?evi?: E9 'Denver Nuggets' | benchmark 'Cedevita Olimpija'
+      ID 7 Donta Hall: E9 'Detroit Pistons||Brooklyn Nets||Orlando Magic' | benchmark 'Saski Baskonia'
+      ID 9 David Lattin: E9 'San Francisco Warriors||Phoenix Suns' | benchmark 'New Orleans Jazz'
+      ID 14 Askia Rahman Jones: E9 'Minnesota Timberwolves' | benchmark 'Guaros de Lara'
+      ID 15 Carrick Felix: E9 'Cleveland Cavaliers||Utah Jazz||Washington Wizards' | benchmark 'Melbourne United'
+      ID 16 Mychel Thompson: E9 'Cleveland Cavaliers' | benchmark 'Santa Cruz Warriors'
+      ID 19 Gerald Madkins Jr.: E9 'Cleveland Cavaliers||Miami Heat||Golden State Warriors' | benchmark 'Grand Rapids Hoops'
+      ID 21 Philip Douglas Jackson: E9 'New York Knicks||New Jersey Nets' | benchmark 'Los Angeles Lakers'
+      ID 22 Anthony Avent: E9 'Milwaukee Bucks||Orlando Magic||Vancouver Grizzlies||Utah Jazz||Los Angeles Clippers' | benchmark 'PAOK Thessaloniki'
+      ID 24 Jarrett Jack: E9 'Portland Trail Blazers||Indiana Pacers||Toronto Raptors||New Orleans Hornets||Golden State Warriors||Cleveland Cavaliers||Brooklyn Nets||New Orleans Pelicans||New York Knicks' | benchmark 'Detroit Pistons'
+      ID 25 Rick Hughes: E9 'Phoenix Suns||Dallas Mavericks' | benchmark 'HTV Basket'
+      ID 32 Jahlil Okafor: E9 'Philadelphia 76ers||Brooklyn Nets||New Orleans Pelicans||Detroit Pistons' | benchmark 'Capitanes de Arecibo'
+      ID 34 Dwayne Kenneth Schintzius: E9 'San Antonio Spurs||Sacramento Kings||New Jersey Nets||Indiana Pacers||Los Angeles Clippers||Boston Celtics' | benchmark 'Brevard Blue Ducks'
+      ID 35 Miles Julian Simon: E9 'Orlando Magic' | benchmark 'Phoenix Suns'
+      ID 37 Vernon Maxwell: E9 'Denver Nuggets||San Antonio Spurs||Houston Rockets||Seattle SuperSonics' | benchmark 'Dallas Mavericks'
+      ID 39 Walter Berry: E9 'Portland Trail Blazers||San Antonio Spurs||New Jersey Nets||Houston Rockets' | benchmark 'Panteras de Miranda'
+      ID 41 Tony Lorenzo Delk: E9 'Charlotte Hornets||Golden State Warriors||Sacramento Kings||Phoenix Suns||Boston Celtics||Dallas Mavericks||Atlanta Hawks||Detroit Pistons' | benchmark 'New Mexico State'
+      ID 51 Nicholas William Calathes: E9 'Memphis Grizzlies' | benchmark 'AS Monaco'
+      ID 58 William Bedford: E9 'Phoenix Suns||Detroit Pistons||San Antonio Spurs' | benchmark 'Grand Rapids Hoops'
+      ID 67 Hamidou Diallo: E9 'Oklahoma City Thunder||Detroit Pistons' | benchmark 'Capital City Go-Go'
+      ID 68 Dewayne "D. J." White, Jr.: E9 'Oklahoma City Thunder||Charlotte Bobcats||Boston Celtics' | benchmark 'Piratas de Quebradillas'
+      ID 69 Steve Kerr: E9 'Phoenix Suns||Cleveland Cavaliers||Orlando Magic||Chicago Bulls||San Antonio Spurs||Portland Trail Blazers' | benchmark 'Golden State Warriors'
+      ID 70 Gregory Clinton Foster: E9 'Washington Bullets||Atlanta Hawks||Milwaukee Bucks||Chicago Bulls||Minnesota Timberwolves||Utah Jazz||Seattle SuperSonics||Los Angeles Lakers||Toronto Raptors' | benchmark 'Indiana Pacers'
+      ID 72 Joseph Xavier Forte: E9 'Boston Celtics||Seattle SuperSonics' | benchmark 'Maccabi Tel Aviv'
+      ID 73 Dino Rađa: E9 'Boston Celtics' | benchmark 'Košarkaški klub Split'
+      ID 75 Kostas Papanikolaou: E9 'Houston Rockets||Denver Nuggets' | benchmark 'Olympiacos'
+      ID 78 Devontae Cacok: E9 'Los Angeles Lakers||San Antonio Spurs' | benchmark 'Virtus Bologna'
+      ID 79 Brandon Goodwin: E9 'Denver Nuggets||Atlanta Hawks||Cleveland Cavaliers' | benchmark 'Gigantes de Carolina'
+      ID 82 Jordan Lee Crawford: E9 'Atlanta Hawks||Washington Wizards||Boston Celtics||Golden State Warriors||New Orleans Pelicans' | benchmark 'Sichuan Blue Whales'
+      ID 83 Tom Copa: E9 'San Antonio Spurs' | benchmark 'Libertas Livorno'
+      ID 85 Donyell Marshall: E9 'Minnesota Timberwolves||Golden State Warriors||Utah Jazz||Chicago Bulls||Toronto Raptors||Cleveland Cavaliers||Seattle SuperSonics||Philadelphia 76ers' | benchmark 'Greensboro Swarm'
+      ID 92 Michael Carter-Williams: E9 'Philadelphia 76ers||Milwaukee Bucks||Chicago Bulls||Charlotte Hornets||Houston Rockets||Orlando Magic' | benchmark 'Mexico City Capitanes'
+  team.founded_year vs founded_year: 29/29 agree
+  team.nba_championships vs championship: 23/25 agree
+      ID 12 Indiana Pacers: E9 '0' | benchmark '3'
+      ID 21 Oklahoma City Thunder: E9 '1' | benchmark '0'
+  team.home_city vs location: 30/30 agree
+  total 460/501 agree
+
+(b) internal consistency
+  teams listed under some city: 30/30
+  city team names that are not a team in the corpus: none
+  WNBA teams claimed by two owners: none
+  NBA teams claimed by two owners: none
+  players whose team count differs from their team list: none
+  teams whose championship count differs from their list of years: none

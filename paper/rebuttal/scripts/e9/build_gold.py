@@ -12,6 +12,11 @@ Entity names: the benchmark's own name of each article's subject (its gold table
 maps answers to documents exactly as in M1. Team, city and owner references (home city, owner's team, city teams)
 are mapped to those names when they match one (normalized, the harness's NameIndex rules); else kept as written.
 
+Corrections found by gold_crosscheck.py (applied after the checks above; CORRECTIONS below):
+  - owner 14 (Dolan): his article still lists the New York Liberty among his teams; the Tsai article (owner 7) states
+    the 2019 sale of the Liberty to Tsai, so the Liberty is removed from Dolan's row;
+  - team 12 (Pacers): the three championships the article lists are ABA titles; the field is NBA championships.
+
 Writes:
   <e9>/bench/Query/Player/{player,team,city,manager}.csv, Player_attributes.json (+ symlinked evaluator)
   <e9>/m1-root/work/{queries.json,questions.json,titles.json}
@@ -175,6 +180,12 @@ def value_in_text(v, text: str) -> bool:
     return G.norm(str(v)) in a
 
 
+CORRECTIONS = {  # (kind, id) -> {fact: value}; see the docstring
+    ('owner', 14): {'wnba_team': None, 'other_professional_teams': ['New York Rangers', 'Hartford Wolf Pack']},
+    ('team', 12): {'championship_years': None},
+}
+
+
 def main() -> None:
     e9 = Path(sys.argv[1])
     G_quote_ok = G.quote_ok
@@ -208,6 +219,9 @@ def main() -> None:
                 ok, why = False, 'dropped'
             report[(kind, k, why)] += 1
             r[k] = val if ok else None
+        for k, v in CORRECTIONS.get((kind, i), {}).items():
+            r[k] = v
+            report[(kind, k, 'corrected')] += 1
         if kind == 'player':
             r['nba_team_count'] = len(r['nba_teams']) if r.get('nba_teams') else None
             if r.get('draft_round') is None and r.get('draft_position') and (r.get('draft_year') or 0) >= 2004:

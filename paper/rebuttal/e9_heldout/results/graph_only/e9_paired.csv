@@ -1,46 +1,46 @@
 vs,group,n,mean_diff,ci_low,ci_high,wins,ties,losses
-Neo4j,all,25,0.161,0.018,0.294,16,6,3
+Neo4j,all,25,0.165,0.022,0.298,16,6,3
 Neo4j,Select,3,0.217,0.0,0.455,2,1,0
 Neo4j,Filter,6,0.17,0.02,0.348,3,2,1
-Neo4j,Agg,6,-0.113,-0.443,0.216,3,1,2
+Neo4j,Agg,6,-0.098,-0.443,0.248,3,1,2
 Neo4j,Join,5,0.218,0.013,0.435,3,2,0
 Neo4j,Mixed,5,0.39,0.114,0.679,5,0,0
 Neo4j,expr:full,4,0.39,-0.011,0.79,2,1,1
 Neo4j,expr:partial,11,0.281,0.156,0.405,9,2,0
-Neo4j,expr:none,10,-0.062,-0.267,0.125,5,3,2
-LlamaIndex,all,25,0.173,0.03,0.307,15,5,5
+Neo4j,expr:none,10,-0.053,-0.262,0.138,5,3,2
+LlamaIndex,all,25,0.177,0.035,0.312,16,5,4
 LlamaIndex,Select,3,0.22,-0.021,0.467,2,0,1
 LlamaIndex,Filter,6,0.167,0.024,0.337,3,3,0
-LlamaIndex,Agg,6,-0.116,-0.43,0.212,2,1,3
+LlamaIndex,Agg,6,-0.095,-0.417,0.219,3,1,2
 LlamaIndex,Join,5,0.286,0.075,0.509,4,1,0
 LlamaIndex,Mixed,5,0.382,0.084,0.682,4,0,1
 LlamaIndex,expr:full,4,0.39,-0.011,0.79,2,1,1
 LlamaIndex,expr:partial,11,0.319,0.193,0.44,10,1,0
-LlamaIndex,expr:none,10,-0.076,-0.273,0.104,3,3,4
-OntoGPT,all,25,0.056,-0.01,0.125,13,6,6
+LlamaIndex,expr:none,10,-0.064,-0.261,0.113,4,3,3
+OntoGPT,all,25,0.055,-0.011,0.125,13,6,6
 OntoGPT,Select,3,-0.096,-0.306,0.026,1,0,2
 OntoGPT,Filter,6,0.082,0.002,0.182,3,3,0
-OntoGPT,Agg,6,0.066,-0.018,0.182,3,2,1
+OntoGPT,Agg,6,0.063,-0.024,0.182,3,2,1
 OntoGPT,Join,5,0.014,-0.025,0.054,3,1,1
 OntoGPT,Mixed,5,0.144,-0.092,0.379,3,0,2
 OntoGPT,expr:full,4,0.14,-0.153,0.433,2,1,1
 OntoGPT,expr:partial,11,0.047,-0.013,0.118,7,1,3
-OntoGPT,expr:none,10,0.031,-0.043,0.119,4,4,2
-Neo4j +guid,all,25,0.092,-0.048,0.21,16,5,4
+OntoGPT,expr:none,10,0.03,-0.047,0.118,4,4,2
+Neo4j +guid,all,25,0.094,-0.046,0.213,16,5,4
 Neo4j +guid,Select,3,0.186,0.0,0.415,2,1,0
 Neo4j +guid,Filter,6,0.109,0.01,0.225,3,2,1
-Neo4j +guid,Agg,6,-0.18,-0.606,0.224,2,1,3
+Neo4j +guid,Agg,6,-0.172,-0.602,0.24,2,1,3
 Neo4j +guid,Join,5,0.235,0.077,0.401,4,1,0
 Neo4j +guid,Mixed,5,0.201,0.069,0.359,5,0,0
 Neo4j +guid,expr:full,4,0.187,0.0,0.375,2,2,0
 Neo4j +guid,expr:partial,11,0.246,0.141,0.354,10,0,1
-Neo4j +guid,expr:none,10,-0.115,-0.37,0.102,4,3,3
-LlamaIndex +guid,all,25,0.175,0.051,0.292,17,3,5
+Neo4j +guid,expr:none,10,-0.11,-0.37,0.111,4,3,3
+LlamaIndex +guid,all,25,0.177,0.053,0.294,17,3,5
 LlamaIndex +guid,Select,3,0.199,0.0,0.375,2,1,0
 LlamaIndex +guid,Filter,6,0.122,-0.054,0.326,3,1,2
-LlamaIndex +guid,Agg,6,-0.007,-0.322,0.276,3,1,2
+LlamaIndex +guid,Agg,6,0.0,-0.318,0.286,3,1,2
 LlamaIndex +guid,Join,5,0.212,0.062,0.361,4,0,1
 LlamaIndex +guid,Mixed,5,0.404,0.114,0.694,5,0,0
 LlamaIndex +guid,expr:full,4,0.38,-0.03,0.79,2,1,1
 LlamaIndex +guid,expr:partial,11,0.274,0.167,0.377,10,1,0
-LlamaIndex +guid,expr:none,10,-0.017,-0.196,0.131,5,1,4
+LlamaIndex +guid,expr:none,10,-0.012,-0.193,0.137,5,1,4
