@@ -18,6 +18,8 @@ Decisions (see mapping.md in the output):
   through response_format json_schema instead of the tool's default function calling, which the API refuses for this
   model with a reasoning effort on chat completions; schemas and prompts unchanged. Embeddings:
   text-embedding-3-small, the embedder of the paper's other baselines.
+- Run: sequential, one process, under `caffeinate -i -s` so the machine does not idle-sleep; every API call has a
+  timeout (LLM 180 s, embeddings 60 s) and is retried by the SDK, after a first attempt hung on a lost connection.
 - Provenance: iText2KG keeps none. For each document we record the entities that are new after it and the endpoints
   of the relations it added (docs/<key>.json), which gives the entity-to-article links the support checks need.
 
@@ -46,6 +48,9 @@ from itext2kg.itext2kg_star.models.knowledge_graph import KnowledgeGraph
 TYPES = ('player', 'team', 'city', 'owner')
 MODEL, EFFORT, EMBED = 'gpt-5.6-luna', 'low', 'text-embedding-3-small'
 TARGET_TOKENS = 800
+# Per-call timeouts (seconds). LangChain's default is none, so a connection lost while the machine slept hung the
+# first full build for a day (Dec 16, after document 6); the SDK retries a timed-out call (max_retries above).
+CALL_TIMEOUT, EMBED_TIMEOUT = 180, 60
 log = logging.getLogger('itext2kg_build')
 
 
@@ -126,7 +131,7 @@ class Embedder:
     """Duck-typed replacement for OpenAIEmbeddings that logs token usage (iText2KG only calls these two methods)."""
 
     def __init__(self, usage: UsageLog):
-        self.client, self.usage = AsyncOpenAI(), usage
+        self.client, self.usage = AsyncOpenAI(timeout=EMBED_TIMEOUT), usage
 
     async def aembed_documents(self, texts):
         if not texts:
@@ -165,7 +170,7 @@ async def main():
     logging.getLogger('httpx').setLevel(logging.WARNING)
     usage = UsageLog(out / 'usage.jsonl')
     llm = ChatOpenAIJsonSchema(model=MODEL, temperature=1, reasoning_effort=EFFORT, disabled_params={'parallel_tool_calls': None},
-                     max_retries=3, callbacks=[usage])
+                     max_retries=3, timeout=CALL_TIMEOUT, callbacks=[usage])
     it = iText2KG(llm_model=llm, embeddings_model=Embedder(usage))
     enc = tiktoken.get_encoding('cl100k_base')
 

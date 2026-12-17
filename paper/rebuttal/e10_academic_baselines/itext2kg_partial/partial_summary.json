@@ -1,0 +1,250 @@
+{
+  "tool": "itext2kg 1.1.0 (840aba2), class iText2KG; gpt-5.6-luna low effort; text-embedding-3-small",
+  "documents_done": [
+    "player/1",
+    "player/2",
+    "player/3",
+    "player/4",
+    "player/5",
+    "player/6",
+    "player/7",
+    "player/8",
+    "player/9",
+    "player/10",
+    "player/11",
+    "player/12"
+  ],
+  "n_documents_done": 12,
+  "n_documents_corpus": 216,
+  "sections_done": 60,
+  "sections_corpus": 2539,
+  "sections_per_collection": {
+    "player": 1119,
+    "team": 603,
+    "city": 755,
+    "owner": 62
+  },
+  "largest_documents_sections": [
+    [
+      "player/122",
+      67
+    ],
+    [
+      "player/138",
+      58
+    ],
+    [
+      "player/116",
+      51
+    ],
+    [
+      "player/12",
+      45
+    ],
+    [
+      "player/137",
+      44
+    ],
+    [
+      "team/20",
+      40
+    ]
+  ],
+  "usage_done": {
+    "llm_calls": 384,
+    "input": 657398,
+    "cached": 30259,
+    "output": 214040,
+    "reasoning": 53597,
+    "embed_calls": 1191,
+    "embed_tokens": 29253
+  },
+  "usage_error_lines": 109,
+  "wall_time_s": 2392,
+  "seconds_per_section": 39.9,
+  "projection_corpus": {
+    "llm_calls": 16250,
+    "input": 27818892,
+    "output": 9057459,
+    "embed_calls": 50399,
+    "embed_tokens": 1237889,
+    "hours_sequential_at_current_speed": 28.1,
+    "note": "linear in sections; a lower bound, since the matching pass runs over the whole graph for every section and the graph grows"
+  },
+  "wukong_paper_build_for_comparison": {
+    "llm_calls": 4447,
+    "input": 6400000,
+    "output": 1100000,
+    "wall_time_min": 18,
+    "source": "paper/uda-nba/report/uda_nba_report.tex, tab:cost"
+  },
+  "graph": {
+    "entities": 619,
+    "distinct_labels": 49,
+    "top_labels": [
+      [
+        "Person",
+        196
+      ],
+      [
+        "Organization",
+        138
+      ],
+      [
+        "Event",
+        41
+      ],
+      [
+        "Location",
+        34
+      ],
+      [
+        "Publication",
+        21
+      ],
+      [
+        "Article",
+        20
+      ],
+      [
+        "Team",
+        19
+      ],
+      [
+        "Award",
+        16
+      ],
+      [
+        "Document",
+        13
+      ],
+      [
+        "Statistic",
+        13
+      ],
+      [
+        "Year",
+        8
+      ],
+      [
+        "Injury",
+        7
+      ]
+    ],
+    "relations": 1577,
+    "distinct_predicates": 358,
+    "predicates_used_once": 172,
+    "top_predicates": [
+      [
+        "played_for",
+        149
+      ],
+      [
+        "participated_in",
+        51
+      ],
+      [
+        "played_in",
+        48
+      ],
+      [
+        "defeated",
+        45
+      ],
+      [
+        "reported_for",
+        45
+      ],
+      [
+        "authored",
+        44
+      ],
+      [
+        "plays_for",
+        41
+      ],
+      [
+        "published_by",
+        33
+      ],
+      [
+        "selected_to",
+        31
+      ],
+      [
+        "competes_in",
+        28
+      ],
+      [
+        "attended",
+        27
+      ],
+      [
+        "signed_with",
+        26
+      ],
+      [
+        "won",
+        25
+      ],
+      [
+        "wrote_for",
+        25
+      ],
+      [
+        "located_in",
+        24
+      ]
+    ],
+    "person_to_organization_or_team_predicates": [
+      [
+        "played_for",
+        111
+      ],
+      [
+        "plays_for",
+        37
+      ],
+      [
+        "signed_with",
+        25
+      ],
+      [
+        "played_in",
+        16
+      ],
+      [
+        "attended",
+        15
+      ],
+      [
+        "wrote_for",
+        15
+      ],
+      [
+        "authored",
+        12
+      ],
+      [
+        "writes_about",
+        10
+      ],
+      [
+        "recognized_after",
+        9
+      ],
+      [
+        "coached_by",
+        9
+      ],
+      [
+        "recorded_achievement_against",
+        8
+      ],
+      [
+        "defeated",
+        7
+      ]
+    ]
+  }
+}

@@ -416,9 +416,23 @@ cambios; constructor `scripts/e10/itext2kg_build.py`): secciones de ~800 tokens 
 documento a documento, umbrales 0.7/0.7 por defecto, luna a esfuerzo bajo con salida estructurada por json_schema
 (la API rechaza function calling con esfuerzo de razonamiento para este modelo), embeddings text-embedding-3-small;
 procedencia reconstruida por diferencia del grafo porque la herramienta no guarda ninguna. Piloto de 3 artículos: 17
-llamadas, 23k/11k tokens, 95 entidades, 135 relaciones, 1 min por documento sin fallas. Construcción completa en
-curso (secuencial, ~3.5 h); se puntúa con las columnas sin esquema de la tabla 3, la cobertura del apéndice B y el
-recall de tres niveles de E7 (`scripts/e10/score_untyped_run.py`).
+llamadas, 23k/11k tokens, 95 entidades, 135 relaciones, 1 min por documento sin fallas. Construcción completa
+lanzada el 16 (se iba a puntuar con las columnas sin esquema de la tabla 3, la cobertura del apéndice B y el
+recall de tres niveles de E7, `scripts/e10/score_untyped_run.py`).
+
+**Hecho el 17 de diciembre: construcción completa detenida; se reporta la estimación.** La corrida del 16 quedó
+colgada un día (el notebook se durmió a las 17:07 y LangChain no pone timeout a las llamadas; arreglado en el
+constructor con timeouts por llamada y `caffeinate`). Retomada el 17, chocó con el límite de gasto del proyecto
+(subido por Sebastián) y se detuvo tras 12 de los 216 artículos al ver el costo: iText2KG hace unas 6.4 llamadas
+al LLM por sección de ~800 tokens y un matching contra todo el grafo en cada una, y el corpus tiene 2,539
+secciones (player/12 solo tiene 45: 30 min, ~200 llamadas). Con 12 artículos (60 secciones): 384 llamadas, 657k
+tokens de entrada, 214k de salida, 40 min. Proyección lineal al corpus (cota inferior, porque el matching se
+encarece con el grafo): ~16,250 llamadas, 27.8M de entrada, 9.1M de salida, más de 28 h secuenciales; Wukong en
+el paper: 4,447 llamadas, 6.4M/1.1M, 18 min (3.7x llamadas, 4.3x entrada, 8x salida). El grafo de 12 artículos:
+619 entidades con 49 etiquetas y 1,577 relaciones con 358 nombres de predicado (172 usados una vez; jugador-equipo
+aparece como played_for, plays_for y signed_with), más mucha metadata de los artículos (autores, medios). Decisión
+de Sebastián: no gastar más; en el rebuttal va la estimación y se ofrece la corrida completa upon acceptance. Todo
+en `paper/rebuttal/e10_academic_baselines/` (`itext2kg_partial/`, README con la cronología).
 ## 9. Los números borrados en la reseña de a5f6
 
 El texto pegado perdió las cifras. Son las del paper: Wukong solo ontología F1 corregido 0.27, prompting sin

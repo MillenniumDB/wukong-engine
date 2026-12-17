@@ -23,7 +23,8 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 | E6 | Error breakdown of the three ontology-only Text2KGBench builds | done | `e6_error_breakdown/e6_report_r{1,2,3}_primary.md` |
 | E7 | Query-usable recall of LightRAG, GraphRAG and KGGen (three levels) | done | `e7_strict_recall/README.md`, `strict_recall.txt`, `strict_recall_with_kggen.txt` |
 | E8 | Validation rejections by reason | done: Text2KGBench (9 builds), NBA small-model builds, and the paper's three NBA builds traced to the final graph | `e8_rejections/README.md` (paper builds), `e8_rejections/*.txt` |
-| E2, E5, E10, E11 | Facts and recounts without new runs | in the notes | `notes/` |
+| E5, E11 | Facts and recounts without new runs | in the notes | `notes/` |
+| E10 | KARMA and iText2KG as schema-free comparators: KARMA inspected, not runnable as released; iText2KG run as released on the paper's model, stopped after 12 of 216 articles, corpus cost projected (16,250 calls, 27.8M/9.1M tokens, 28 h vs Wukong's 4,447, 6.4M/1.1M, 18 min) | estimate only (decided Dec 17); full run offered upon acceptance | `e10_academic_baselines/README.md`, `itext2kg_pilot/`, `itext2kg_partial/` |
 | E1 | Neo4j GraphRAG and LlamaIndex given the XSchema's text (guidance, plus each chunk's article type), three builds each, with QA | done | `e1_guidance/README.md` (results by reviewer question), `e1_guidance/notes.md` (design, text-vs-execution matrix, incidents), `e1_guidance/results/` (Table 3 rows per build, QA per question and summary, paired-test inputs, costs), `e1_guidance/configs/` (effective prompts, frozen hashes) |
 | E2 | QA on the five ablation variants (s0–s3 new, s4 submitted), three builds each; same Cypher replayed on s3 and s4 graphs; reconciliation audit (effective policies, edges, splits, wrong values) | done | `e2_ablation/README.md`, `e2_ablation/notes.md`, `e2_ablation/results/` |
 | E9 | Held-out QA questions written without the gold tables, the benchmark's questions or the schema | done: 25 questions (selection approved), gold extracted from the articles with verified quotes, QA on Wukong and five typed baselines × 3 builds; gold checked against the benchmark's own tables (two errors found and corrected) | `e9_heldout/results/README.md`, `e9_heldout/gold/`, `selected.md` |
@@ -34,7 +35,7 @@ committed results. Raw builds (staging DBs, exports) are not in git; see "Not in
 `scripts/` has the exact code behind each file: `one_attempt.py` (E3), `score_wukong_run.py` (Table 3 row of a
 Wukong build, reusing `paper/uda-nba/nba_quality.py`), `e7_strict_recall.py` (E7, reusing `e1_analysis.py`),
 `rejections.py` (E8 from Text2KGBench run records), `rejections_db.sh` (E8 from a staging DB),
-`run_e4_mini_r2r3.sh` (E4 builds and QA), `e1/` (E1: `guidance.py` renders the XSchema text, `neo4j_guided_build.py`
+`run_e4_mini_r2r3.sh` (E4 builds and QA), `e10/` (E10: `itext2kg_build.py`, `itext2kg_partial_summary.py`, `score_untyped_run.py`), `e1/` (E1: `guidance.py` renders the XSchema text, `neo4j_guided_build.py`
 and `llamaindex_guided_build.py` wrap the unchanged `paper/uda-nba/baselines/*_build.py`, `quality.py` runs
 `nba_quality.py` with the new builds, `run_e1.sh` / `recover_e1.sh` the builds and QA), `e2/` (E2: `qa_variant.py` wraps `m1/sys_wukong.py`, `run_e2.sh`,
 `quality.py`, `reconciliation_audit.py`, `replay.py`, `qa_analysis.py`), `e8_paper_builds.py` (E8 on the paper's NBA builds, tracing

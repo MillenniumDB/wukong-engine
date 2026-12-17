@@ -1,0 +1,1684 @@
+{"ts": 1797451400.316281, "stage": "generate", "input": 1131, "cached": 1128, "output": 393, "reasoning": 41}
+{"ts": 1797451400.748151, "stage": "embed", "input": 38, "output": 0, "n": 31}
+{"ts": 1797451401.1372008, "stage": "embed", "input": 139, "output": 0, "n": 31}
+{"ts": 1797451412.654733, "stage": "generate", "input": 1900, "cached": 0, "output": 1358, "reasoning": 55}
+{"ts": 1797451413.111874, "stage": "embed", "input": 77, "output": 0, "n": 34}
+{"ts": 1797451414.422513, "stage": "generate", "input": 1610, "cached": 0, "output": 35, "reasoning": 18}
+{"ts": 1797451425.846085, "stage": "generate", "input": 2158, "cached": 0, "output": 1328, "reasoning": 143}
+{"ts": 1797451426.3088782, "stage": "embed", "input": 80, "output": 0, "n": 33}
+{"ts": 1797451430.503807, "stage": "generate", "input": 680, "cached": 0, "output": 315, "reasoning": 166}
+{"ts": 1797451431.117891, "stage": "embed", "input": 12, "output": 0, "n": 12}
+{"ts": 1797451431.4750102, "stage": "embed", "input": 53, "output": 0, "n": 12}
+{"ts": 1797451435.798451, "stage": "generate", "input": 1279, "cached": 0, "output": 384, "reasoning": 95}
+{"ts": 1797451436.09985, "stage": "embed", "input": 17, "output": 0, "n": 7}
+{"ts": 1797451438.993423, "stage": "generate", "input": 1211, "cached": 0, "output": 185, "reasoning": 168}
+{"ts": 1797451445.691204, "stage": "generate", "input": 1348, "cached": 0, "output": 540, "reasoning": 297}
+{"ts": 1797451446.040621, "stage": "embed", "input": 11, "output": 0, "n": 6}
+{"ts": 1797451449.454815, "stage": "generate", "input": 1166, "cached": 0, "output": 210, "reasoning": 193}
+{"ts": 1797451453.071601, "stage": "generate", "input": 836, "cached": 0, "output": 317, "reasoning": 35}
+{"ts": 1797451453.5056908, "stage": "embed", "input": 26, "output": 0, "n": 26}
+{"ts": 1797451453.904089, "stage": "embed", "input": 112, "output": 0, "n": 26}
+{"ts": 1797451463.530111, "stage": "generate", "input": 1544, "cached": 0, "output": 1060, "reasoning": 122}
+{"ts": 1797451463.972162, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451464.301795, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451464.644479, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451464.995696, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451465.322679, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451465.642154, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451465.962911, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451466.303096, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451466.687074, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451467.012738, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451467.358186, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451467.681259, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451468.04799, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451468.361375, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451468.72705, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451469.123699, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451469.4308019, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451469.796124, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451470.1046028, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451470.466532, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451470.828148, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451471.130056, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451471.472051, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451471.803576, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451472.142621, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451472.4436, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451472.821007, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451473.155896, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451473.497998, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451473.7950919, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451474.142991, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451474.4284658, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451474.7881951, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451475.138442, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451475.490363, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451475.806981, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451476.168749, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451476.528359, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451476.849115, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451477.180351, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451477.474858, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451477.756289, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451478.109822, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451478.4347782, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451478.940095, "stage": "embed", "input": 54, "output": 0, "n": 23}
+{"ts": 1797451481.211343, "stage": "generate", "input": 1320, "cached": 0, "output": 91, "reasoning": 74}
+{"ts": 1797451490.9673338, "stage": "generate", "input": 1736, "cached": 0, "output": 1073, "reasoning": 150}
+{"ts": 1797451491.4216478, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451491.808789, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451492.171844, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451492.540637, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451493.013335, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451493.46721, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451493.877324, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451494.187108, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451494.570173, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451494.895564, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451495.2685041, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451495.6076071, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451495.928614, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451496.337078, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451496.671863, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451497.0531158, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451497.360147, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451497.6537988, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451497.971989, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451498.281609, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451498.752573, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451499.1179142, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451499.4396732, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451499.747804, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451500.043731, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451500.475668, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451500.788258, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451501.123222, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451501.478761, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451501.7811031, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451502.100241, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451502.439429, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451502.736396, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451503.154489, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451503.518369, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451503.883712, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451504.2285912, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451504.5266318, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451504.857148, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451505.186059, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451505.658709, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451505.985209, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451506.290087, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451506.686639, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451507.00963, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451507.38626, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451507.734109, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451508.043276, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451508.458101, "stage": "embed", "input": 59, "output": 0, "n": 25}
+{"ts": 1797451512.69414, "stage": "generate", "input": 927, "cached": 0, "output": 367, "reasoning": 32}
+{"ts": 1797451513.058572, "stage": "embed", "input": 29, "output": 0, "n": 29}
+{"ts": 1797451513.389905, "stage": "embed", "input": 131, "output": 0, "n": 29}
+{"ts": 1797451523.579637, "stage": "generate", "input": 1662, "cached": 0, "output": 1211, "reasoning": 130}
+{"ts": 1797451524.046824, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451524.5870998, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451525.059572, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451525.4364002, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451525.8254368, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451526.193194, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451526.560155, "stage": "embed", "input": 75, "output": 0, "n": 29}
+{"ts": 1797451530.025701, "stage": "generate", "input": 1418, "cached": 0, "output": 55, "reasoning": 38}
+{"ts": 1797451539.992407, "stage": "generate", "input": 1883, "cached": 0, "output": 1198, "reasoning": 87}
+{"ts": 1797451540.459139, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451540.879898, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451541.308467, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451541.696946, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451542.107279, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451542.4055219, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451542.7223601, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451542.9995258, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451543.416639, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797451543.789214, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451544.0919838, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451544.440017, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451544.799689, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451545.1162171, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451545.399542, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451545.796569, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451546.117564, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451546.458783, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451546.88897, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451547.213996, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451547.539692, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451547.867286, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451548.2522318, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451548.5786119, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451548.937238, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451549.274393, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451549.617553, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451549.981189, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451550.299038, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451550.659445, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451551.1157901, "stage": "embed", "input": 77, "output": 0, "n": 29}
+{"ts": 1797451552.968093, "stage": "generate", "input": 1405, "cached": 0, "output": 37, "reasoning": 20}
+{"ts": 1797451555.857625, "stage": "generate", "input": 511, "cached": 0, "output": 167, "reasoning": 36}
+{"ts": 1797451556.241782, "stage": "embed", "input": 10, "output": 0, "n": 10}
+{"ts": 1797451556.638023, "stage": "embed", "input": 47, "output": 0, "n": 10}
+{"ts": 1797451563.5163252, "stage": "generate", "input": 1095, "cached": 0, "output": 696, "reasoning": 239}
+{"ts": 1797451563.919014, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451564.328615, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451564.655023, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451564.97282, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451565.31131, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451565.649516, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451565.9553988, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451566.377247, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451566.692797, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451566.995157, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451567.3198369, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451567.614463, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451568.015641, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451568.421081, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451568.834709, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451569.1433332, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451569.5503712, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451569.845205, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451570.195223, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451570.496746, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451570.904188, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451571.194825, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451571.8557818, "stage": "embed", "input": 37, "output": 0, "n": 12}
+{"ts": 1797451577.539903, "stage": "generate", "input": 1065, "cached": 0, "output": 508, "reasoning": 50}
+{"ts": 1797451577.958099, "stage": "embed", "input": 44, "output": 0, "n": 44}
+{"ts": 1797451578.366409, "stage": "embed", "input": 150, "output": 0, "n": 44}
+{"ts": 1797451588.1085901, "stage": "generate", "input": 1887, "cached": 0, "output": 1114, "reasoning": 24}
+{"ts": 1797451588.7003698, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451588.994796, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451589.438907, "stage": "embed", "input": 86, "output": 0, "n": 32}
+{"ts": 1797451592.0901492, "stage": "generate", "input": 1670, "cached": 0, "output": 138, "reasoning": 121}
+{"ts": 1797451603.7283719, "stage": "generate", "input": 2211, "cached": 0, "output": 1378, "reasoning": 61}
+{"ts": 1797451604.146355, "stage": "embed", "input": 129, "output": 0, "n": 38}
+{"ts": 1797451608.848608, "stage": "generate", "input": 1586, "cached": 0, "output": 292, "reasoning": 275}
+{"ts": 1797451613.3143969, "stage": "generate", "input": 733, "cached": 0, "output": 439, "reasoning": 48}
+{"ts": 1797451613.7568262, "stage": "embed", "input": 46, "output": 0, "n": 33}
+{"ts": 1797451614.143934, "stage": "embed", "input": 150, "output": 0, "n": 33}
+{"ts": 1797451623.523885, "stage": "generate", "input": 1521, "cached": 0, "output": 953, "reasoning": 152}
+{"ts": 1797451624.046039, "stage": "embed", "input": 57, "output": 0, "n": 21}
+{"ts": 1797451630.049408, "stage": "generate", "input": 1371, "cached": 0, "output": 429, "reasoning": 371}
+{"ts": 1797451630.4411268, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451639.932105, "stage": "generate", "input": 1749, "cached": 0, "output": 940, "reasoning": 206}
+{"ts": 1797451640.3350668, "stage": "embed", "input": 56, "output": 0, "n": 19}
+{"ts": 1797451645.23137, "stage": "generate", "input": 1388, "cached": 0, "output": 429, "reasoning": 102}
+{"ts": 1797451645.54774, "stage": "embed", "input": 53, "output": 0, "n": 8}
+{"ts": 1797451651.221993, "stage": "generate", "input": 1090, "cached": 0, "output": 560, "reasoning": 54}
+{"ts": 1797451651.654094, "stage": "embed", "input": 50, "output": 0, "n": 46}
+{"ts": 1797451652.0962172, "stage": "embed", "input": 193, "output": 0, "n": 46}
+{"ts": 1797451662.731276, "stage": "generate", "input": 1950, "cached": 0, "output": 1149, "reasoning": 112}
+{"ts": 1797451663.2075572, "stage": "embed", "input": 116, "output": 0, "n": 29}
+{"ts": 1797451667.213551, "stage": "generate", "input": 1829, "cached": 0, "output": 244, "reasoning": 227}
+{"ts": 1797451692.28624, "stage": "generate", "input": 2314, "cached": 0, "output": 1296, "reasoning": 39}
+{"ts": 1797451692.6851048, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797451693.22863, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451693.698894, "stage": "embed", "input": 175, "output": 0, "n": 34}
+{"ts": 1797451699.550833, "stage": "generate", "input": 1752, "cached": 0, "output": 428, "reasoning": 375}
+{"ts": 1797451700.022275, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451700.317714, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797451700.682715, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451708.998215, "stage": "generate", "input": 805, "cached": 0, "output": 323, "reasoning": 40}
+{"ts": 1797451709.41397, "stage": "embed", "input": 24, "output": 0, "n": 24}
+{"ts": 1797451709.846199, "stage": "embed", "input": 109, "output": 0, "n": 24}
+{"ts": 1797451718.651465, "stage": "generate", "input": 1502, "cached": 0, "output": 981, "reasoning": 92}
+{"ts": 1797451719.174182, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451719.5288022, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451719.884428, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451720.212615, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451720.547312, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451720.834982, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451721.207405, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451721.618816, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451721.955898, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451722.284516, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451722.639759, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451723.0494258, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451723.361352, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451723.7696, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451724.175766, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451724.4472818, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451724.7619588, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451725.047486, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451725.365435, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451725.7125728, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451726.008273, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451726.4292, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451726.832593, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451727.1758552, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451727.4770272, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797451727.766932, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451728.048788, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451728.371594, "stage": "embed", "input": 11, "output": 0, "n": 1}
+{"ts": 1797451728.688116, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451729.030165, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797451729.365463, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451729.6432981, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451729.9201448, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451730.231518, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451730.557106, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451731.408362, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451731.753113, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797451732.109699, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797451732.4462578, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797451732.7800472, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797451733.296211, "stage": "embed", "input": 62, "output": 0, "n": 21}
+{"ts": 1797451792.421249, "stage": "generate", "input": 1293, "cached": 0, "output": 199, "reasoning": 182}
+{"ts": 1797451801.081279, "stage": "generate", "input": 1681, "cached": 0, "output": 934, "reasoning": 48}
+{"ts": 1797451801.605344, "stage": "embed", "input": 73, "output": 0, "n": 24}
+{"ts": 1797451806.8998709, "stage": "generate", "input": 1111, "cached": 0, "output": 368, "reasoning": 134}
+{"ts": 1797451807.582788, "stage": "embed", "input": 22, "output": 0, "n": 21}
+{"ts": 1797451808.012287, "stage": "embed", "input": 78, "output": 0, "n": 21}
+{"ts": 1797537497.3701088, "stage": "generate", "input": 1111, "cached": 0, "output": 477, "reasoning": 40}
+{"ts": 1797537498.835847, "stage": "embed", "input": 38, "output": 0, "n": 36}
+{"ts": 1797537499.9423192, "stage": "embed", "input": 180, "output": 0, "n": 36}
+{"ts": 1797537510.984542, "stage": "generate", "input": 1924, "cached": 0, "output": 1258, "reasoning": 22}
+{"ts": 1797537511.871147, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537512.190782, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537512.901637, "stage": "embed", "input": 96, "output": 0, "n": 34}
+{"ts": 1797537514.801999, "stage": "generate", "input": 1603, "cached": 0, "output": 61, "reasoning": 44}
+{"ts": 1797537526.3300228, "stage": "generate", "input": 2233, "cached": 0, "output": 1333, "reasoning": 26}
+{"ts": 1797537526.6684978, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537527.055674, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537527.374923, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537527.744286, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537528.246651, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537528.8508842, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537529.236875, "stage": "embed", "input": 99, "output": 0, "n": 36}
+{"ts": 1797537530.989007, "stage": "generate", "input": 1588, "cached": 0, "output": 37, "reasoning": 20}
+{"ts": 1797537533.866852, "stage": "generate", "input": 892, "cached": 0, "output": 221, "reasoning": 44}
+{"ts": 1797537534.524977, "stage": "embed", "input": 16, "output": 0, "n": 16}
+{"ts": 1797537534.91109, "stage": "embed", "input": 57, "output": 0, "n": 16}
+{"ts": 1797537540.1965702, "stage": "generate", "input": 1513, "cached": 0, "output": 482, "reasoning": 108}
+{"ts": 1797537540.612243, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537540.9247591, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537541.581057, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537541.900649, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537542.282319, "stage": "embed", "input": 35, "output": 0, "n": 10}
+{"ts": 1797537544.113643, "stage": "generate", "input": 1403, "cached": 0, "output": 75, "reasoning": 58}
+{"ts": 1797537549.491256, "stage": "generate", "input": 1608, "cached": 0, "output": 454, "reasoning": 96}
+{"ts": 1797537550.127137, "stage": "embed", "input": 26, "output": 0, "n": 10}
+{"ts": 1797537551.583364, "stage": "generate", "input": 1403, "cached": 1400, "output": 58, "reasoning": 41}
+{"ts": 1797537559.20351, "stage": "generate", "input": 646, "cached": 0, "output": 350, "reasoning": 52}
+{"ts": 1797537559.695938, "stage": "embed", "input": 28, "output": 0, "n": 26}
+{"ts": 1797537560.107695, "stage": "embed", "input": 113, "output": 0, "n": 26}
+{"ts": 1797537569.251116, "stage": "generate", "input": 1365, "cached": 0, "output": 966, "reasoning": 60}
+{"ts": 1797537569.623728, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537570.2472682, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537570.5920691, "stage": "embed", "input": 63, "output": 0, "n": 24}
+{"ts": 1797537571.827518, "stage": "generate", "input": 1120, "cached": 0, "output": 36, "reasoning": 19}
+{"ts": 1797537581.020778, "stage": "generate", "input": 1567, "cached": 0, "output": 1034, "reasoning": 84}
+{"ts": 1797537581.406903, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537581.727836, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537582.132705, "stage": "embed", "input": 67, "output": 0, "n": 25}
+{"ts": 1797537588.402847, "stage": "generate", "input": 961, "cached": 0, "output": 528, "reasoning": 37}
+{"ts": 1797537588.851947, "stage": "embed", "input": 43, "output": 0, "n": 43}
+{"ts": 1797537589.301836, "stage": "embed", "input": 188, "output": 0, "n": 43}
+{"ts": 1797537601.262748, "stage": "generate", "input": 1812, "cached": 0, "output": 1373, "reasoning": 149}
+{"ts": 1797537601.708904, "stage": "embed", "input": 83, "output": 0, "n": 33}
+{"ts": 1797537605.56591, "stage": "generate", "input": 1561, "cached": 0, "output": 247, "reasoning": 200}
+{"ts": 1797537605.897981, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537619.575344, "stage": "generate", "input": 2138, "cached": 0, "output": 1555, "reasoning": 142}
+{"ts": 1797537619.991346, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537620.292737, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797537620.694761, "stage": "embed", "input": 87, "output": 0, "n": 39}
+{"ts": 1797537623.5768871, "stage": "generate", "input": 1477, "cached": 0, "output": 150, "reasoning": 68}
+{"ts": 1797537623.981013, "stage": "embed", "input": 4, "output": 0, "n": 2}
+{"ts": 1797537631.099075, "stage": "generate", "input": 574, "cached": 0, "output": 346, "reasoning": 60}
+{"ts": 1797537631.5240672, "stage": "embed", "input": 25, "output": 0, "n": 24}
+{"ts": 1797537631.909909, "stage": "embed", "input": 113, "output": 0, "n": 24}
+{"ts": 1797537641.4295318, "stage": "generate", "input": 1282, "cached": 0, "output": 912, "reasoning": 69}
+{"ts": 1797537641.785769, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537642.109666, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537642.5726342, "stage": "embed", "input": 50, "output": 0, "n": 23}
+{"ts": 1797537646.900797, "stage": "generate", "input": 600, "cached": 0, "output": 257, "reasoning": 30}
+{"ts": 1797537647.300761, "stage": "embed", "input": 21, "output": 0, "n": 21}
+{"ts": 1797537647.640956, "stage": "embed", "input": 71, "output": 0, "n": 21}
+{"ts": 1797537657.0497768, "stage": "generate", "input": 1254, "cached": 0, "output": 976, "reasoning": 77}
+{"ts": 1797537657.654451, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537658.05541, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537658.394177, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537658.680353, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537659.027541, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537659.3892832, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537659.720543, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537660.062929, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537660.4675908, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537660.7909892, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537661.123054, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537661.840637, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537662.155479, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537662.442482, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537662.810174, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797537663.145761, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797537663.454237, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537663.846362, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537664.1935492, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537664.4905138, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537664.8047109, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537665.1547809, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537665.479241, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537665.7999601, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537666.2762399, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537666.637273, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537667.072839, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537667.397598, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537667.799325, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537668.1136131, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537668.503488, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537668.807078, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537669.1601448, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537669.462622, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537669.776486, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537670.0723488, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537670.367508, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537670.7074728, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537671.0250602, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537671.521069, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537671.8535948, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537672.2825348, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537672.574765, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537672.902604, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797537673.252199, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537673.603256, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537673.947516, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537674.2791722, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537674.585855, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537674.939339, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537675.289666, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537675.576183, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537675.935638, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537676.2702012, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537676.58988, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537676.97854, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537677.331718, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537677.630591, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537678.029189, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537678.319423, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537678.7239559, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537679.033097, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537679.478806, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537679.804998, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537680.737217, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537681.1053529, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537681.6009579, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537681.929322, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537682.236096, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537682.61498, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537682.937263, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537683.2290602, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537683.540949, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537683.88062, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537684.297529, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537684.64976, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537685.008905, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537685.331964, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537685.913208, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537686.801342, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537687.2504342, "stage": "embed", "input": 43, "output": 0, "n": 20}
+{"ts": 1797537688.8379362, "stage": "generate", "input": 1073, "cached": 0, "output": 37, "reasoning": 20}
+{"ts": 1797537698.598403, "stage": "generate", "input": 1387, "cached": 0, "output": 980, "reasoning": 124}
+{"ts": 1797537699.001458, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537699.361973, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537699.715412, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537700.059896, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537700.4467142, "stage": "embed", "input": 52, "output": 0, "n": 23}
+{"ts": 1797537706.904483, "stage": "generate", "input": 1150, "cached": 0, "output": 506, "reasoning": 40}
+{"ts": 1797537707.381344, "stage": "embed", "input": 39, "output": 0, "n": 39}
+{"ts": 1797537707.779215, "stage": "embed", "input": 205, "output": 0, "n": 39}
+{"ts": 1797537720.399766, "stage": "generate", "input": 1993, "cached": 0, "output": 1439, "reasoning": 80}
+{"ts": 1797537721.11786, "stage": "embed", "input": 86, "output": 0, "n": 37}
+{"ts": 1797537722.946959, "stage": "generate", "input": 1623, "cached": 0, "output": 36, "reasoning": 19}
+{"ts": 1797537736.143581, "stage": "generate", "input": 2333, "cached": 0, "output": 1538, "reasoning": 139}
+{"ts": 1797537736.652663, "stage": "embed", "input": 94, "output": 0, "n": 38}
+{"ts": 1797537740.692817, "stage": "generate", "input": 1120, "cached": 0, "output": 428, "reasoning": 35}
+{"ts": 1797537741.11182, "stage": "embed", "input": 39, "output": 0, "n": 35}
+{"ts": 1797537741.532783, "stage": "embed", "input": 156, "output": 0, "n": 35}
+{"ts": 1797537751.353545, "stage": "generate", "input": 1916, "cached": 0, "output": 1025, "reasoning": 69}
+{"ts": 1797537751.854315, "stage": "embed", "input": 65, "output": 0, "n": 26}
+{"ts": 1797537754.34162, "stage": "generate", "input": 1704, "cached": 0, "output": 168, "reasoning": 112}
+{"ts": 1797537754.659578, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537763.911077, "stage": "generate", "input": 2165, "cached": 0, "output": 1011, "reasoning": 26}
+{"ts": 1797537764.262005, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537764.54005, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537764.941161, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537765.422797, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537765.9072928, "stage": "embed", "input": 82, "output": 0, "n": 28}
+{"ts": 1797537771.1773708, "stage": "generate", "input": 1657, "cached": 0, "output": 285, "reasoning": 229}
+{"ts": 1797537771.572644, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797537777.634253, "stage": "generate", "input": 1155, "cached": 0, "output": 600, "reasoning": 37}
+{"ts": 1797537778.069338, "stage": "embed", "input": 46, "output": 0, "n": 46}
+{"ts": 1797537778.471106, "stage": "embed", "input": 248, "output": 0, "n": 46}
+{"ts": 1797537788.352344, "stage": "generate", "input": 2064, "cached": 0, "output": 943, "reasoning": 139}
+{"ts": 1797537788.852433, "stage": "embed", "input": 121, "output": 0, "n": 20}
+{"ts": 1797537795.559083, "stage": "generate", "input": 2065, "cached": 0, "output": 436, "reasoning": 419}
+{"ts": 1797537810.3784919, "stage": "generate", "input": 2477, "cached": 0, "output": 1494, "reasoning": 175}
+{"ts": 1797537810.850763, "stage": "embed", "input": 160, "output": 0, "n": 34}
+{"ts": 1797537813.7423701, "stage": "generate", "input": 1801, "cached": 0, "output": 117, "reasoning": 100}
+{"ts": 1797537820.255357, "stage": "generate", "input": 1078, "cached": 0, "output": 617, "reasoning": 74}
+{"ts": 1797537820.905083, "stage": "embed", "input": 43, "output": 0, "n": 43}
+{"ts": 1797537821.297817, "stage": "embed", "input": 246, "output": 0, "n": 43}
+{"ts": 1797537830.894072, "stage": "generate", "input": 1983, "cached": 0, "output": 884, "reasoning": 181}
+{"ts": 1797537831.3497531, "stage": "embed", "input": 38, "output": 0, "n": 19}
+{"ts": 1797537835.332476, "stage": "generate", "input": 1802, "cached": 0, "output": 209, "reasoning": 192}
+{"ts": 1797537844.145396, "stage": "generate", "input": 2389, "cached": 0, "output": 900, "reasoning": 152}
+{"ts": 1797537844.677852, "stage": "embed", "input": 45, "output": 0, "n": 20}
+{"ts": 1797537846.925601, "stage": "generate", "input": 1802, "cached": 0, "output": 101, "reasoning": 84}
+{"ts": 1797537853.108907, "stage": "generate", "input": 1143, "cached": 0, "output": 570, "reasoning": 105}
+{"ts": 1797537853.637378, "stage": "embed", "input": 42, "output": 0, "n": 40}
+{"ts": 1797537854.147058, "stage": "embed", "input": 183, "output": 0, "n": 40}
+{"ts": 1797537865.630335, "stage": "generate", "input": 1994, "cached": 0, "output": 1076, "reasoning": 261}
+{"ts": 1797537866.133753, "stage": "embed", "input": 88, "output": 0, "n": 21}
+{"ts": 1797537868.511853, "stage": "generate", "input": 1860, "cached": 0, "output": 111, "reasoning": 94}
+{"ts": 1797537880.2037172, "stage": "generate", "input": 2344, "cached": 0, "output": 1252, "reasoning": 121}
+{"ts": 1797537880.663596, "stage": "embed", "input": 176, "output": 0, "n": 28}
+{"ts": 1797537883.530973, "stage": "generate", "input": 1845, "cached": 0, "output": 154, "reasoning": 137}
+{"ts": 1797537890.183945, "stage": "generate", "input": 1148, "cached": 0, "output": 558, "reasoning": 30}
+{"ts": 1797537890.6775832, "stage": "embed", "input": 50, "output": 0, "n": 45}
+{"ts": 1797537891.407426, "stage": "embed", "input": 219, "output": 0, "n": 45}
+{"ts": 1797537903.170505, "stage": "generate", "input": 2057, "cached": 0, "output": 1388, "reasoning": 48}
+{"ts": 1797537903.561962, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537903.957526, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537904.616535, "stage": "embed", "input": 140, "output": 0, "n": 35}
+{"ts": 1797537907.626813, "stage": "generate", "input": 1788, "cached": 0, "output": 150, "reasoning": 133}
+{"ts": 1797537918.1332579, "stage": "generate", "input": 2469, "cached": 0, "output": 1239, "reasoning": 62}
+{"ts": 1797537918.534266, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537918.855551, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537919.290058, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537919.6282618, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537919.9547951, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797537920.2915251, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537920.737292, "stage": "embed", "input": 111, "output": 0, "n": 33}
+{"ts": 1797537924.5251899, "stage": "generate", "input": 1790, "cached": 0, "output": 222, "reasoning": 205}
+{"ts": 1797537930.92353, "stage": "generate", "input": 1152, "cached": 0, "output": 411, "reasoning": 104}
+{"ts": 1797537931.392447, "stage": "embed", "input": 29, "output": 0, "n": 29}
+{"ts": 1797537931.856603, "stage": "embed", "input": 99, "output": 0, "n": 29}
+{"ts": 1797537937.610749, "stage": "generate", "input": 1873, "cached": 0, "output": 568, "reasoning": 86}
+{"ts": 1797537938.019563, "stage": "embed", "input": 36, "output": 0, "n": 13}
+{"ts": 1797537942.1017962, "stage": "generate", "input": 1764, "cached": 0, "output": 310, "reasoning": 226}
+{"ts": 1797537942.4539661, "stage": "embed", "input": 6, "output": 0, "n": 2}
+{"ts": 1797537948.8365388, "stage": "generate", "input": 2040, "cached": 0, "output": 540, "reasoning": 90}
+{"ts": 1797537949.3916092, "stage": "embed", "input": 33, "output": 0, "n": 13}
+{"ts": 1797537952.111846, "stage": "generate", "input": 1768, "cached": 0, "output": 144, "reasoning": 127}
+{"ts": 1797537957.956195, "stage": "generate", "input": 1148, "cached": 0, "output": 532, "reasoning": 49}
+{"ts": 1797537958.654489, "stage": "embed", "input": 45, "output": 0, "n": 41}
+{"ts": 1797537959.0437682, "stage": "embed", "input": 207, "output": 0, "n": 41}
+{"ts": 1797537969.258479, "stage": "generate", "input": 2023, "cached": 0, "output": 1082, "reasoning": 82}
+{"ts": 1797537969.650072, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537970.061267, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537970.4775171, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537970.800152, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537971.113665, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797537971.392297, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537971.783402, "stage": "embed", "input": 113, "output": 0, "n": 25}
+{"ts": 1797537974.026585, "stage": "generate", "input": 1804, "cached": 0, "output": 110, "reasoning": 93}
+{"ts": 1797537983.680982, "stage": "generate", "input": 2397, "cached": 0, "output": 1205, "reasoning": 92}
+{"ts": 1797537984.10866, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797537984.437063, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797537984.863886, "stage": "embed", "input": 129, "output": 0, "n": 28}
+{"ts": 1797537986.846658, "stage": "generate", "input": 1776, "cached": 0, "output": 90, "reasoning": 73}
+{"ts": 1797537992.4197912, "stage": "generate", "input": 1152, "cached": 0, "output": 328, "reasoning": 65}
+{"ts": 1797537992.94634, "stage": "embed", "input": 23, "output": 0, "n": 23}
+{"ts": 1797537993.3221262, "stage": "embed", "input": 102, "output": 0, "n": 23}
+{"ts": 1797538000.115746, "stage": "generate", "input": 1843, "cached": 0, "output": 593, "reasoning": 212}
+{"ts": 1797538000.499347, "stage": "embed", "input": 33, "output": 0, "n": 10}
+{"ts": 1797538002.813445, "stage": "generate", "input": 1790, "cached": 0, "output": 139, "reasoning": 122}
+{"ts": 1797538008.784003, "stage": "generate", "input": 2015, "cached": 0, "output": 548, "reasoning": 169}
+{"ts": 1797538009.27903, "stage": "embed", "input": 33, "output": 0, "n": 10}
+{"ts": 1797538010.842113, "stage": "generate", "input": 1794, "cached": 0, "output": 64, "reasoning": 47}
+{"ts": 1797538015.880793, "stage": "generate", "input": 1141, "cached": 0, "output": 425, "reasoning": 50}
+{"ts": 1797538016.285631, "stage": "embed", "input": 34, "output": 0, "n": 31}
+{"ts": 1797538016.699193, "stage": "embed", "input": 155, "output": 0, "n": 31}
+{"ts": 1797538024.5068228, "stage": "generate", "input": 1905, "cached": 0, "output": 714, "reasoning": 137}
+{"ts": 1797538024.906156, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538025.230447, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538025.602782, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538025.91536, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797538026.625386, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538027.314116, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538027.6524942, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538028.029224, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797538028.734723, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538029.1581068, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538029.440494, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538029.985091, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538030.36186, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538030.6610088, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538031.059289, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538031.440574, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538031.787333, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538032.081065, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538032.465096, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538032.765891, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797538033.0875158, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538033.396283, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538033.834969, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538034.131947, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538034.467144, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538034.9067678, "stage": "embed", "input": 9, "output": 0, "n": 1}
+{"ts": 1797538035.266855, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538035.844859, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797538036.205377, "stage": "embed", "input": 60, "output": 0, "n": 15}
+{"ts": 1797538038.2641191, "stage": "generate", "input": 1861, "cached": 0, "output": 87, "reasoning": 70}
+{"ts": 1797538045.337889, "stage": "generate", "input": 2158, "cached": 0, "output": 805, "reasoning": 140}
+{"ts": 1797538045.736186, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797538046.1155999, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538046.572992, "stage": "embed", "input": 79, "output": 0, "n": 17}
+{"ts": 1797538048.1904378, "stage": "generate", "input": 1861, "cached": 1858, "output": 59, "reasoning": 42}
+{"ts": 1797538054.200872, "stage": "generate", "input": 1136, "cached": 0, "output": 389, "reasoning": 62}
+{"ts": 1797538054.598944, "stage": "embed", "input": 28, "output": 0, "n": 28}
+{"ts": 1797538054.944569, "stage": "embed", "input": 134, "output": 0, "n": 28}
+{"ts": 1797538061.518326, "stage": "generate", "input": 1872, "cached": 0, "output": 689, "reasoning": 110}
+{"ts": 1797538061.880959, "stage": "embed", "input": 52, "output": 0, "n": 15}
+{"ts": 1797538063.622594, "stage": "generate", "input": 1791, "cached": 0, "output": 89, "reasoning": 72}
+{"ts": 1797538069.915054, "stage": "generate", "input": 2094, "cached": 0, "output": 707, "reasoning": 73}
+{"ts": 1797538070.292586, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538070.654363, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538071.0402, "stage": "embed", "input": 47, "output": 0, "n": 17}
+{"ts": 1797538072.8648791, "stage": "generate", "input": 1763, "cached": 0, "output": 73, "reasoning": 56}
+{"ts": 1797538077.4995809, "stage": "generate", "input": 1146, "cached": 0, "output": 297, "reasoning": 78}
+{"ts": 1797538077.8937652, "stage": "embed", "input": 21, "output": 0, "n": 19}
+{"ts": 1797538078.245916, "stage": "embed", "input": 83, "output": 0, "n": 19}
+{"ts": 1797538084.84171, "stage": "generate", "input": 1801, "cached": 0, "output": 571, "reasoning": 148}
+{"ts": 1797538085.22443, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538085.610695, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538085.917004, "stage": "embed", "input": 34, "output": 0, "n": 11}
+{"ts": 1797538087.69661, "stage": "generate", "input": 1763, "cached": 0, "output": 57, "reasoning": 40}
+{"ts": 1797538092.994879, "stage": "generate", "input": 1933, "cached": 0, "output": 515, "reasoning": 96}
+{"ts": 1797538093.3515148, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538093.639773, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797538093.9930801, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797538094.2804108, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538094.6304011, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797538094.9038332, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538095.241976, "stage": "embed", "input": 39, "output": 0, "n": 11}
+{"ts": 1797538096.864612, "stage": "generate", "input": 1714, "cached": 0, "output": 61, "reasoning": 44}
+{"ts": 1797538101.185032, "stage": "generate", "input": 1157, "cached": 0, "output": 389, "reasoning": 41}
+{"ts": 1797538101.581255, "stage": "embed", "input": 33, "output": 0, "n": 30}
+{"ts": 1797538101.965056, "stage": "embed", "input": 143, "output": 0, "n": 30}
+{"ts": 1797538108.194548, "stage": "generate", "input": 1917, "cached": 0, "output": 614, "reasoning": 89}
+{"ts": 1797538108.556751, "stage": "embed", "input": 38, "output": 0, "n": 14}
+{"ts": 1797538110.703388, "stage": "generate", "input": 1830, "cached": 0, "output": 110, "reasoning": 93}
+{"ts": 1797538118.432321, "stage": "generate", "input": 2165, "cached": 0, "output": 727, "reasoning": 238}
+{"ts": 1797538118.913873, "stage": "embed", "input": 36, "output": 0, "n": 13}
+{"ts": 1797538120.726107, "stage": "generate", "input": 1830, "cached": 1827, "output": 79, "reasoning": 62}
+{"ts": 1797538126.760333, "stage": "generate", "input": 1150, "cached": 0, "output": 462, "reasoning": 53}
+{"ts": 1797538127.374568, "stage": "embed", "input": 35, "output": 0, "n": 33}
+{"ts": 1797538127.7706418, "stage": "embed", "input": 191, "output": 0, "n": 33}
+{"ts": 1797538135.6405802, "stage": "generate", "input": 1949, "cached": 0, "output": 831, "reasoning": 112}
+{"ts": 1797538136.0158238, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538136.333503, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538136.686037, "stage": "embed", "input": 52, "output": 0, "n": 19}
+{"ts": 1797538142.707596, "stage": "generate", "input": 1798, "cached": 0, "output": 467, "reasoning": 371}
+{"ts": 1797538143.150399, "stage": "embed", "input": 4, "output": 0, "n": 2}
+{"ts": 1797538152.715949, "stage": "generate", "input": 2155, "cached": 0, "output": 1083, "reasoning": 234}
+{"ts": 1797538153.092232, "stage": "embed", "input": 49, "output": 0, "n": 23}
+{"ts": 1797538155.605, "stage": "generate", "input": 1762, "cached": 0, "output": 126, "reasoning": 109}
+{"ts": 1797538160.977692, "stage": "generate", "input": 1153, "cached": 0, "output": 323, "reasoning": 65}
+{"ts": 1797538161.392046, "stage": "embed", "input": 26, "output": 0, "n": 23}
+{"ts": 1797538161.8541892, "stage": "embed", "input": 99, "output": 0, "n": 23}
+{"ts": 1797538167.4169931, "stage": "generate", "input": 1844, "cached": 0, "output": 462, "reasoning": 123}
+{"ts": 1797538167.992672, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538168.544565, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538168.8896892, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538169.18476, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538169.498592, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538169.886501, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538170.207167, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538170.510965, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538171.087615, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538171.366598, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538171.933475, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538172.300817, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538172.650862, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538173.07038, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538173.363452, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538173.675811, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538174.084683, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538174.376362, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797538174.803607, "stage": "embed", "input": 25, "output": 0, "n": 9}
+{"ts": 1797538178.1825411, "stage": "generate", "input": 1810, "cached": 0, "output": 225, "reasoning": 208}
+{"ts": 1797538185.92892, "stage": "generate", "input": 2016, "cached": 0, "output": 765, "reasoning": 270}
+{"ts": 1797538186.325599, "stage": "embed", "input": 46, "output": 0, "n": 13}
+{"ts": 1797538188.89729, "stage": "generate", "input": 1736, "cached": 0, "output": 126, "reasoning": 109}
+{"ts": 1797538194.253988, "stage": "generate", "input": 1142, "cached": 0, "output": 371, "reasoning": 54}
+{"ts": 1797538194.9812741, "stage": "embed", "input": 27, "output": 0, "n": 27}
+{"ts": 1797538195.403135, "stage": "embed", "input": 132, "output": 0, "n": 27}
+{"ts": 1797538202.2441149, "stage": "generate", "input": 1873, "cached": 0, "output": 578, "reasoning": 84}
+{"ts": 1797538202.6548212, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538203.0637188, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538203.539665, "stage": "embed", "input": 44, "output": 0, "n": 13}
+{"ts": 1797538205.729312, "stage": "generate", "input": 1870, "cached": 0, "output": 112, "reasoning": 95}
+{"ts": 1797538212.30761, "stage": "generate", "input": 2089, "cached": 0, "output": 633, "reasoning": 176}
+{"ts": 1797538212.794088, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797538213.202208, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797538213.5036302, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797538213.850236, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797538214.4342122, "stage": "embed", "input": 45, "output": 0, "n": 12}
+{"ts": 1797538216.786491, "stage": "generate", "input": 1819, "cached": 0, "output": 98, "reasoning": 81}
+{"ts": 1797538222.04266, "stage": "generate", "input": 1159, "cached": 0, "output": 390, "reasoning": 42}
+{"ts": 1797538222.581362, "stage": "embed", "input": 32, "output": 0, "n": 32}
+{"ts": 1797538223.028607, "stage": "embed", "input": 136, "output": 0, "n": 32}
+{"ts": 1797538232.1758761, "stage": "generate", "input": 1925, "cached": 0, "output": 829, "reasoning": 147}
+{"ts": 1797538232.5325062, "stage": "embed", "input": 57, "output": 0, "n": 18}
+{"ts": 1797538237.555455, "stage": "generate", "input": 1819, "cached": 0, "output": 304, "reasoning": 287}
+{"ts": 1797538245.546697, "stage": "generate", "input": 2181, "cached": 0, "output": 799, "reasoning": 158}
+{"ts": 1797538245.96825, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797538246.28542, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797538246.691455, "stage": "embed", "input": 49, "output": 0, "n": 17}
+{"ts": 1797538251.2939599, "stage": "generate", "input": 1768, "cached": 0, "output": 250, "reasoning": 233}
+{"ts": 1797538259.053546, "stage": "generate", "input": 1110, "cached": 0, "output": 713, "reasoning": 48}
+{"ts": 1797538259.502244, "stage": "embed", "input": 54, "output": 0, "n": 54}
+{"ts": 1797538260.012238, "stage": "embed", "input": 304, "output": 0, "n": 54}
+{"ts": 1797538270.983089, "stage": "generate", "input": 2116, "cached": 0, "output": 1098, "reasoning": 136}
+{"ts": 1797538277.6901472, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538286.59849, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538300.915872, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538305.008994, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538314.070441, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538327.970382, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538331.670896, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538340.4230049, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538353.992904, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538357.724384, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538366.501497, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538380.163172, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538384.2093482, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538393.11639, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538406.587988, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538410.525297, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538419.537038, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538433.3329542, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538437.225455, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538446.543396, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538460.6522958, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538464.555627, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538473.412214, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538487.121832, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538491.02603, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538499.71521, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538513.779364, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538517.446319, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538526.2691221, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538540.416785, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538544.2993999, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538552.9923258, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538566.9272609, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538571.069649, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538580.098573, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538594.192907, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538597.7118201, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538606.617596, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538620.316062, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538624.368448, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538633.0934532, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538646.835156, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538650.385679, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538659.080715, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538673.247621, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538677.492388, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538686.291154, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538700.6258829, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538704.736254, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538713.638848, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538727.7287512, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538731.693481, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538740.788749, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538754.837449, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538758.904033, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538767.677261, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538781.6280189, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538785.5140328, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538794.2979572, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538808.428988, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538812.3388622, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538820.879738, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538834.566388, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538838.410933, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538847.2577522, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538861.3164978, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538865.075029, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538874.330952, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538888.540565, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538892.488189, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538901.26129, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538915.033092, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538918.5493991, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538927.518668, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538941.517844, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538945.167563, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538953.9143848, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538967.951259, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538971.359457, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538980.432169, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538994.077323, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797538997.7217019, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539006.830272, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539020.470006, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539024.421098, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539033.290127, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539046.942249, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539050.8219771, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539059.46696, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539073.6373188, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539077.233912, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539086.034965, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539099.897553, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539103.548076, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539112.4963892, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539126.360002, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539130.0062459, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539138.683182, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539152.474184, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539156.293757, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539165.334563, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539179.213923, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539182.91721, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539191.9852412, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539205.751737, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539209.787808, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539218.4007292, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539232.1610932, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539235.770004, "stage": "generate", "error": "Error code: 429 - {'error': {'message': 'Your project has reached its configured enforced spend limit. Update your limit at https://platform.openai.com/settings/proj_REDACTED/limits.', 'type': 'insufficient_quota', 'param': None, 'code': 'project_spend_limit_exceeded'}}"}
+{"ts": 1797539285.314982, "stage": "generate", "input": 1150, "cached": 1147, "output": 463, "reasoning": 0}
+{"ts": 1797539286.46942, "stage": "embed", "input": 40, "output": 0, "n": 40}
+{"ts": 1797539287.122428, "stage": "embed", "input": 200, "output": 0, "n": 40}
+{"ts": 1797539298.469146, "stage": "generate", "input": 1992, "cached": 0, "output": 1331, "reasoning": 25}
+{"ts": 1797539298.84536, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539299.360747, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539300.003614, "stage": "embed", "input": 78, "output": 0, "n": 36}
+{"ts": 1797539301.4105978, "stage": "generate", "input": 1657, "cached": 0, "output": 42, "reasoning": 25}
+{"ts": 1797539314.7957618, "stage": "generate", "input": 2332, "cached": 0, "output": 1516, "reasoning": 141}
+{"ts": 1797539315.317481, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539315.8504488, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539316.286133, "stage": "embed", "input": 79, "output": 0, "n": 38}
+{"ts": 1797539318.881441, "stage": "generate", "input": 1644, "cached": 0, "output": 120, "reasoning": 103}
+{"ts": 1797539323.439342, "stage": "generate", "input": 1120, "cached": 1117, "output": 450, "reasoning": 37}
+{"ts": 1797539323.9161909, "stage": "embed", "input": 40, "output": 0, "n": 36}
+{"ts": 1797539324.276994, "stage": "embed", "input": 173, "output": 0, "n": 36}
+{"ts": 1797539334.2032158, "stage": "generate", "input": 1930, "cached": 0, "output": 1075, "reasoning": 137}
+{"ts": 1797539334.5675468, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539334.9277508, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539335.5033169, "stage": "embed", "input": 70, "output": 0, "n": 25}
+{"ts": 1797539340.575358, "stage": "generate", "input": 1710, "cached": 0, "output": 358, "reasoning": 265}
+{"ts": 1797539340.95044, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539341.582828, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539342.195441, "stage": "embed", "input": 8, "output": 0, "n": 2}
+{"ts": 1797539351.340487, "stage": "generate", "input": 2164, "cached": 0, "output": 908, "reasoning": 52}
+{"ts": 1797539351.7806451, "stage": "embed", "input": 57, "output": 0, "n": 23}
+{"ts": 1797539355.449147, "stage": "generate", "input": 1695, "cached": 0, "output": 231, "reasoning": 175}
+{"ts": 1797539355.850732, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539362.276701, "stage": "generate", "input": 1155, "cached": 1152, "output": 645, "reasoning": 37}
+{"ts": 1797539362.71021, "stage": "embed", "input": 53, "output": 0, "n": 53}
+{"ts": 1797539363.120994, "stage": "embed", "input": 247, "output": 0, "n": 53}
+{"ts": 1797539371.112064, "stage": "generate", "input": 2110, "cached": 0, "output": 799, "reasoning": 124}
+{"ts": 1797539371.828533, "stage": "embed", "input": 91, "output": 0, "n": 17}
+{"ts": 1797539377.269773, "stage": "generate", "input": 2211, "cached": 0, "output": 397, "reasoning": 195}
+{"ts": 1797539377.970164, "stage": "embed", "input": 19, "output": 0, "n": 5}
+{"ts": 1797539387.0182421, "stage": "generate", "input": 2383, "cached": 0, "output": 948, "reasoning": 88}
+{"ts": 1797539387.7271092, "stage": "embed", "input": 106, "output": 0, "n": 22}
+{"ts": 1797539393.5962932, "stage": "generate", "input": 2108, "cached": 0, "output": 445, "reasoning": 237}
+{"ts": 1797539393.9821079, "stage": "embed", "input": 15, "output": 0, "n": 5}
+{"ts": 1797539400.80925, "stage": "generate", "input": 1078, "cached": 1075, "output": 613, "reasoning": 80}
+{"ts": 1797539401.340784, "stage": "embed", "input": 45, "output": 0, "n": 42}
+{"ts": 1797539401.836928, "stage": "embed", "input": 242, "output": 0, "n": 42}
+{"ts": 1797539408.869951, "stage": "generate", "input": 1962, "cached": 0, "output": 709, "reasoning": 43}
+{"ts": 1797539409.277837, "stage": "embed", "input": 33, "output": 0, "n": 18}
+{"ts": 1797539414.1087239, "stage": "generate", "input": 1728, "cached": 0, "output": 275, "reasoning": 224}
+{"ts": 1797539414.524957, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539422.754982, "stage": "generate", "input": 2316, "cached": 0, "output": 792, "reasoning": 151}
+{"ts": 1797539423.220593, "stage": "embed", "input": 41, "output": 0, "n": 17}
+{"ts": 1797539428.56642, "stage": "generate", "input": 1787, "cached": 0, "output": 349, "reasoning": 254}
+{"ts": 1797539429.0158248, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539429.362106, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539429.742204, "stage": "embed", "input": 7, "output": 0, "n": 2}
+{"ts": 1797539435.5476422, "stage": "generate", "input": 1143, "cached": 1140, "output": 557, "reasoning": 95}
+{"ts": 1797539435.966005, "stage": "embed", "input": 42, "output": 0, "n": 42}
+{"ts": 1797539436.354191, "stage": "embed", "input": 158, "output": 0, "n": 42}
+{"ts": 1797539446.802811, "stage": "generate", "input": 2000, "cached": 0, "output": 989, "reasoning": 121}
+{"ts": 1797539447.24318, "stage": "embed", "input": 97, "output": 0, "n": 23}
+{"ts": 1797539451.752715, "stage": "generate", "input": 1873, "cached": 0, "output": 302, "reasoning": 285}
+{"ts": 1797539462.959332, "stage": "generate", "input": 2357, "cached": 0, "output": 1090, "reasoning": 230}
+{"ts": 1797539463.32771, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539463.8557, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539464.238087, "stage": "embed", "input": 70, "output": 0, "n": 24}
+{"ts": 1797539467.630788, "stage": "generate", "input": 1955, "cached": 0, "output": 149, "reasoning": 132}
+{"ts": 1797539474.098258, "stage": "generate", "input": 1148, "cached": 1145, "output": 576, "reasoning": 50}
+{"ts": 1797539474.534065, "stage": "embed", "input": 50, "output": 0, "n": 45}
+{"ts": 1797539475.0241868, "stage": "embed", "input": 218, "output": 0, "n": 45}
+{"ts": 1797539486.117883, "stage": "generate", "input": 2035, "cached": 0, "output": 1224, "reasoning": 118}
+{"ts": 1797539486.5461628, "stage": "embed", "input": 99, "output": 0, "n": 29}
+{"ts": 1797539493.737966, "stage": "generate", "input": 1806, "cached": 0, "output": 552, "reasoning": 420}
+{"ts": 1797539494.118452, "stage": "embed", "input": 15, "output": 0, "n": 3}
+{"ts": 1797539506.8660202, "stage": "generate", "input": 2374, "cached": 0, "output": 1429, "reasoning": 145}
+{"ts": 1797539507.892662, "stage": "embed", "input": 145, "output": 0, "n": 33}
+{"ts": 1797539513.375288, "stage": "generate", "input": 1759, "cached": 0, "output": 410, "reasoning": 263}
+{"ts": 1797539513.764487, "stage": "embed", "input": 27, "output": 0, "n": 3}
+{"ts": 1797539520.429874, "stage": "generate", "input": 1152, "cached": 1149, "output": 467, "reasoning": 57}
+{"ts": 1797539521.040894, "stage": "embed", "input": 52, "output": 0, "n": 33}
+{"ts": 1797539521.4442298, "stage": "embed", "input": 162, "output": 0, "n": 33}
+{"ts": 1797539529.192565, "stage": "generate", "input": 1959, "cached": 0, "output": 812, "reasoning": 117}
+{"ts": 1797539529.557997, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539529.9023721, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539530.279708, "stage": "embed", "input": 46, "output": 0, "n": 18}
+{"ts": 1797539533.474313, "stage": "generate", "input": 1805, "cached": 0, "output": 176, "reasoning": 159}
+{"ts": 1797539540.0523698, "stage": "generate", "input": 2257, "cached": 0, "output": 773, "reasoning": 96}
+{"ts": 1797539541.760561, "stage": "embed", "input": 66, "output": 0, "n": 17}
+{"ts": 1797539544.227419, "stage": "generate", "input": 1834, "cached": 0, "output": 118, "reasoning": 101}
+{"ts": 1797539550.666372, "stage": "generate", "input": 1148, "cached": 1145, "output": 509, "reasoning": 72}
+{"ts": 1797539551.1464992, "stage": "embed", "input": 42, "output": 0, "n": 38}
+{"ts": 1797539551.530391, "stage": "embed", "input": 182, "output": 0, "n": 38}
+{"ts": 1797539561.706974, "stage": "generate", "input": 1983, "cached": 0, "output": 1057, "reasoning": 163}
+{"ts": 1797539562.2068748, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539562.544225, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539563.074456, "stage": "embed", "input": 110, "output": 0, "n": 23}
+{"ts": 1797539565.726795, "stage": "generate", "input": 1820, "cached": 0, "output": 151, "reasoning": 134}
+{"ts": 1797539577.357984, "stage": "generate", "input": 2314, "cached": 0, "output": 1228, "reasoning": 118}
+{"ts": 1797539577.8197172, "stage": "embed", "input": 145, "output": 0, "n": 28}
+{"ts": 1797539579.3876321, "stage": "generate", "input": 1724, "cached": 0, "output": 62, "reasoning": 45}
+{"ts": 1797539585.3972569, "stage": "generate", "input": 1152, "cached": 1149, "output": 335, "reasoning": 69}
+{"ts": 1797539585.857795, "stage": "embed", "input": 23, "output": 0, "n": 23}
+{"ts": 1797539586.2018912, "stage": "embed", "input": 105, "output": 0, "n": 23}
+{"ts": 1797539591.929198, "stage": "generate", "input": 1850, "cached": 0, "output": 480, "reasoning": 94}
+{"ts": 1797539592.8643541, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539593.159442, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539593.49631, "stage": "embed", "input": 37, "output": 0, "n": 10}
+{"ts": 1797539595.733844, "stage": "generate", "input": 1808, "cached": 0, "output": 111, "reasoning": 94}
+{"ts": 1797539601.8523781, "stage": "generate", "input": 2029, "cached": 0, "output": 541, "reasoning": 128}
+{"ts": 1797539602.4069388, "stage": "embed", "input": 34, "output": 0, "n": 11}
+{"ts": 1797539604.485916, "stage": "generate", "input": 1791, "cached": 0, "output": 90, "reasoning": 73}
+{"ts": 1797539610.476297, "stage": "generate", "input": 1141, "cached": 1138, "output": 434, "reasoning": 59}
+{"ts": 1797539610.884467, "stage": "embed", "input": 34, "output": 0, "n": 32}
+{"ts": 1797539611.316867, "stage": "embed", "input": 152, "output": 0, "n": 32}
+{"ts": 1797539622.8141272, "stage": "generate", "input": 1907, "cached": 0, "output": 1040, "reasoning": 399}
+{"ts": 1797539623.151558, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539623.605598, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539624.028342, "stage": "embed", "input": 82, "output": 0, "n": 16}
+{"ts": 1797539627.094805, "stage": "generate", "input": 1851, "cached": 0, "output": 177, "reasoning": 160}
+{"ts": 1797539634.91347, "stage": "generate", "input": 2163, "cached": 0, "output": 806, "reasoning": 150}
+{"ts": 1797539635.4280388, "stage": "embed", "input": 75, "output": 0, "n": 17}
+{"ts": 1797539637.6192799, "stage": "generate", "input": 1821, "cached": 0, "output": 96, "reasoning": 79}
+{"ts": 1797539643.769697, "stage": "generate", "input": 1136, "cached": 1133, "output": 402, "reasoning": 43}
+{"ts": 1797539644.167308, "stage": "embed", "input": 31, "output": 0, "n": 31}
+{"ts": 1797539644.563551, "stage": "embed", "input": 147, "output": 0, "n": 31}
+{"ts": 1797539652.4324968, "stage": "generate", "input": 1892, "cached": 0, "output": 649, "reasoning": 194}
+{"ts": 1797539652.9014678, "stage": "embed", "input": 35, "output": 0, "n": 12}
+{"ts": 1797539656.435858, "stage": "generate", "input": 1867, "cached": 0, "output": 194, "reasoning": 177}
+{"ts": 1797539663.684609, "stage": "generate", "input": 2137, "cached": 0, "output": 643, "reasoning": 150}
+{"ts": 1797539664.173207, "stage": "embed", "input": 8, "output": 0, "n": 1}
+{"ts": 1797539664.475968, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539664.8447921, "stage": "embed", "input": 44, "output": 0, "n": 13}
+{"ts": 1797539668.238935, "stage": "generate", "input": 1850, "cached": 0, "output": 174, "reasoning": 157}
+{"ts": 1797539674.6154492, "stage": "generate", "input": 1146, "cached": 1143, "output": 624, "reasoning": 82}
+{"ts": 1797539675.073014, "stage": "embed", "input": 50, "output": 0, "n": 41}
+{"ts": 1797539675.457869, "stage": "embed", "input": 260, "output": 0, "n": 41}
+{"ts": 1797539688.706081, "stage": "generate", "input": 2063, "cached": 0, "output": 1353, "reasoning": 223}
+{"ts": 1797539689.105834, "stage": "embed", "input": 96, "output": 0, "n": 28}
+{"ts": 1797539691.0286322, "stage": "generate", "input": 1911, "cached": 0, "output": 95, "reasoning": 78}
+{"ts": 1797539702.8957329, "stage": "generate", "input": 2479, "cached": 0, "output": 1368, "reasoning": 166}
+{"ts": 1797539703.442441, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539703.8377979, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539704.170771, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539704.5380092, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539705.048543, "stage": "embed", "input": 99, "output": 0, "n": 30}
+{"ts": 1797539707.884928, "stage": "generate", "input": 1773, "cached": 0, "output": 135, "reasoning": 118}
+{"ts": 1797539715.133953, "stage": "generate", "input": 1157, "cached": 1154, "output": 323, "reasoning": 41}
+{"ts": 1797539715.551001, "stage": "embed", "input": 26, "output": 0, "n": 25}
+{"ts": 1797539716.0658612, "stage": "embed", "input": 111, "output": 0, "n": 25}
+{"ts": 1797539724.679086, "stage": "generate", "input": 1864, "cached": 0, "output": 680, "reasoning": 228}
+{"ts": 1797539725.0394938, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539725.359636, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539725.778015, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539726.102355, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539726.407747, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539726.6706932, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539727.069603, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539727.34048, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539727.617152, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539727.919782, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539728.301111, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539728.587142, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539728.900046, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539729.192093, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539729.539056, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539729.8653471, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539730.235053, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539730.545007, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539730.8686452, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539731.186759, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539731.544492, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539731.857366, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539732.22, "stage": "embed", "input": 33, "output": 0, "n": 11}
+{"ts": 1797539733.87471, "stage": "generate", "input": 1778, "cached": 0, "output": 47, "reasoning": 30}
+{"ts": 1797539741.853566, "stage": "generate", "input": 2054, "cached": 0, "output": 715, "reasoning": 269}
+{"ts": 1797539742.264663, "stage": "embed", "input": 29, "output": 0, "n": 12}
+{"ts": 1797539744.271643, "stage": "generate", "input": 1778, "cached": 1775, "output": 75, "reasoning": 58}
+{"ts": 1797539751.643208, "stage": "generate", "input": 1150, "cached": 1147, "output": 679, "reasoning": 37}
+{"ts": 1797539752.092421, "stage": "embed", "input": 51, "output": 0, "n": 49}
+{"ts": 1797539752.523169, "stage": "embed", "input": 305, "output": 0, "n": 49}
+{"ts": 1797539763.649712, "stage": "generate", "input": 2125, "cached": 0, "output": 1083, "reasoning": 147}
+{"ts": 1797539764.185441, "stage": "embed", "input": 58, "output": 0, "n": 24}
+{"ts": 1797539767.38207, "stage": "generate", "input": 2034, "cached": 0, "output": 191, "reasoning": 174}
+{"ts": 1797539778.032095, "stage": "generate", "input": 2607, "cached": 0, "output": 1376, "reasoning": 58}
+{"ts": 1797539778.519356, "stage": "embed", "input": 87, "output": 0, "n": 34}
+{"ts": 1797539780.406213, "stage": "generate", "input": 1896, "cached": 0, "output": 66, "reasoning": 49}
+{"ts": 1797539788.1983209, "stage": "generate", "input": 1153, "cached": 1150, "output": 583, "reasoning": 82}
+{"ts": 1797539788.876092, "stage": "embed", "input": 43, "output": 0, "n": 37}
+{"ts": 1797539789.272353, "stage": "embed", "input": 278, "output": 0, "n": 37}
+{"ts": 1797539797.338109, "stage": "generate", "input": 2056, "cached": 0, "output": 627, "reasoning": 240}
+{"ts": 1797539797.720672, "stage": "embed", "input": 34, "output": 0, "n": 10}
+{"ts": 1797539800.728375, "stage": "generate", "input": 2225, "cached": 0, "output": 188, "reasoning": 171}
+{"ts": 1797539807.915468, "stage": "generate", "input": 2454, "cached": 0, "output": 778, "reasoning": 222}
+{"ts": 1797539808.249575, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539808.570839, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539808.897461, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539809.262605, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539809.595309, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539809.925418, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539810.252712, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539810.538311, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539810.861718, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539811.1879208, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539811.525532, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539811.8301702, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539812.354878, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539812.732032, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539813.066368, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539813.357066, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539813.6988318, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797539814.0288541, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797539814.371351, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539814.800112, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539815.2236009, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539815.8577569, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539816.173142, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539816.455821, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539816.85518, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539817.177516, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539817.473987, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539817.793958, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539818.193253, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539818.509919, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539818.843819, "stage": "embed", "input": 53, "output": 0, "n": 15}
+{"ts": 1797539820.847645, "stage": "generate", "input": 2204, "cached": 0, "output": 93, "reasoning": 76}
+{"ts": 1797539826.206655, "stage": "generate", "input": 1142, "cached": 1139, "output": 396, "reasoning": 44}
+{"ts": 1797539826.6179578, "stage": "embed", "input": 30, "output": 0, "n": 30}
+{"ts": 1797539826.9815612, "stage": "embed", "input": 147, "output": 0, "n": 30}
+{"ts": 1797539835.301219, "stage": "generate", "input": 1895, "cached": 0, "output": 813, "reasoning": 177}
+{"ts": 1797539835.643954, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539836.0069382, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539836.478395, "stage": "embed", "input": 60, "output": 0, "n": 17}
+{"ts": 1797539838.4934368, "stage": "generate", "input": 1870, "cached": 0, "output": 111, "reasoning": 94}
+{"ts": 1797539845.283597, "stage": "generate", "input": 2136, "cached": 0, "output": 758, "reasoning": 155}
+{"ts": 1797539845.6889431, "stage": "embed", "input": 59, "output": 0, "n": 16}
+{"ts": 1797539848.16382, "stage": "generate", "input": 1879, "cached": 0, "output": 121, "reasoning": 104}
+{"ts": 1797539854.096144, "stage": "generate", "input": 1159, "cached": 1156, "output": 362, "reasoning": 52}
+{"ts": 1797539854.4670389, "stage": "embed", "input": 29, "output": 0, "n": 29}
+{"ts": 1797539854.867358, "stage": "embed", "input": 115, "output": 0, "n": 29}
+{"ts": 1797539863.08906, "stage": "generate", "input": 1889, "cached": 0, "output": 802, "reasoning": 138}
+{"ts": 1797539863.800844, "stage": "embed", "input": 55, "output": 0, "n": 18}
+{"ts": 1797539865.686435, "stage": "generate", "input": 1783, "cached": 0, "output": 93, "reasoning": 76}
+{"ts": 1797539872.876096, "stage": "generate", "input": 2106, "cached": 0, "output": 771, "reasoning": 138}
+{"ts": 1797539873.2531562, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539873.882189, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797539874.502203, "stage": "embed", "input": 52, "output": 0, "n": 17}
+{"ts": 1797539876.797222, "stage": "generate", "input": 1764, "cached": 0, "output": 98, "reasoning": 81}
+{"ts": 1797539883.909612, "stage": "generate", "input": 1110, "cached": 1107, "output": 522, "reasoning": 44}
+{"ts": 1797539884.567795, "stage": "embed", "input": 45, "output": 0, "n": 45}
+{"ts": 1797539884.947974, "stage": "embed", "input": 169, "output": 0, "n": 45}
+{"ts": 1797539894.8723981, "stage": "generate", "input": 1953, "cached": 0, "output": 910, "reasoning": 234}
+{"ts": 1797539895.431584, "stage": "embed", "input": 42, "output": 0, "n": 19}
+{"ts": 1797539901.352781, "stage": "generate", "input": 1948, "cached": 0, "output": 461, "reasoning": 298}
+{"ts": 1797539901.965819, "stage": "embed", "input": 14, "output": 0, "n": 4}
+{"ts": 1797539910.88911, "stage": "generate", "input": 2196, "cached": 0, "output": 944, "reasoning": 230}
+{"ts": 1797539911.46947, "stage": "embed", "input": 44, "output": 0, "n": 20}
+{"ts": 1797539916.196022, "stage": "generate", "input": 1906, "cached": 0, "output": 345, "reasoning": 291}
+{"ts": 1797539916.6799412, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539923.72041, "stage": "generate", "input": 1124, "cached": 0, "output": 350, "reasoning": 40}
+{"ts": 1797539924.3560169, "stage": "embed", "input": 30, "output": 0, "n": 30}
+{"ts": 1797539925.055236, "stage": "embed", "input": 100, "output": 0, "n": 30}
+{"ts": 1797539932.039474, "stage": "generate", "input": 1854, "cached": 0, "output": 604, "reasoning": 123}
+{"ts": 1797539932.4133508, "stage": "embed", "input": 42, "output": 0, "n": 13}
+{"ts": 1797539935.9094532, "stage": "generate", "input": 1754, "cached": 0, "output": 256, "reasoning": 200}
+{"ts": 1797539936.4123678, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539943.297276, "stage": "generate", "input": 2032, "cached": 0, "output": 804, "reasoning": 117}
+{"ts": 1797539943.7236822, "stage": "embed", "input": 49, "output": 0, "n": 19}
+{"ts": 1797539948.021984, "stage": "generate", "input": 1750, "cached": 0, "output": 342, "reasoning": 286}
+{"ts": 1797539948.382763, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797539957.845164, "stage": "generate", "input": 1115, "cached": 0, "output": 636, "reasoning": 120}
+{"ts": 1797539958.537216, "stage": "embed", "input": 40, "output": 0, "n": 39}
+{"ts": 1797539958.907928, "stage": "embed", "input": 266, "output": 0, "n": 39}
+{"ts": 1797539969.514704, "stage": "generate", "input": 2033, "cached": 0, "output": 1291, "reasoning": 53}
+{"ts": 1797539970.1700108, "stage": "embed", "input": 58, "output": 0, "n": 29}
+{"ts": 1797539974.020582, "stage": "generate", "input": 1679, "cached": 0, "output": 314, "reasoning": 161}
+{"ts": 1797539974.353667, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797539974.7027688, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539975.049558, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539975.3964689, "stage": "embed", "input": 9, "output": 0, "n": 1}
+{"ts": 1797539975.802975, "stage": "embed", "input": 10, "output": 0, "n": 1}
+{"ts": 1797539976.1306229, "stage": "embed", "input": 11, "output": 0, "n": 1}
+{"ts": 1797539976.658494, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797539976.936556, "stage": "embed", "input": 9, "output": 0, "n": 1}
+{"ts": 1797539977.28421, "stage": "embed", "input": 9, "output": 0, "n": 3}
+{"ts": 1797539990.041864, "stage": "generate", "input": 2344, "cached": 0, "output": 1898, "reasoning": 99}
+{"ts": 1797539990.482561, "stage": "embed", "input": 90, "output": 0, "n": 42}
+{"ts": 1797539994.365758, "stage": "generate", "input": 1702, "cached": 0, "output": 272, "reasoning": 255}
+{"ts": 1797540005.3991659, "stage": "generate", "input": 1132, "cached": 0, "output": 413, "reasoning": 49}
+{"ts": 1797540005.9951649, "stage": "embed", "input": 34, "output": 0, "n": 34}
+{"ts": 1797540006.4150379, "stage": "embed", "input": 128, "output": 0, "n": 34}
+{"ts": 1797540015.490701, "stage": "generate", "input": 1877, "cached": 0, "output": 800, "reasoning": 311}
+{"ts": 1797540015.993699, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540016.5273159, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540016.869823, "stage": "embed", "input": 32, "output": 0, "n": 14}
+{"ts": 1797540022.018603, "stage": "generate", "input": 1742, "cached": 0, "output": 367, "reasoning": 350}
+{"ts": 1797540029.346922, "stage": "generate", "input": 2116, "cached": 0, "output": 852, "reasoning": 284}
+{"ts": 1797540029.719166, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540030.069512, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540030.400939, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540030.8067782, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540031.156492, "stage": "embed", "input": 45, "output": 0, "n": 16}
+{"ts": 1797540034.360818, "stage": "generate", "input": 1693, "cached": 0, "output": 270, "reasoning": 253}
+{"ts": 1797540041.804588, "stage": "generate", "input": 1119, "cached": 0, "output": 514, "reasoning": 53}
+{"ts": 1797540042.467632, "stage": "embed", "input": 44, "output": 0, "n": 44}
+{"ts": 1797540042.8842099, "stage": "embed", "input": 157, "output": 0, "n": 44}
+{"ts": 1797540051.599343, "stage": "generate", "input": 1942, "cached": 0, "output": 750, "reasoning": 390}
+{"ts": 1797540052.006419, "stage": "embed", "input": 15, "output": 0, "n": 10}
+{"ts": 1797540058.9157739, "stage": "generate", "input": 1984, "cached": 0, "output": 708, "reasoning": 487}
+{"ts": 1797540059.265188, "stage": "embed", "input": 18, "output": 0, "n": 6}
+{"ts": 1797540066.17804, "stage": "generate", "input": 2135, "cached": 0, "output": 766, "reasoning": 274}
+{"ts": 1797540066.5258791, "stage": "embed", "input": 27, "output": 0, "n": 14}
+{"ts": 1797540072.340248, "stage": "generate", "input": 1935, "cached": 0, "output": 502, "reasoning": 278}
+{"ts": 1797540072.755085, "stage": "embed", "input": 14, "output": 0, "n": 6}
+{"ts": 1797540081.854579, "stage": "generate", "input": 1131, "cached": 0, "output": 593, "reasoning": 71}
+{"ts": 1797540082.368544, "stage": "embed", "input": 41, "output": 0, "n": 41}
+{"ts": 1797540082.7420921, "stage": "embed", "input": 246, "output": 0, "n": 41}
+{"ts": 1797540095.1923141, "stage": "generate", "input": 2035, "cached": 0, "output": 1398, "reasoning": 203}
+{"ts": 1797540096.012644, "stage": "embed", "input": 60, "output": 0, "n": 30}
+{"ts": 1797540098.002269, "stage": "generate", "input": 1735, "cached": 0, "output": 93, "reasoning": 76}
+{"ts": 1797540108.964032, "stage": "generate", "input": 2438, "cached": 0, "output": 1494, "reasoning": 165}
+{"ts": 1797540109.390806, "stage": "embed", "input": 61, "output": 0, "n": 33}
+{"ts": 1797540111.947511, "stage": "generate", "input": 1688, "cached": 0, "output": 112, "reasoning": 95}
+{"ts": 1797540122.757798, "stage": "generate", "input": 1122, "cached": 0, "output": 491, "reasoning": 44}
+{"ts": 1797540123.327797, "stage": "embed", "input": 38, "output": 0, "n": 38}
+{"ts": 1797540123.895714, "stage": "embed", "input": 188, "output": 0, "n": 38}
+{"ts": 1797540132.876011, "stage": "generate", "input": 1957, "cached": 0, "output": 927, "reasoning": 164}
+{"ts": 1797540133.35292, "stage": "embed", "input": 56, "output": 0, "n": 20}
+{"ts": 1797540137.967554, "stage": "generate", "input": 1755, "cached": 0, "output": 378, "reasoning": 361}
+{"ts": 1797540143.2335129, "stage": "generate", "input": 2287, "cached": 0, "output": 615, "reasoning": 83}
+{"ts": 1797540143.679623, "stage": "embed", "input": 34, "output": 0, "n": 14}
+{"ts": 1797540147.104634, "stage": "generate", "input": 1821, "cached": 0, "output": 211, "reasoning": 194}
+{"ts": 1797540154.4233139, "stage": "generate", "input": 1119, "cached": 0, "output": 370, "reasoning": 134}
+{"ts": 1797540155.00075, "stage": "embed", "input": 21, "output": 0, "n": 21}
+{"ts": 1797540155.369801, "stage": "embed", "input": 82, "output": 0, "n": 21}
+{"ts": 1797540161.1001081, "stage": "generate", "input": 1787, "cached": 0, "output": 504, "reasoning": 93}
+{"ts": 1797540161.493236, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540161.9186912, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540162.250744, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540162.589449, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540163.044862, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540163.449238, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540163.896634, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540164.1942022, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540164.523365, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540164.98955, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540165.349001, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540165.7008178, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540165.997184, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540166.627577, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540166.9431329, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540167.321789, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540167.9611268, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540168.300513, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540168.678345, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540168.999438, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540169.4363708, "stage": "embed", "input": 10, "output": 0, "n": 1}
+{"ts": 1797540169.78145, "stage": "embed", "input": 16, "output": 0, "n": 1}
+{"ts": 1797540170.212978, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540170.5316322, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540170.931951, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540171.3367739, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540171.671608, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540171.9971259, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540172.367647, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540172.674206, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540173.0367942, "stage": "embed", "input": 22, "output": 0, "n": 10}
+{"ts": 1797540175.476406, "stage": "generate", "input": 1684, "cached": 0, "output": 146, "reasoning": 129}
+{"ts": 1797540181.894349, "stage": "generate", "input": 1934, "cached": 0, "output": 687, "reasoning": 216}
+{"ts": 1797540182.291091, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540182.577923, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540182.909578, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540183.239161, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540183.5857658, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540184.241132, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540184.548841, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540184.9587252, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540185.266359, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540185.76228, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540186.11448, "stage": "embed", "input": 27, "output": 0, "n": 12}
+{"ts": 1797540188.577172, "stage": "generate", "input": 1684, "cached": 0, "output": 154, "reasoning": 137}
+{"ts": 1797540194.95254, "stage": "generate", "input": 1147, "cached": 0, "output": 493, "reasoning": 116}
+{"ts": 1797540195.637604, "stage": "embed", "input": 31, "output": 0, "n": 31}
+{"ts": 1797540196.010031, "stage": "embed", "input": 165, "output": 0, "n": 31}
+{"ts": 1797540202.264564, "stage": "generate", "input": 1936, "cached": 0, "output": 517, "reasoning": 86}
+{"ts": 1797540202.6839092, "stage": "embed", "input": 33, "output": 0, "n": 12}
+{"ts": 1797540204.8879008, "stage": "generate", "input": 2025, "cached": 0, "output": 57, "reasoning": 40}
+{"ts": 1797540211.104533, "stage": "generate", "input": 2214, "cached": 0, "output": 627, "reasoning": 229}
+{"ts": 1797540211.678006, "stage": "embed", "input": 31, "output": 0, "n": 11}
+{"ts": 1797540213.735629, "stage": "generate", "input": 2038, "cached": 0, "output": 90, "reasoning": 73}
+{"ts": 1797540223.740486, "stage": "generate", "input": 1130, "cached": 0, "output": 751, "reasoning": 162}
+{"ts": 1797540224.2953038, "stage": "embed", "input": 46, "output": 0, "n": 46}
+{"ts": 1797540224.745285, "stage": "embed", "input": 285, "output": 0, "n": 46}
+{"ts": 1797540235.466594, "stage": "generate", "input": 2084, "cached": 0, "output": 1142, "reasoning": 137}
+{"ts": 1797540235.960321, "stage": "embed", "input": 53, "output": 0, "n": 26}
+{"ts": 1797540244.2970712, "stage": "generate", "input": 1819, "cached": 0, "output": 676, "reasoning": 579}
+{"ts": 1797540245.3766332, "stage": "embed", "input": 8, "output": 0, "n": 2}
+{"ts": 1797540254.1992671, "stage": "generate", "input": 2469, "cached": 0, "output": 1213, "reasoning": 97}
+{"ts": 1797540254.6963289, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540255.09131, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540255.40877, "stage": "embed", "input": 55, "output": 0, "n": 28}
+{"ts": 1797540259.197963, "stage": "generate", "input": 1855, "cached": 0, "output": 268, "reasoning": 251}
+{"ts": 1797540269.015916, "stage": "generate", "input": 1121, "cached": 0, "output": 428, "reasoning": 161}
+{"ts": 1797540269.547126, "stage": "embed", "input": 31, "output": 0, "n": 24}
+{"ts": 1797540269.9438348, "stage": "embed", "input": 88, "output": 0, "n": 24}
+{"ts": 1797540278.775962, "stage": "generate", "input": 1810, "cached": 0, "output": 813, "reasoning": 333}
+{"ts": 1797540279.120508, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540279.577844, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540279.990905, "stage": "embed", "input": 33, "output": 0, "n": 13}
+{"ts": 1797540283.457624, "stage": "generate", "input": 1673, "cached": 0, "output": 304, "reasoning": 218}
+{"ts": 1797540283.8463428, "stage": "embed", "input": 4, "output": 0, "n": 2}
+{"ts": 1797540290.240821, "stage": "generate", "input": 1932, "cached": 0, "output": 719, "reasoning": 167}
+{"ts": 1797540290.7392251, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540291.058041, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540291.4042292, "stage": "embed", "input": 42, "output": 0, "n": 15}
+{"ts": 1797540294.323004, "stage": "generate", "input": 1660, "cached": 0, "output": 207, "reasoning": 119}
+{"ts": 1797540294.733353, "stage": "embed", "input": 6, "output": 0, "n": 2}
+{"ts": 1797540302.926705, "stage": "generate", "input": 1131, "cached": 0, "output": 491, "reasoning": 171}
+{"ts": 1797540303.45229, "stage": "embed", "input": 30, "output": 0, "n": 30}
+{"ts": 1797540303.839137, "stage": "embed", "input": 105, "output": 0, "n": 30}
+{"ts": 1797540311.3885949, "stage": "generate", "input": 1862, "cached": 0, "output": 634, "reasoning": 227}
+{"ts": 1797540311.801748, "stage": "embed", "input": 37, "output": 0, "n": 11}
+{"ts": 1797540315.026437, "stage": "generate", "input": 1788, "cached": 0, "output": 258, "reasoning": 241}
+{"ts": 1797540321.7821171, "stage": "generate", "input": 2082, "cached": 0, "output": 714, "reasoning": 255}
+{"ts": 1797540322.591566, "stage": "embed", "input": 27, "output": 0, "n": 13}
+{"ts": 1797540324.838123, "stage": "generate", "input": 1754, "cached": 0, "output": 156, "reasoning": 139}
+{"ts": 1797540331.2314692, "stage": "generate", "input": 1134, "cached": 0, "output": 322, "reasoning": 42}
+{"ts": 1797540331.654117, "stage": "embed", "input": 35, "output": 0, "n": 25}
+{"ts": 1797540332.0650828, "stage": "embed", "input": 93, "output": 0, "n": 25}
+{"ts": 1797540342.146313, "stage": "generate", "input": 1829, "cached": 0, "output": 992, "reasoning": 300}
+{"ts": 1797540342.657182, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540343.1681879, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540343.684588, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540344.089281, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540344.413423, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540344.8080919, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540345.2139158, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540345.670264, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540346.032374, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540346.328181, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540346.6678772, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540347.164374, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540347.507587, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540347.7732742, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540348.083443, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540348.4341319, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540348.773566, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540349.109768, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540349.791758, "stage": "embed", "input": 44, "output": 0, "n": 18}
+{"ts": 1797540353.8937962, "stage": "generate", "input": 1758, "cached": 0, "output": 361, "reasoning": 234}
+{"ts": 1797540354.227697, "stage": "embed", "input": 10, "output": 0, "n": 3}
+{"ts": 1797540359.478893, "stage": "generate", "input": 1922, "cached": 0, "output": 586, "reasoning": 222}
+{"ts": 1797540359.888638, "stage": "embed", "input": 27, "output": 0, "n": 10}
+{"ts": 1797540364.208862, "stage": "generate", "input": 1788, "cached": 0, "output": 441, "reasoning": 207}
+{"ts": 1797540364.53634, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540364.917043, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540365.3794088, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540365.663231, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540366.095191, "stage": "embed", "input": 21, "output": 0, "n": 6}
+{"ts": 1797540376.493985, "stage": "generate", "input": 1124, "cached": 0, "output": 616, "reasoning": 273}
+{"ts": 1797540377.247471, "stage": "embed", "input": 53, "output": 0, "n": 31}
+{"ts": 1797540377.62867, "stage": "embed", "input": 134, "output": 0, "n": 31}
+{"ts": 1797540386.3033412, "stage": "generate", "input": 1878, "cached": 0, "output": 787, "reasoning": 142}
+{"ts": 1797540386.665122, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540386.9530492, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540387.358171, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540387.637266, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540388.047885, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540388.429801, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540388.9006982, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540389.228086, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540389.542109, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540389.849951, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540390.130341, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540390.4725409, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540390.7988532, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540391.134975, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540391.496955, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540391.8923259, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540392.213104, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540392.501771, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540392.839655, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540393.127469, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540393.5707982, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540393.870112, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540394.2168782, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540394.53546, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540394.942637, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540395.2393558, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540395.645439, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540395.944715, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540396.5408158, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540396.8388731, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540397.780249, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540398.1489348, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540398.567466, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540398.892621, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540399.3440719, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540399.6924732, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540400.135859, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540400.484982, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540400.8192608, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540401.6049411, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540402.008072, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540402.458974, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540402.7243872, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540403.111608, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540403.5003982, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540403.92622, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540404.1987278, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540404.533192, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540405.120331, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540405.527827, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540405.836952, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540406.213035, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540406.655963, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540407.020117, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540407.351636, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540407.6806242, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540407.9906518, "stage": "embed", "input": 39, "output": 0, "n": 15}
+{"ts": 1797540411.040778, "stage": "generate", "input": 1753, "cached": 0, "output": 200, "reasoning": 146}
+{"ts": 1797540411.3490188, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540417.54719, "stage": "generate", "input": 2086, "cached": 0, "output": 683, "reasoning": 225}
+{"ts": 1797540418.0281222, "stage": "embed", "input": 39, "output": 0, "n": 12}
+{"ts": 1797540422.031949, "stage": "generate", "input": 1812, "cached": 0, "output": 300, "reasoning": 178}
+{"ts": 1797540422.4284868, "stage": "embed", "input": 6, "output": 0, "n": 3}
+{"ts": 1797540430.314928, "stage": "generate", "input": 1133, "cached": 0, "output": 577, "reasoning": 254}
+{"ts": 1797540430.7587242, "stage": "embed", "input": 30, "output": 0, "n": 30}
+{"ts": 1797540431.193969, "stage": "embed", "input": 117, "output": 0, "n": 30}
+{"ts": 1797540439.236543, "stage": "generate", "input": 1871, "cached": 0, "output": 864, "reasoning": 111}
+{"ts": 1797540439.609926, "stage": "embed", "input": 46, "output": 0, "n": 21}
+{"ts": 1797540443.0066571, "stage": "generate", "input": 1783, "cached": 0, "output": 285, "reasoning": 191}
+{"ts": 1797540443.41737, "stage": "embed", "input": 6, "output": 0, "n": 2}
+{"ts": 1797540451.760363, "stage": "generate", "input": 2043, "cached": 0, "output": 1002, "reasoning": 231}
+{"ts": 1797540452.178742, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540452.947019, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540453.2952409, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540453.6927328, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540454.236053, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540454.59968, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540454.9108, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540455.209325, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540455.8642418, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540456.2839098, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540456.622147, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540456.937728, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540457.2320561, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540457.570554, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540457.871354, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540458.2201002, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540458.556183, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540458.845831, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540459.164437, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540459.454967, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540459.8127282, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540460.100768, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540460.491254, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540460.832223, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540461.168975, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540461.517099, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540461.842396, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540462.252809, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540462.566847, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540462.900224, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540463.202164, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540463.504124, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540463.882951, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540464.4390059, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540464.78772, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540465.090962, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540465.446451, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540465.76201, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540466.103668, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540466.42669, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540466.8357792, "stage": "embed", "input": 46, "output": 0, "n": 20}
+{"ts": 1797540470.07065, "stage": "generate", "input": 1745, "cached": 0, "output": 275, "reasoning": 181}
+{"ts": 1797540470.4463959, "stage": "embed", "input": 6, "output": 0, "n": 2}
+{"ts": 1797540477.323012, "stage": "generate", "input": 1124, "cached": 0, "output": 339, "reasoning": 48}
+{"ts": 1797540477.717848, "stage": "embed", "input": 26, "output": 0, "n": 26}
+{"ts": 1797540478.092052, "stage": "embed", "input": 111, "output": 0, "n": 26}
+{"ts": 1797540485.024296, "stage": "generate", "input": 1832, "cached": 0, "output": 661, "reasoning": 139}
+{"ts": 1797540485.580369, "stage": "embed", "input": 52, "output": 0, "n": 14}
+{"ts": 1797540487.878371, "stage": "generate", "input": 1730, "cached": 0, "output": 119, "reasoning": 102}
+{"ts": 1797540494.852812, "stage": "generate", "input": 2024, "cached": 0, "output": 748, "reasoning": 203}
+{"ts": 1797540495.284608, "stage": "embed", "input": 44, "output": 0, "n": 15}
+{"ts": 1797540499.119074, "stage": "generate", "input": 1694, "cached": 0, "output": 320, "reasoning": 199}
+{"ts": 1797540499.53364, "stage": "embed", "input": 4, "output": 0, "n": 3}
+{"ts": 1797540508.136365, "stage": "generate", "input": 1124, "cached": 0, "output": 525, "reasoning": 40}
+{"ts": 1797540508.565651, "stage": "embed", "input": 46, "output": 0, "n": 46}
+{"ts": 1797540508.927134, "stage": "embed", "input": 183, "output": 0, "n": 46}
+{"ts": 1797540516.512442, "stage": "generate", "input": 1982, "cached": 0, "output": 533, "reasoning": 191}
+{"ts": 1797540516.9182909, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540517.245861, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540517.557515, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540517.909327, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540518.2490492, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540518.5946372, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540518.936801, "stage": "embed", "input": 19, "output": 0, "n": 9}
+{"ts": 1797540523.749673, "stage": "generate", "input": 2116, "cached": 0, "output": 376, "reasoning": 325}
+{"ts": 1797540524.1351628, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540530.2546182, "stage": "generate", "input": 2314, "cached": 0, "output": 611, "reasoning": 340}
+{"ts": 1797540530.585623, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540530.894719, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540531.237738, "stage": "embed", "input": 15, "output": 0, "n": 7}
+{"ts": 1797540535.4536839, "stage": "generate", "input": 2117, "cached": 0, "output": 370, "reasoning": 353}
+{"ts": 1797540542.150806, "stage": "generate", "input": 1127, "cached": 0, "output": 453, "reasoning": 164}
+{"ts": 1797540542.5338712, "stage": "embed", "input": 27, "output": 0, "n": 27}
+{"ts": 1797540542.9083421, "stage": "embed", "input": 106, "output": 0, "n": 27}
+{"ts": 1797540549.351282, "stage": "generate", "input": 1830, "cached": 0, "output": 552, "reasoning": 120}
+{"ts": 1797540550.026016, "stage": "embed", "input": 28, "output": 0, "n": 12}
+{"ts": 1797540551.838999, "stage": "generate", "input": 1726, "cached": 0, "output": 72, "reasoning": 55}
+{"ts": 1797540558.171264, "stage": "generate", "input": 2018, "cached": 0, "output": 741, "reasoning": 201}
+{"ts": 1797540558.521937, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540558.926794, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540559.365504, "stage": "embed", "input": 31, "output": 0, "n": 15}
+{"ts": 1797540561.0846562, "stage": "generate", "input": 1683, "cached": 0, "output": 66, "reasoning": 49}
+{"ts": 1797540569.24246, "stage": "generate", "input": 1135, "cached": 0, "output": 580, "reasoning": 228}
+{"ts": 1797540569.641912, "stage": "embed", "input": 31, "output": 0, "n": 31}
+{"ts": 1797540570.0159118, "stage": "embed", "input": 133, "output": 0, "n": 31}
+{"ts": 1797540576.9940622, "stage": "generate", "input": 1888, "cached": 0, "output": 646, "reasoning": 87}
+{"ts": 1797540577.359839, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540577.6574988, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540578.072234, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540578.391701, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540578.7147388, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540579.096145, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540579.4166899, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540579.912197, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540580.268332, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540580.624276, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540581.036764, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540581.3286521, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540581.657624, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540581.96192, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540582.312723, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540582.660927, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540583.085669, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540583.427161, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540583.727707, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540584.108437, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540584.478376, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540584.774841, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540585.113641, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540585.407234, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540585.7446651, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540586.02785, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540586.3701499, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540586.7139132, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540587.063894, "stage": "embed", "input": 40, "output": 0, "n": 14}
+{"ts": 1797540593.7301278, "stage": "generate", "input": 1788, "cached": 0, "output": 598, "reasoning": 439}
+{"ts": 1797540594.1371121, "stage": "embed", "input": 14, "output": 0, "n": 4}
+{"ts": 1797540600.238486, "stage": "generate", "input": 2043, "cached": 0, "output": 696, "reasoning": 171}
+{"ts": 1797540600.630603, "stage": "embed", "input": 42, "output": 0, "n": 14}
+{"ts": 1797540603.243308, "stage": "generate", "input": 1788, "cached": 1785, "output": 107, "reasoning": 90}
+{"ts": 1797540610.750958, "stage": "generate", "input": 1144, "cached": 0, "output": 504, "reasoning": 55}
+{"ts": 1797540611.201864, "stage": "embed", "input": 39, "output": 0, "n": 39}
+{"ts": 1797540611.655055, "stage": "embed", "input": 185, "output": 0, "n": 39}
+{"ts": 1797540619.526043, "stage": "generate", "input": 1983, "cached": 0, "output": 674, "reasoning": 83}
+{"ts": 1797540619.914845, "stage": "embed", "input": 38, "output": 0, "n": 16}
+{"ts": 1797540624.1470761, "stage": "generate", "input": 1993, "cached": 0, "output": 379, "reasoning": 290}
+{"ts": 1797540624.457783, "stage": "embed", "input": 8, "output": 0, "n": 2}
+{"ts": 1797540630.6880121, "stage": "generate", "input": 2255, "cached": 0, "output": 836, "reasoning": 101}
+{"ts": 1797540631.1044219, "stage": "embed", "input": 55, "output": 0, "n": 20}
+{"ts": 1797540632.6283278, "stage": "generate", "input": 1994, "cached": 0, "output": 59, "reasoning": 42}
+{"ts": 1797540641.832824, "stage": "generate", "input": 1129, "cached": 0, "output": 531, "reasoning": 213}
+{"ts": 1797540642.2103739, "stage": "embed", "input": 29, "output": 0, "n": 29}
+{"ts": 1797540642.603254, "stage": "embed", "input": 122, "output": 0, "n": 29}
+{"ts": 1797540651.6799202, "stage": "generate", "input": 1863, "cached": 0, "output": 934, "reasoning": 251}
+{"ts": 1797540652.134271, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540652.480215, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540653.109236, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540653.418199, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540653.929878, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540654.347111, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540654.85143, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540655.238094, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540655.607745, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540656.081324, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540656.3790069, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540656.6793852, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540657.106373, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540657.439756, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540657.742122, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540658.046922, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540658.391019, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540658.709464, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540659.008974, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540659.459296, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540659.8694222, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540660.279493, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540660.6107981, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540660.9755561, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540661.3015108, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540661.723402, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540662.040041, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540662.4241621, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540662.822165, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540663.2477791, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540663.5654058, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540663.964522, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540664.3748941, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540664.673907, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540665.091999, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540665.803416, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540666.172695, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540666.493741, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540666.856222, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540667.197312, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540667.554081, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540667.860427, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540668.265055, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540668.573154, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540668.9409652, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540669.2899892, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540669.68673, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540670.004544, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540670.364768, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540670.745664, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540671.1328351, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540671.442154, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540671.79686, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540672.062412, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540672.373472, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540672.748203, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540673.180854, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540673.530192, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540673.9577138, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540674.271208, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540674.722579, "stage": "embed", "input": 40, "output": 0, "n": 16}
+{"ts": 1797540679.44892, "stage": "generate", "input": 1808, "cached": 0, "output": 299, "reasoning": 282}
+{"ts": 1797540686.275897, "stage": "generate", "input": 2084, "cached": 0, "output": 803, "reasoning": 251}
+{"ts": 1797540686.667734, "stage": "embed", "input": 32, "output": 0, "n": 15}
+{"ts": 1797540688.8487208, "stage": "generate", "input": 1820, "cached": 0, "output": 126, "reasoning": 109}
+{"ts": 1797540698.1506171, "stage": "generate", "input": 1135, "cached": 0, "output": 518, "reasoning": 91}
+{"ts": 1797540698.5938601, "stage": "embed", "input": 44, "output": 0, "n": 36}
+{"ts": 1797540698.996213, "stage": "embed", "input": 187, "output": 0, "n": 36}
+{"ts": 1797540708.751947, "stage": "generate", "input": 1965, "cached": 0, "output": 943, "reasoning": 157}
+{"ts": 1797540709.130236, "stage": "embed", "input": 52, "output": 0, "n": 19}
+{"ts": 1797540714.8591528, "stage": "generate", "input": 1892, "cached": 0, "output": 482, "reasoning": 465}
+{"ts": 1797540723.9741719, "stage": "generate", "input": 2289, "cached": 0, "output": 1166, "reasoning": 167}
+{"ts": 1797540724.40256, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540724.771462, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540725.239647, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540725.560826, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540725.9217799, "stage": "embed", "input": 55, "output": 0, "n": 25}
+{"ts": 1797540728.30143, "stage": "generate", "input": 1841, "cached": 0, "output": 119, "reasoning": 102}
+{"ts": 1797540740.13922, "stage": "generate", "input": 1131, "cached": 0, "output": 587, "reasoning": 67}
+{"ts": 1797540740.568511, "stage": "embed", "input": 48, "output": 0, "n": 44}
+{"ts": 1797540740.963295, "stage": "embed", "input": 234, "output": 0, "n": 44}
+{"ts": 1797540750.97079, "stage": "generate", "input": 2024, "cached": 0, "output": 1045, "reasoning": 68}
+{"ts": 1797540751.418035, "stage": "embed", "input": 14, "output": 0, "n": 1}
+{"ts": 1797540751.8186119, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540752.169009, "stage": "embed", "input": 14, "output": 0, "n": 1}
+{"ts": 1797540752.6057951, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540752.976616, "stage": "embed", "input": 68, "output": 0, "n": 26}
+{"ts": 1797540756.384402, "stage": "generate", "input": 1763, "cached": 0, "output": 219, "reasoning": 167}
+{"ts": 1797540756.7245388, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540764.799906, "stage": "generate", "input": 2390, "cached": 0, "output": 1005, "reasoning": 163}
+{"ts": 1797540765.377964, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540765.786767, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540766.088752, "stage": "embed", "input": 4, "output": 0, "n": 1}
+{"ts": 1797540766.4198642, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540766.777677, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540767.103372, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540767.429389, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540767.7482948, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540768.1053991, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540768.41507, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540768.824827, "stage": "embed", "input": 55, "output": 0, "n": 23}
+{"ts": 1797540773.0966809, "stage": "generate", "input": 1797, "cached": 0, "output": 304, "reasoning": 184}
+{"ts": 1797540773.431357, "stage": "embed", "input": 6, "output": 0, "n": 3}
+{"ts": 1797540785.486336, "stage": "generate", "input": 1127, "cached": 0, "output": 467, "reasoning": 69}
+{"ts": 1797540785.978783, "stage": "embed", "input": 40, "output": 0, "n": 37}
+{"ts": 1797540786.360865, "stage": "embed", "input": 141, "output": 0, "n": 37}
+{"ts": 1797540797.1590872, "stage": "generate", "input": 1910, "cached": 0, "output": 1032, "reasoning": 176}
+{"ts": 1797540797.497174, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540797.832785, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540798.225884, "stage": "embed", "input": 3, "output": 0, "n": 1}
+{"ts": 1797540798.570859, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540799.0224829, "stage": "embed", "input": 60, "output": 0, "n": 24}
+{"ts": 1797540802.976712, "stage": "generate", "input": 1697, "cached": 0, "output": 297, "reasoning": 280}
+{"ts": 1797540812.43962, "stage": "generate", "input": 2189, "cached": 0, "output": 1210, "reasoning": 188}
+{"ts": 1797540812.8755, "stage": "embed", "input": 69, "output": 0, "n": 29}
+{"ts": 1797540814.489561, "stage": "generate", "input": 1637, "cached": 0, "output": 60, "reasoning": 43}
+{"ts": 1797540827.849107, "stage": "generate", "input": 1141, "cached": 0, "output": 746, "reasoning": 52}
+{"ts": 1797540828.323159, "stage": "embed", "input": 59, "output": 0, "n": 59}
+{"ts": 1797540828.7423308, "stage": "embed", "input": 311, "output": 0, "n": 59}
+{"ts": 1797540840.282583, "stage": "generate", "input": 2178, "cached": 0, "output": 942, "reasoning": 264}
+{"ts": 1797540840.6587641, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540841.015604, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540841.348896, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540842.041255, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540842.4024231, "stage": "embed", "input": 52, "output": 0, "n": 19}
+{"ts": 1797540844.084827, "stage": "generate", "input": 2382, "cached": 0, "output": 88, "reasoning": 71}
+{"ts": 1797540851.595424, "stage": "generate", "input": 2733, "cached": 0, "output": 920, "reasoning": 229}
+{"ts": 1797540852.0757508, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540852.345103, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540852.707725, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540853.095787, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540853.4537401, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540853.733563, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540854.083284, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540854.3958578, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540854.7344031, "stage": "embed", "input": 5, "output": 0, "n": 1}
+{"ts": 1797540855.147701, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540855.608096, "stage": "embed", "input": 45, "output": 0, "n": 19}
+{"ts": 1797540858.825495, "stage": "generate", "input": 2360, "cached": 0, "output": 240, "reasoning": 223}
+{"ts": 1797540868.1175911, "stage": "generate", "input": 1127, "cached": 0, "output": 443, "reasoning": 62}
+{"ts": 1797540868.4708118, "stage": "embed", "input": 36, "output": 0, "n": 36}
+{"ts": 1797540868.870544, "stage": "embed", "input": 138, "output": 0, "n": 36}
+{"ts": 1797540876.21968, "stage": "generate", "input": 1902, "cached": 0, "output": 686, "reasoning": 68}
+{"ts": 1797540876.689604, "stage": "embed", "input": 42, "output": 0, "n": 17}
+{"ts": 1797540879.086835, "stage": "generate", "input": 1680, "cached": 0, "output": 151, "reasoning": 134}
+{"ts": 1797540886.5117319, "stage": "generate", "input": 2172, "cached": 0, "output": 837, "reasoning": 246}
+{"ts": 1797540887.0607, "stage": "embed", "input": 41, "output": 0, "n": 16}
+{"ts": 1797540891.571023, "stage": "generate", "input": 1759, "cached": 0, "output": 357, "reasoning": 340}
+{"ts": 1797540902.050585, "stage": "generate", "input": 1132, "cached": 0, "output": 1008, "reasoning": 123}
+{"ts": 1797540902.7477398, "stage": "embed", "input": 70, "output": 0, "n": 69}
+{"ts": 1797540903.237409, "stage": "embed", "input": 436, "output": 0, "n": 69}
+{"ts": 1797540916.5221949, "stage": "generate", "input": 2346, "cached": 0, "output": 1296, "reasoning": 118}
+{"ts": 1797540916.888098, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540917.242889, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540917.6170309, "stage": "embed", "input": 14, "output": 0, "n": 1}
+{"ts": 1797540917.929756, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540918.360053, "stage": "embed", "input": 14, "output": 0, "n": 1}
+{"ts": 1797540918.664835, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540919.011961, "stage": "embed", "input": 13, "output": 0, "n": 1}
+{"ts": 1797540919.383297, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540919.6829271, "stage": "embed", "input": 13, "output": 0, "n": 1}
+{"ts": 1797540920.004432, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540920.434438, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540920.840502, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540921.253243, "stage": "embed", "input": 2, "output": 0, "n": 1}
+{"ts": 1797540921.575924, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540921.853085, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540922.227482, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540922.6371899, "stage": "embed", "input": 61, "output": 0, "n": 29}
+{"ts": 1797540928.186246, "stage": "generate", "input": 2053, "cached": 0, "output": 569, "reasoning": 303}
+{"ts": 1797540928.59901, "stage": "embed", "input": 12, "output": 0, "n": 6}
+{"ts": 1797540937.34607, "stage": "generate", "input": 2845, "cached": 0, "output": 1174, "reasoning": 57}
+{"ts": 1797540937.729217, "stage": "embed", "input": 14, "output": 0, "n": 1}
+{"ts": 1797540938.06831, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540938.415145, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540938.744791, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540939.09263, "stage": "embed", "input": 7, "output": 0, "n": 1}
+{"ts": 1797540939.4328902, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540939.793049, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797540940.15802, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540940.54645, "stage": "embed", "input": 13, "output": 0, "n": 1}
+{"ts": 1797540940.885849, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540941.2611399, "stage": "embed", "input": 13, "output": 0, "n": 1}
+{"ts": 1797540941.63318, "stage": "embed", "input": 1, "output": 0, "n": 1}
+{"ts": 1797540942.019886, "stage": "embed", "input": 64, "output": 0, "n": 28}
+{"ts": 1797540950.480763, "stage": "generate", "input": 2066, "cached": 0, "output": 853, "reasoning": 512}
+{"ts": 1797540950.888403, "stage": "embed", "input": 17, "output": 0, "n": 8}
+{"ts": 1797540961.35637, "stage": "generate", "input": 367, "cached": 0, "output": 68, "reasoning": 51}
+{"ts": 1797540962.308126, "stage": "generate", "input": 868, "cached": 0, "output": 11, "reasoning": 0}
+{"ts": 1797541058.23555, "stage": "generate", "input": 1025, "cached": 0, "output": 301, "reasoning": 44}
+{"ts": 1797541058.672253, "stage": "embed", "input": 22, "output": 0, "n": 22}
+{"ts": 1797541059.131309, "stage": "embed", "input": 96, "output": 0, "n": 22}
+{"ts": 1797541066.000878, "stage": "generate", "input": 1709, "cached": 0, "output": 872, "reasoning": 73}
+{"ts": 1797541066.6250381, "stage": "embed", "input": 40, "output": 0, "n": 21}
+{"ts": 1797541067.937139, "stage": "generate", "input": 1497, "cached": 0, "output": 36, "reasoning": 19}
+{"ts": 1797541075.4879391, "stage": "generate", "input": 1874, "cached": 0, "output": 942, "reasoning": 55}
+{"ts": 1797541076.0100422, "stage": "embed", "input": 53, "output": 0, "n": 23}
+{"ts": 1797541081.624448, "stage": "generate", "input": 1029, "cached": 0, "output": 557, "reasoning": 174}
+{"ts": 1797541082.144316, "stage": "embed", "input": 37, "output": 0, "n": 34}
+{"ts": 1797541082.617891, "stage": "embed", "input": 150, "output": 0, "n": 34}
+{"ts": 1797541091.452087, "stage": "generate", "input": 1810, "cached": 0, "output": 1049, "reasoning": 102}
+{"ts": 1797541091.924669, "stage": "embed", "input": 72, "output": 0, "n": 27}
+{"ts": 1797541096.557489, "stage": "generate", "input": 1553, "cached": 0, "output": 368, "reasoning": 282}
+{"ts": 1797541096.866386, "stage": "embed", "input": 5, "output": 0, "n": 2}
+{"ts": 1797541105.069261, "stage": "generate", "input": 2034, "cached": 0, "output": 982, "reasoning": 71}
+{"ts": 1797541105.553119, "stage": "embed", "input": 68, "output": 0, "n": 26}
+{"ts": 1797541110.022656, "stage": "generate", "input": 1538, "cached": 0, "output": 328, "reasoning": 241}
+{"ts": 1797541110.2930791, "stage": "embed", "input": 6, "output": 0, "n": 2}
+{"ts": 1797541115.376832, "stage": "generate", "input": 885, "cached": 0, "output": 470, "reasoning": 58}
+{"ts": 1797541115.879528, "stage": "embed", "input": 46, "output": 0, "n": 37}
+{"ts": 1797541116.27348, "stage": "embed", "input": 142, "output": 0, "n": 37}
+{"ts": 1797541128.6333802, "stage": "generate", "input": 1687, "cached": 0, "output": 1500, "reasoning": 273}
+{"ts": 1797541129.1308632, "stage": "embed", "input": 9, "output": 0, "n": 1}
+{"ts": 1797541129.4128919, "stage": "embed", "input": 9, "output": 0, "n": 1}
+{"ts": 1797541129.89096, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541130.2956958, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541130.805344, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541131.115424, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541131.43777, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541131.935421, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541132.469548, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541132.852911, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541133.212339, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541133.980194, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541134.288615, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541134.782691, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541135.10448, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541135.51142, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541135.8561978, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541136.196372, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541136.591711, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541136.9212081, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541137.2039921, "stage": "embed", "input": 6, "output": 0, "n": 1}
+{"ts": 1797541137.50971, "stage": "embed", "input": 6, "output": 0, "n": 1}

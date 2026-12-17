@@ -192,7 +192,17 @@ and the summarizer reduces each document to at most 100 words before extraction;
 attributes, evidence or source documents. Running it on NBA would mean rewriting its prompts and segmentation,
 i.e. a different system, so we report it as not runnable on this corpus. iText2KG we ran as released (version
 1.1.0, same algorithm as the 2024 releases; ~800-token sections, incremental build, thresholds 0.7, the paper's
-model): **[FILL IN: iText2KG row of Table 3 (schema-free columns), coverage and three-level recall.]** Single LLM: General response 2 and the pending open-weight run.
+model), and stopped it after 12 of the 216 articles because of what the corpus would cost: the tool extracts
+entities and then relations for every ~800-token section and matches each result against the whole graph, so the
+12 articles (60 sections) took 384 LLM calls, 657k input and 214k output tokens and 40 minutes, and the corpus
+(2,539 sections) projects to about 16,250 calls, 27.8M input and 9.1M output tokens and over 28 hours
+sequentially, a lower bound since the matching pass grows with the graph; the paper's Wukong build took 4,447
+calls, 6.4M input and 1.1M output tokens and 18 minutes (3.7x the calls, 4.3x the input, 8x the output). We
+therefore report the estimate and will include the full run and its Table 3 row upon acceptance. The 12-article
+graph also shows what a schema-free build gives to a query writer: 619 entities under 49 labels and 1,577
+relations under 358 predicate names, 172 used once; the player-team fact alone appears as played_for (111),
+plays_for (37) and signed_with (25), and much of the graph is the articles' own metadata (authors, outlets,
+reported_for, published_by). Single LLM: General response 2 and the pending open-weight run.
 QA setup: General response 5 for the one-attempt score; the one-article-per-entity structure is also what the
 gold tables encode for every system, and the pending held-out questions (dqEG Q2) address the narrowness in part.
 
