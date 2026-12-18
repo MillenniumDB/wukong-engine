@@ -48,9 +48,9 @@ precision in relations and deduplication, which the validation layer partly abso
 query answering. **[PENDING: the same with an open-weight model, gpt-oss-120b, served locally.]**
 
 **3. Which schema components matter for QA, and whether reconciliation matters beyond graph size (dqEG Q4,
-a5f6 W2/Q3).** We ran the unchanged QA protocol on the ablation graphs of Table 6 (three builds each; s0 one build
-so far): s0 core 0.10, s1 +bindings 0.17, s2 +guidance 0.39, s3 +validation 0.36, s4 full 0.44. Paired steps:
-bindings +0.07 [+0.04, +0.10] (Select +0.24); guidance +0.21 [+0.16, +0.26] (Agg +0.51, Mixed +0.25, Filter
+a5f6 W2/Q3).** We ran the unchanged QA protocol on the ablation graphs of Table 6 (three builds
+each): s0 core 0.10, s1 +bindings 0.17, s2 +guidance 0.39, s3 +validation 0.36, s4 full 0.44. Paired steps:
+bindings +0.08 [+0.05, +0.11] (Select +0.26); guidance +0.21 [+0.16, +0.26] (Agg +0.51, Mixed +0.25, Filter
 +0.19); validation −0.03 [−0.05, −0.01]; reconciliation policies +0.09 [+0.05, +0.12], almost all on Join (+0.21
 [+0.13, +0.29], 12 wins, 0 ties, 1 loss). Validation keeps conformance (value conformance 99.8 → 100) but does
 not help the agent, and we will say so. On s3 vs. s4 (a5f6 Q3): the defaults in s0–s3 are primary-key identity
@@ -67,7 +67,7 @@ independent builds (12 cells are wrong in every build of both).
 **4. Query-usable recall of the schema-free graphs (dqEG W3/Q3).** Over the same 955 gold attribute values, we
 report three levels: the value is anywhere in the text attached to the matched entity (the paper's count), the
 value appears in the form the schema prescribes (what a string query could retrieve), and the value sits in a typed
-field. LightRAG: 714 (75%) / 469 (49%) / 0; GraphRAG: 729 (76%) / 477 (50%) / 0; Wukong: 871 / 871 / 871 (91%).
+field. LightRAG: 714 (75%) / 469 (49%) / 0; GraphRAG: 729 (76%) / 477 (50%) / 0; KGGen: 488 (51%) / 342 (36%) / 0; Wukong: 871 / 871 / 871 (91%).
 The form is lost mainly on birth dates (0 of 141 for both), populations (0 of 29) and positions; nationalities,
 colleges, draft years and purchase years survive. We will add the three-level table to Section 4.3.
 
@@ -90,14 +90,15 @@ and the entity examples, while keeping type conformance at 0.94 (prompting 0.87,
 
 **7. How often strict validation blocks Stage 2 (a5f6 W4/Q4).** In every schema we ran, the only required
 entity field is the primary key. Entities rejected for a missing required value: 5 of 14,198 returned
-observations (Text2KGBench, ontology only), 0–11 of ~12,500 per build (full schema), 1 of 13,919 (NBA, paper's
-model, one build) and 7–14 of ~14,200 (NBA, small model, three builds). Relations rejected because an endpoint
-was not among the chunk's candidates: 3–6 of 7,270–7,453 (small model) **[PENDING: paper's three builds]**. The
-upper bound on relations lost to required-field rejection is therefore well under 1%.
+observations (Text2KGBench, ontology only), 0–11 of ~12,500 per build (full schema), 2–5 of ~13,900 (NBA, paper's
+model, three builds) and 7–14 of ~14,200 (NBA, small model, three builds). Relations rejected because an endpoint
+was not among the chunk's candidates: 3–6 of 7,270–7,453 (small model) and 3–8 of ~5,200 (paper's three builds, every rejection traced through
+the stored raw response to the final graph). Relations rejected for a missing key, i.e. `PlaysFor` without a
+tenure: 40, 26 and 31 per paper build (0.5–0.8%), all roster mentions in team-article chunks, none a gold fact,
+and 17, 7 and 12 of them present in the graph from another observation. The upper bound on relations lost to
+required-field rejection is therefore well under 1%.
 
-**8. Pending at submission of this response.** **[PENDING: open-weight model (item 2); QA on held-out questions
-written by a person who did not see the gold tables (dqEG Q2); builds 2–3 of s0 (item 3); rejection counts of the
-paper's three builds (item 7).]**
+**8. Pending at submission of this response.** **[PENDING: open-weight model (item 2); the full iText2KG run (a5f6 W3).]**
 
 **Text corrections we will make:** Example 2.1 rewritten in the concrete syntax of Appendix F; the missing PG-Key
 of `NewsArticle` in Example 2.2; the sentence in Section 2 describing a MinHash custom policy (an extension point,
@@ -118,7 +119,7 @@ that fixes *where* each type is read from (document or chunk contexts), *which* 
 relation and at which level, how observations are reconciled, and what graph type results, executed by an engine
 whose two stages are derived from it. That executing the schema matters beyond its text is what General response
 1 now shows directly: with the full text of the schema given to Neo4j GraphRAG, it reaches OntoGPT's QA level and
-stays 0.12 below Wukong [+0.08, +0.16], and the ablation (General response 3) attributes +0.07 to executed
+stays 0.12 below Wukong [+0.08, +0.16], and the ablation (General response 3) attributes +0.08 to executed
 bindings and +0.09 to reconciliation on top of the text. We will tone down the abstract's framing to "a
 declarative artifact that couples schema and extraction", and say that the contribution is the language, its
 engine and the evaluation. (We also found that OntoGPT received less of the text than Table 8 states; see the
@@ -131,26 +132,38 @@ The human revision changed two things: the examples of 9 fields, which we replac
 values from the gold tables (a run with them would be contaminated, which is why we do not report one), and one
 added field, `Player.current_team`, whose effect is the current-team precision (46% with the team on the edge
 only, 90% with the field). Under the coverage protocol of Appendix B the draft already finds 889 of 990 gold
-cells and 139 of 185 relations against 893–901 and 139–142 for the submitted schema. **[PENDING: confirm with the
-schema's author that `workspace/` is the untouched draft.]**
+cells and 139 of 185 relations against 893–901 and 139–142 for the submitted schema. Its author confirms that
+`workspace/` is the untouched draft.
 
 **W3 (generous comparison for schema-free graphs).** Agreed; see General response 4. Under the "form a query
 could retrieve" criterion the schema-free graphs hold about half of the gold values, and none in a typed field.
 
 **W4 and Q2 (questions the schema author did not anticipate).** The schema was written for the gold tables'
 content by design, as the reviewer notes; the 132 benchmark questions were not consulted. To test questions the
-author could not anticipate we are collecting a small set written by a person from the articles alone, without
-the gold tables, the question list or the schema, with answers checked against the articles; we will run the
-unchanged protocol on the existing graphs and report, per question, whether it is expressible in the submitted
-schema. **[PENDING: results.]**
+author could not anticipate we built a held-out set of 25 questions, written by a language model from the article
+titles and six sample articles, seeing neither the gold tables, the question list nor the schema, and frozen before
+any run. Their gold was extracted per article with verbatim quotes (one call per article, with no access to the
+questions, the schema or any graph), checked by quote occurrence, and cross-checked against the benchmark's own
+tables: 460 of 501 shared cells agree, the disagreements being the benchmark's one non-NBA club per player and
+other census figures; two gold errors were found and corrected. Unchanged protocol on the existing graphs, three
+builds each: Wukong 0.50, OntoGPT 0.43, Neo4j+guidance 0.27, Neo4j 0.22, LlamaIndex+guidance 0.21, LlamaIndex
+0.18; paired, Wukong minus OntoGPT +0.06 [+0.01, +0.13] (17/3/5), minus Neo4j+guidance +0.23 [+0.16, +0.30]
+(20/5/0), minus LlamaIndex+guidance +0.29 [+0.18, +0.39]. Per question we record whether the submitted schema
+expresses it fully (4), partly (11) or not at all (10): Wukong 0.40 / 0.51 / 0.53; the margins are largest where
+the schema expresses the question at least partly (over Neo4j+guidance +0.29 [+0.20, +0.39], 11 wins of 11; on
+the inexpressible ones +0.18). Caveat, which we will state: when the graph lacks a fact the agent writes values
+from its own knowledge into the query (a CASE over team names, a literal list of Eastern teams), in 4–9 of 25
+answers per run (1–11 of 101 in the submitted runs); scoring those answers 0, Wukong 0.28, OntoGPT 0.23,
+Neo4j+guidance 0.19, Neo4j 0.12, LlamaIndex 0.10, with the margins over OntoGPT (+0.06 [−0.01, +0.13]) and
+Neo4j+guidance (+0.09 [−0.05, +0.21]) including 0 and the others not.
 
 **Q1.** Both: smaller model done (General response 2); uncorrected schema answered by the diff above.
 
 **Q3.** General response 4.
 
 **Q4 (which features explain the advantage over OntoGPT).** Two measurements now answer this. Within Wukong
-(General response 3), the guidance text is the largest single factor for QA (+0.21), executed bindings add +0.07
-(Select +0.24: the article's subject is extracted once at document level and is a candidate endpoint in every
+(General response 3), the guidance text is the largest single factor for QA (+0.21), executed bindings add +0.08
+(Select +0.26: the article's subject is extracted once at document level and is a candidate endpoint in every
 chunk), reconciliation adds +0.09 (Join +0.21, by removing duplicate edges), and validation adds nothing for the
 agent (−0.03) while keeping conformance. Across tools (General response 1), giving Neo4j GraphRAG the same text
 recovers about 60% of the QA gap and leaves +0.12; OntoGPT, which we found receives only field descriptions and
@@ -173,7 +186,7 @@ General response 1: with the schema's text in their descriptions and prompts, Ne
 94 and 0.44; the remaining paired gap is +0.12 [+0.08, +0.16] and +0.23 [+0.18, +0.28]. Wukong s0 (structure only)
 in Table 3 terms: entities F1 85, relations F1 10 (precision 5, because every repeated edge counts against the
 one-to-one alignment, recall 89), attributes F1 86, single-valued relations 53, value conformance 73, exact
-attribute recall 47, 62 split entities, 8,919 edges; QA 0.10 (one build; two more are being scored). The
+attribute recall 47, 62 split entities, 8,919 edges; QA 0.10 (0.09–0.10 over three builds). The
 ontology-only error breakdown is General response 6.
 
 **W2 (reconciliation under-validated; defaults in s0–s3).** General response 3 answers both parts: defaults
@@ -204,7 +217,7 @@ relations under 358 predicate names, 172 used once; the player-team fact alone a
 plays_for (37) and signed_with (25), and much of the graph is the articles' own metadata (authors, outlets,
 reported_for, published_by). Single LLM: General response 2 and the pending open-weight run.
 QA setup: General response 5 for the one-attempt score; the one-article-per-entity structure is also what the
-gold tables encode for every system, and the pending held-out questions (dqEG Q2) address the narrowness in part.
+gold tables encode for every system, and the held-out questions (dqEG Q2) address the narrowness in part.
 
 **W4 (locality; "Ontology").** The locality constraint is as the reviewer describes and we will state it: the
 candidates for a chunk are the entities observed in that chunk plus the document-level entities of its document,
